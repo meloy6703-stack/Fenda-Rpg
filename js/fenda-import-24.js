@@ -22,12 +22,14 @@ function parseLink(input){
  if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Use um link HTTPS oficial.');
  if(hosts.fichas.includes(u.hostname)){
   const m=u.pathname.match(/^\/fichas\/([a-z0-9-]{16,80})\/?$/i);if(m)return {provider:'fichas',kind:'shared',id:m[1],url:'https://fichasop.com/fichas/'+m[1]};
+  // Link de cópia oficial: leitura pública autorizada pelo proprietário.
+  const copy=u.pathname.match(/^\/copiar-ficha\/([A-Za-z0-9_-]{16,128})\/?$/);if(copy)return {provider:'fichas',kind:'copy',id:copy[1],url:'https://fichasop.com/copiar-ficha/'+copy[1]};
  }
  if(hosts.cesar.includes(u.hostname)){
   const m=u.pathname.match(/^\/ficha\/([\w-]{16,80})\/?$/);if(m)return {provider:'cesar',kind:'shared',id:m[1],url:'https://cesarop.com/ficha/'+m[1]};
   const slot=u.searchParams.get('slot');if(u.pathname==='/'&&slot&&/^[\w-]{1,64}$/.test(slot))return {provider:'cesar',kind:'slot',id:slot,url:'https://cesarop.com/?slot='+encodeURIComponent(slot)};
  }
- throw Error('Use o endereço de uma ficha do Fichas OP (/fichas/…) ou do César OP (/ficha/… ou ?slot=…).');
+ throw Error('Use o Link de cópia do Fichas OP (/copiar-ficha/…), o link público da ficha (/fichas/…) ou o endereço do César OP (/ficha/… ou ?slot=…).');
 }
 const cat=v=>['0','I','II','III','IV'].includes(str(v).toUpperCase())?str(v).toUpperCase():['0','I','II','III','IV'][bounded(v,0,4,0)];
 const damage=v=>str(v,100);

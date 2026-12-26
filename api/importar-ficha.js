@@ -35,6 +35,7 @@ module.exports=async function handler(req,res){
   const standard={Accept:link.provider==='cesar'?'application/json':'text/html, application/json'};
   const response=await fetchPublic(target,standard);
   if(!response||!response.ok){
+   // O link de cópia pode ser desativado pelo proprietário. Não tente contornar o acesso.
    await response?.body?.cancel();
    const status=response?.status;
    return res.status(422).json({fallback:true,error:status===401||status===403?'A ficha requer acesso autorizado ou o servidor bloqueou a consulta. Abra sua ficha e use a transferência pela sessão.':status===404?'Ficha não encontrada. Confira o link ou abra a ficha na sua sessão.':'O site não disponibilizou a ficha por consulta direta. Use a transferência pela sessão.'})
