@@ -1,0 +1,12 @@
+.link-import24{display:grid;gap:12px}
+.li24-providers{display:flex;flex-wrap:wrap;gap:8px}
+.li24-providers span{padding:6px 12px;background:#2b203d;border:1px solid #614986;border-radius:6px;color:#e4d4ff;font-weight:700}
+.li24-status{border:1px solid #68508d;background:#221a32;padding:12px;border-radius:8px;color:#e8dcf5;overflow-wrap:anywhere}
+.li24-status.error{background:#33242b;border-color:#845665;color:#ffd2d7}
+.link-import24 details{border:1px solid #4d3d65;border-radius:10px;background:#15121d;padding:14px}
+.link-import24 summary{cursor:pointer;color:#e1c9ff;font-weight:700}
+.link-import24 ol{padding-left:20px;line-height:1.55;color:#c9c0d3;font-size:.88rem}
+.link-import24 p{line-height:1.5}
+.li24-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.li24-actions a,.li24-actions button{white-space:normal;min-height:34px}
+.link-import24 textarea{width:100%;resize:vertical;min-height:90px}
