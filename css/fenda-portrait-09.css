@@ -136,3 +136,12 @@ dialog.fp-dialog{width:min(1180px,94vw);max-width:1180px}
 .fp-obs-help li,.fp-obs-help p{font-size:.8rem;color:var(--fp-muted);line-height:1.55;margin:6px 0}
 .fp-obs-help ol{padding-left:22px}
 @media(max-width:780px){.fp-editor{grid-template-columns:1fr;gap:14px}.fp-editor .fp-preview{position:static}.fp-dialog .modalbody{padding:12px}.fp-dialog .modalhead{padding:14px}.fp-stage{padding:5px}}
+
+/* Collective portrait overrides: each player has an independent stream style. */
+.fp-seat-appearance{margin:12px 0;padding:9px 10px;background:#21172f;border:1px solid #62468a;border-radius:8px}
+.fp-campaign-custom-fields{display:grid;gap:10px;padding:8px 0}
+.fp-campaign-custom-fields>details{padding:10px;border:1px solid #3e3051;border-radius:8px;background:#1c1526}
+.fp-campaign-custom-fields>details>summary{cursor:pointer;font-weight:600}
+.fp-image-choice{display:grid;gap:6px;border-bottom:1px solid #3d304e;padding:8px 0}
+.fp-image-choice strong{font-size:.9rem}
+.fp-seat [data-fp-custom][hidden]{display:none!important}
