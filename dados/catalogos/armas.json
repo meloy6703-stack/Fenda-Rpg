@@ -1,0 +1,1465 @@
+{
+ "schemaVersion": 3,
+ "categoria": "armas",
+ "totalRegistros": 41,
+ "registros": [
+  {
+   "id": "arm_acha",
+   "nome": "Acha",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Duas Mãos. Dano 1d12 (corte), crítico x3, 2 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "1d12",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_arco",
+   "nome": "Arco",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Arma de Disparo - Duas Mãos. Dano 1d6 (perfuração), crítico x3, 2 espaço(s), alcance médio.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Arma de Disparo - Duas Mãos",
+   "categoriaItem": "0",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Flechas",
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_arco_composto",
+   "nome": "Arco Composto",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Arma de Disparo - Duas Mãos. Dano 1d10 (perfuração), crítico x3, 2 espaço(s), alcance médio. Permite somar Força ao dano, ao contrário das outras armas de disparo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Arma de Disparo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Flechas",
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "1d10",
+     "tipo": "Perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_balestra",
+   "nome": "Balestra",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Arma de Disparo - Duas Mãos. Dano 1d12 (perfuração), crítico 19, 2 espaço(s), alcance médio. Recarregar exige ação de movimento a cada disparo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Arma de Disparo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Flechas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d12",
+     "tipo": "Perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_bastao",
+   "nome": "Bastão",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Uma Mão. Dano 1d6/1d8 (impacto), crítico x2, 1 espaço(s). Empunhado com uma mão causa 1d6; com as duas, 1d8.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Impacto"
+    },
+    {
+     "dados": "1d8",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_bazuca",
+   "nome": "Bazuca",
+   "categoria": "Armas",
+   "descricao": "Armas Pesadas - Arma de Fogo - Duas Mãos. Dano 10d8 (impacto), crítico x2, 2 espaço(s), alcance médio. Atinge o alvo e todos em 3m; os demais fazem Reflexos (DT Agi) para metade. Pode mirar um ponto, sem rolar ataque. Recarregar exige ação de movimento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Pesadas - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "III",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Foguete",
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "10d8",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_besta",
+   "nome": "Besta",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Arma de Disparo - Duas Mãos. Dano 1d8 (perfuração), crítico 19, 2 espaço(s), alcance médio. Recarregar exige ação de movimento a cada disparo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Arma de Disparo - Duas Mãos",
+   "categoriaItem": "0",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Flechas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": "Perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_cajado",
+   "nome": "Cajado",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Duas Mãos. Dano 1d6/1d6 (impacto), crítico x2, 2 espaço(s). Arma ágil. Com Combater com Duas Armas conta como uma arma de uma mão e uma leve.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "0",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Impacto"
+    },
+    {
+     "dados": "1d6",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_coronhada",
+   "nome": "Coronhada",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Leve. Dano 1d4/1d6 (impacto), crítico x2, 0 espaço(s). Golpe com arma de fogo: 1d4 (leve ou uma mão) ou 1d6 (duas mãos) de impacto.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Leve",
+   "categoriaItem": "-",
+   "espacos": 0,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": "Impacto"
+    },
+    {
+     "dados": "1d6",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_corrente",
+   "nome": "Corrente",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Uma Mão. Dano 1d8 (impacto), crítico x2, 1 espaço(s). +2 em testes para desarmar e derrubar.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "manobra_desarmar_derrubar",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_espada",
+   "nome": "Espada",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Uma Mão. Dano 1d8/1d10 (corte), crítico 19, 1 espaço(s). 1d8 com uma mão, 1d10 com duas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": "Corte"
+    },
+    {
+     "dados": "1d10",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_espingarda",
+   "nome": "Espingarda",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Arma de Fogo - Duas Mãos. Dano 4d6 (balístico), crítico x3, 2 espaço(s), alcance curto. Causa metade do dano em alcance médio ou maior.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": "Cartuchos",
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "4d6",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_faca",
+   "nome": "Faca",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Leve. Dano 1d4 (corte), crítico 19, 1 espaço(s), alcance curto. Arma ágil e de arremesso. Faca de cozinha pequena causa 1d3.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Leve",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_florete",
+   "nome": "Florete",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Uma Mão. Dano 1d6 (corte), crítico 18, 1 espaço(s). Arma ágil.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 18,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_fuzil_de_assalto",
+   "nome": "Fuzil de Assalto",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Arma de Fogo - Duas Mãos. Dano 2d10 (balístico), crítico 19/x3, 2 espaço(s), alcance médio. Arma automática.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "II",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Balas Longas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "2d10",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_fuzil_de_caca",
+   "nome": "Fuzil de Caça",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Arma de Fogo - Duas Mãos. Dano 2d8 (balístico), crítico 19/x3, 2 espaço(s), alcance médio.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Balas Longas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "2d8",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_fuzil_de_precisao",
+   "nome": "Fuzil de Precisão",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Arma de Fogo - Duas Mãos. Dano 2d10 (balístico), crítico 19/x3, 2 espaço(s), alcance longo. Veterano em Pontaria que mirar recebe +5 na margem de ameaça.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "III",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Longo",
+   "municao": "Balas Longas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "2d10",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_gadanho",
+   "nome": "Gadanho",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Duas Mãos. Dano 2d4 (corte), crítico x4, 2 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 4
+   },
+   "danos": [
+    {
+     "dados": "2d4",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_katana",
+   "nome": "Katana",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Duas Mãos. Dano 1d10 (corte), crítico 19, 2 espaço(s). Arma ágil. Veterano em Luta pode usá-la com uma mão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d10",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_lanca",
+   "nome": "Lança",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Uma Mão. Dano 1d6 (perfuração), crítico x2, 1 espaço(s), alcance curto. Pode ser arremessada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_lanca_chamas",
+   "nome": "Lança-chamas",
+   "categoria": "Armas",
+   "descricao": "Armas Pesadas - Arma de Fogo - Duas Mãos. Dano 6d6 (fogo), crítico x2, 2 espaço(s), alcance curto. Atinge todos em uma linha de 1,5m até alcance curto com um único ataque; os atingidos ficam em chamas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Pesadas - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "III",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": "Combustível",
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "6d6",
+     "tipo": "Fogo"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_em_chamas"
+   ]
+  },
+  {
+   "id": "arm_maca",
+   "nome": "Maça",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Uma Mão. Dano 2d4 (impacto), crítico x2, 1 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "2d4",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_machadinha",
+   "nome": "Machadinha",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Leve. Dano 1d6 (corte), crítico x3, 1 espaço(s), alcance curto. Pode ser arremessada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Leve",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_machado",
+   "nome": "Machado",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Uma Mão. Dano 1d8 (corte), crítico x3, 1 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_machete",
+   "nome": "Machete",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Uma Mão. Dano 1d6 (corte), crítico 19, 1 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Uma Mão",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_marreta",
+   "nome": "Marreta",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Duas Mãos. Dano 3d4 (impacto), crítico x2, 2 espaço(s). Vale também para picaretas e outras ferramentas de construção.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "3d4",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_martelo",
+   "nome": "Martelo",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Leve. Dano 1d6 (impacto), crítico x2, 1 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Leve",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_metralhadora",
+   "nome": "Metralhadora",
+   "categoria": "Armas",
+   "descricao": "Armas Pesadas - Arma de Fogo - Duas Mãos. Dano 2d12 (balístico), crítico 19/x3, 2 espaço(s), alcance médio. Exige Força 4 ou ação de movimento para apoiar no tripé; sem isso, −5 nos ataques. Arma automática.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Pesadas - Arma de Fogo - Duas Mãos",
+   "categoriaItem": "II",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Médio",
+   "municao": "Balas Longas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "2d12",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ataque",
+     "operacao": "subtrair",
+     "valor": 5,
+     "condicao": "sem Força 4 nem apoio",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_montante",
+   "nome": "Montante",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Duas Mãos. Dano 2d6 (corte), crítico 19, 2 espaço(s).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "2d6",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_motosserra",
+   "nome": "Motosserra",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Duas Mãos. Dano 3d6 (corte), crítico x2, 2 espaço(s). A cada 6 em um dado de dano, role um dado adicional. Impõe −1d20 nos ataques. Ligar é ação de movimento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Duas Mãos",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "3d6",
+     "tipo": "Corte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "d20.ataque",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "empunhada",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_nunchaku",
+   "nome": "Nunchaku",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Corpo a Corpo - Leve. Dano 1d8 (impacto), crítico x2, 1 espaço(s). Arma ágil.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Corpo a Corpo - Leve",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": "Impacto"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_pistola",
+   "nome": "Pistola",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Arma de Fogo - Leve. Dano 1d12 (balístico), crítico 18, 1 espaço(s), alcance curto.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Arma de Fogo - Leve",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": "Balas Curtas",
+   "defesa": null,
+   "critico": {
+    "margem": 18,
+    "multiplicador": 2
+   },
+   "danos": [
+    {
+     "dados": "1d12",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_punhal",
+   "nome": "Punhal",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Corpo a Corpo - Leve. Dano 1d4 (perfuração), crítico x3, 1 espaço(s). Arma ágil.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Corpo a Corpo - Leve",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": {
+    "margem": 20,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": "Perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_revolver",
+   "nome": "Revólver",
+   "categoria": "Armas",
+   "descricao": "Armas Simples - Arma de Fogo - Leve. Dano 2d6 (balístico), crítico 19/x3, 1 espaço(s), alcance curto.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Simples - Arma de Fogo - Leve",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": "Balas Curtas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "2d6",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_submetralhadora",
+   "nome": "Submetralhadora",
+   "categoria": "Armas",
+   "descricao": "Armas Táticas - Arma de Fogo - Uma Mão. Dano 2d6 (balístico), crítico 19/x3, 1 espaço(s), alcance curto. Arma automática que pode ser usada com uma mão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Armas Táticas - Arma de Fogo - Uma Mão",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": "Curto",
+   "municao": "Balas Curtas",
+   "defesa": null,
+   "critico": {
+    "margem": 19,
+    "multiplicador": 3
+   },
+   "danos": [
+    {
+     "dados": "2d6",
+     "tipo": "Balístico"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_balas_curtas",
+   "nome": "Balas Curtas",
+   "categoria": "Munições",
+   "descricao": "Para pistolas, revólveres e submetralhadoras. Um pacote dura duas cenas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Munições",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_balas_longas",
+   "nome": "Balas Longas",
+   "categoria": "Munições",
+   "descricao": "Para fuzis e metralhadoras. Um pacote dura uma cena.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Munições",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_cartuchos",
+   "nome": "Cartuchos",
+   "categoria": "Munições",
+   "descricao": "Para espingardas. Um pacote dura uma cena.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Munições",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_combustivel",
+   "nome": "Combustível",
+   "categoria": "Munições",
+   "descricao": "Tanque de lança-chamas. Dura uma cena.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Munições",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_flechas",
+   "nome": "Flechas",
+   "categoria": "Munições",
+   "descricao": "Para arcos e bestas; recuperáveis. Um pacote dura a missão inteira.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Munições",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "arm_foguete",
+   "nome": "Foguete",
+   "categoria": "Munições",
+   "descricao": "Para bazuca. Cada um vale um único disparo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Munições",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  }
+ ]
+}

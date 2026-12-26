@@ -1,0 +1,1055 @@
+{
+ "schemaVersion": 3,
+ "categoria": "equipamentos",
+ "totalRegistros": 34,
+ "registros": [
+  {
+   "id": "equ_algemas",
+   "nome": "Algemas",
+   "categoria": "Geral",
+   "descricao": "Empunhe, agarre o alvo e vença novo teste de agarrar. Nos dois pulsos: −5 em testes com as mãos e impede conjurar. Ou prenda um pulso a algo fixo. Escapar: Acrobacia DT 30 ou chave.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_amarras_de_elemento",
+   "nome": "Amarras de (Elemento)",
+   "categoria": "Geral",
+   "descricao": "Contra criaturas vulneráveis ao elemento. Armadilha (consome as amarras, ação completa e 2 PE, 3x3m): Reflexos (DT Int) ou imóvel até o fim da cena; mesmo passando, é terreno difícil. Laçar (ação padrão, 1 PE, alcance curto): Vontade (DT Agi) ou paralisada até seu próximo turno, quando repete o teste; manter custa 1 PE por rodada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_paralisado"
+   ]
+  },
+  {
+   "id": "equ_arpeu",
+   "nome": "Arpéu",
+   "categoria": "Geral",
+   "descricao": "Gancho para prender corda em muros e parapeitos: Pontaria DT 15. Subir com a corda dá +5 em Atletismo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_bandoleira",
+   "nome": "Bandoleira",
+   "categoria": "Geral",
+   "descricao": "1/rodada, sacar ou guardar um item como ação livre.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_binoculos",
+   "nome": "Binóculos",
+   "categoria": "Geral",
+   "descricao": "+5 em Percepção para observar coisas distantes.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Percepção",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "coisas distantes",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_bloqueador_de_sinal",
+   "nome": "Bloqueador de Sinal",
+   "categoria": "Geral",
+   "descricao": "Impede a conexão de celulares e aparelhos similares em alcance médio.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_camera_de_aura_paranormal",
+   "nome": "Câmera de Aura Paranormal",
+   "categoria": "Geral",
+   "descricao": "Ação padrão e 1 PE: foto instantânea que revela auras em pessoas e objetos, na cor do elemento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_cicatrizante",
+   "nome": "Cicatrizante",
+   "categoria": "Geral",
+   "descricao": "Spray: ação padrão e o item para curar 2d8+2 PV em você ou em ser adjacente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "2d8+2",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_componentes_ritualisticos_de_elemento",
+   "nome": "Componentes Ritualísticos de (Elemento)",
+   "categoria": "Geral",
+   "descricao": "Necessários para conjurar rituais de Sangue, Morte, Conhecimento ou Energia (não há de Medo). Energia: eletrônicos, pilhas, cabos, pólvora, ímãs. Sangue: carne, sangue, lâminas, correntes. Morte: ossos, cinzas, relógios, plantas mortas. Conhecimento: escrituras, livros, instrumentos de escrita, ouro, cristais, máscaras.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_corda",
+   "nome": "Corda",
+   "categoria": "Geral",
+   "descricao": "10 metros. +5 em Atletismo para descer buracos ou prédios; serve para amarrar pessoas inconscientes.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_emissor_de_pulsos_paranormais",
+   "nome": "Emissor de Pulsos Paranormais",
+   "categoria": "Geral",
+   "descricao": "Ação completa e 1 PE: pulso de um elemento atrai criaturas dele e afasta as do elemento oposto. Vontade (DT Pre) evita.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_equipamento_de_sobrevivencia",
+   "nome": "Equipamento de Sobrevivência",
+   "categoria": "Geral",
+   "descricao": "+5 em Sobrevivência para acampar e orientar-se, e permite o teste sem treinamento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Sobrevivência",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "acampar e orientar-se",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_escuta_de_ruidos_paranormais",
+   "nome": "Escuta de Ruídos Paranormais",
+   "categoria": "Geral",
+   "descricao": "Ação completa e 2 PE: grava por até 24 horas. Ouvir dá +5 em Ocultismo para identificar criatura.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_granada_de_atordoamento",
+   "nome": "Granada de Atordoamento",
+   "categoria": "Geral",
+   "descricao": "Ação padrão, alcance médio, raio de 6m: atordoados por 1 rodada (Fortitude DT Agi: apenas ofuscado e surdo por 1 rodada).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Explosivos",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_atordoado",
+    "con_ofuscado",
+    "con_surdo"
+   ]
+  },
+  {
+   "id": "equ_granada_de_fragmentacao",
+   "nome": "Granada de Fragmentação",
+   "categoria": "Geral",
+   "descricao": "Ação padrão, alcance médio, raio de 6m: 8d6 de perfuração (Reflexos DT Agi: metade).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Explosivos",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "8d6",
+     "tipo": "perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_granada_de_fumaca",
+   "nome": "Granada de Fumaça",
+   "categoria": "Geral",
+   "descricao": "Ação padrão, alcance médio, raio de 6m: fumaça por 2 rodadas; seres cegos e com camuflagem total.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Explosivos",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_cego"
+   ]
+  },
+  {
+   "id": "equ_granada_incendiaria",
+   "nome": "Granada Incendiária",
+   "categoria": "Geral",
+   "descricao": "Ação padrão, alcance médio, raio de 6m: 6d6 de fogo e em chamas (Reflexos DT Agi: metade e sem a condição).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Explosivos",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "6d6",
+     "tipo": "fogo"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_em_chamas"
+   ]
+  },
+  {
+   "id": "equ_kit_de_pericia",
+   "nome": "Kit de Perícia",
+   "categoria": "Geral",
+   "descricao": "Um kit por perícia que o exige; sem ele, −5 no teste.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Acessórios",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_lanterna_tatica",
+   "nome": "Lanterna Tática",
+   "categoria": "Geral",
+   "descricao": "Ilumina cone de 9m. Ação de movimento ofusca um ser em alcance curto por 1 rodada; depois ele fica imune na cena.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_mascara_de_gas",
+   "nome": "Máscara de Gás",
+   "categoria": "Geral",
+   "descricao": "+10 em Fortitude contra efeitos que dependam de respiração.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Fortitude",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": "efeitos respiratórios",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_medidor_de_estabilidade_da_membrana",
+   "nome": "Medidor de Estabilidade da Membrana",
+   "categoria": "Geral",
+   "descricao": "Agente treinado em Ocultismo avalia o estado da Membrana e a chance de manifestação; não é definitivo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_mina_antipessoal",
+   "nome": "Mina Antipessoal",
+   "categoria": "Geral",
+   "descricao": "Instalar: ação completa e Tática DT 15 (falhando, perde a mina). Detonar em alcance longo: ação padrão, cone de 6m, 12d6 de perfuração (Reflexos DT Int: metade). Achar: Percepção contra o teste de instalação.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Explosivos",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "12d6",
+     "tipo": "perfuração"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_mochila_militar",
+   "nome": "Mochila Militar",
+   "categoria": "Geral",
+   "descricao": "Não ocupa espaço e aumenta a capacidade de carga em 2.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 0,
+   "bonusCapacidade": 2,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "capacidade_carga",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "portada",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_oculos_de_visao_termica",
+   "nome": "Óculos de Visão Térmica",
+   "categoria": "Geral",
+   "descricao": "Eliminam a penalidade por camuflagem.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_pe_de_cabra",
+   "nome": "Pé de Cabra",
+   "categoria": "Geral",
+   "descricao": "+5 em testes de Força para arrombar portas; em combate, funciona como bastão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "teste_forca",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "arrombar",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_pistola_de_dardos",
+   "nome": "Pistola de Dardos",
+   "categoria": "Geral",
+   "descricao": "Ataque à distância, alcance curto: inconsciente até o fim da cena (Fortitude DT Agi: desprevenido e lento por 1 rodada). Vem com 2 dardos; caixa extra com 2 é categoria 0, 1 espaço.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_desprevenido",
+    "con_lento"
+   ]
+  },
+  {
+   "id": "equ_pistola_sinalizadora",
+   "nome": "Pistola Sinalizadora",
+   "categoria": "Geral",
+   "descricao": "Sinaliza posição. Como arma de disparo leve, alcance curto, 2d6 de fogo. 2 cargas; caixa extra é categoria 0, 1 espaço.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "2d6",
+     "tipo": "fogo"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_scanner_de_manifestacao_paranormal_de_elemento",
+   "nome": "Scanner de Manifestação Paranormal de (Elemento)",
+   "categoria": "Geral",
+   "descricao": "Ação padrão; 1 PE por rodada. Indica a direção de manifestações ativas do elemento em alcance longo, inclusive criaturas que o têm como complemento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Paranormais",
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_soqueira",
+   "nome": "Soqueira",
+   "categoria": "Geral",
+   "descricao": "+1 no dano desarmado, que vira letal. Aceita modificações e maldições de arma corpo a corpo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "0",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "dano_desarmado",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": "usando",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_spray_de_pimenta",
+   "nome": "Spray de Pimenta",
+   "categoria": "Geral",
+   "descricao": "Ação padrão em ser adjacente: cego por 1d4 rodadas (Fortitude DT Agi evita). 2 usos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_cego"
+   ]
+  },
+  {
+   "id": "equ_taser",
+   "nome": "Taser",
+   "categoria": "Geral",
+   "descricao": "Ação padrão em ser adjacente: 1d6 de eletricidade e atordoado por 1 rodada (Fortitude DT Agi evita). 2 usos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "eletricidade"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_atordoado"
+   ]
+  },
+  {
+   "id": "equ_traje_hazmat",
+   "nome": "Traje Hazmat",
+   "categoria": "Geral",
+   "descricao": "+5 em resistência contra efeitos ambientais e resistência a químico 10.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Itens Operacionais",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "testes_resistencia",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "ambiente",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.quimico",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": "vestido",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_utensilio",
+   "nome": "Utensílio",
+   "categoria": "Geral",
+   "descricao": "Item com uso específico: +2 em uma perícia (exceto Luta e Pontaria) enquanto empunhado. Não acumula com outro item.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Acessórios",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.escolha",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "empunhado",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "equ_vestimenta",
+   "nome": "Vestimenta",
+   "categoria": "Geral",
+   "descricao": "+2 em uma perícia (exceto Luta e Pontaria); no máximo duas vestimentas ativas. Vestir ou tirar é ação completa.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Acessórios",
+   "categoriaItem": "I",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.escolha",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "vestida; máximo 2",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  }
+ ]
+}

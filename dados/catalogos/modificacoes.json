@@ -1,0 +1,574 @@
+{
+ "schemaVersion": 3,
+ "categoria": "modificacoes",
+ "totalRegistros": 23,
+ "totalColetadoOriginal": 19,
+ "acrescentadosDoLivro": 4,
+ "registros": [
+  {
+   "id": "mod_alongada_arma_de_fogo",
+   "nome": "Alongada",
+   "categoria": "Modificação",
+   "descricao": "+2 no ataque",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ataque",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "arma modificada",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_calibre_grosso_arma_de_fogo",
+   "nome": "Calibre Grosso",
+   "categoria": "Modificação",
+   "descricao": "+1 dado de dano do mesmo tipo",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "dados_dano",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": "arma modificada",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_certeira_corpo_a_corpo_ou_disparo",
+   "nome": "Certeira",
+   "categoria": "Modificação",
+   "descricao": "+2 no ataque",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Corpo a corpo ou disparo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ataque",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "arma modificada",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_compensador_arma_automatica",
+   "nome": "Compensador",
+   "categoria": "Modificação",
+   "descricao": "Anula penalidade por rajada",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma automática",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "mod_cruel_corpo_a_corpo_ou_disparo",
+   "nome": "Cruel",
+   "categoria": "Modificação",
+   "descricao": "+2 no dano",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Corpo a corpo ou disparo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "dano",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "arma modificada",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_discreta_arma",
+   "nome": "Discreta",
+   "categoria": "Modificação",
+   "descricao": "+5 para ocultar; espaço -1",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Crime",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "ocultar",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "espacos",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_dum_dum_balas_curtas_ou_longas",
+   "nome": "Dum Dum",
+   "categoria": "Modificação",
+   "descricao": "Multiplicador de crítico +1",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Balas curtas ou longas",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "multiplicador_critico",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": "munição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_explosiva_balas_curtas_ou_longas",
+   "nome": "Explosiva",
+   "categoria": "Modificação",
+   "descricao": "+2d6 de dano",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Balas curtas ou longas",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "dano",
+     "operacao": "somar",
+     "valor": "2d6",
+     "condicao": "munição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_ferrolho_automatico_arma_de_fogo",
+   "nome": "Ferrolho Automático",
+   "categoria": "Modificação",
+   "descricao": "Torna a arma automática",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "arma_automatica",
+     "operacao": "definir",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_mira_laser_arma_de_fogo",
+   "nome": "Mira Laser",
+   "categoria": "Modificação",
+   "descricao": "Margem de ameaça +2",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "margem_ameaca",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_mira_telescopica_arma_de_fogo",
+   "nome": "Mira Telescópica",
+   "categoria": "Modificação",
+   "descricao": "Aumenta alcance em uma categoria; Ataque Furtivo em qualquer alcance",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "alcance_categoria",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_perigosa_corpo_a_corpo_ou_disparo",
+   "nome": "Perigosa",
+   "categoria": "Modificação",
+   "descricao": "Margem de ameaça +2",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Corpo a corpo ou disparo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "margem_ameaca",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_silenciador_arma_de_fogo",
+   "nome": "Silenciador",
+   "categoria": "Modificação",
+   "descricao": "Reduz em 2d20 a penalidade de Furtividade após atacar",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "penalidade_furtividade_apos_tiro",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_tatica_arma",
+   "nome": "Tática",
+   "categoria": "Modificação",
+   "descricao": "Sacar como ação livre",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "sacar_acao_livre",
+     "operacao": "definir",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_visao_de_calor_arma_de_fogo",
+   "nome": "Visão de Calor",
+   "categoria": "Modificação",
+   "descricao": "Ignora camuflagem",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Arma de fogo",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ignora_camuflagem",
+     "operacao": "definir",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_antibombas_protecao_pesada",
+   "nome": "Antibombas",
+   "categoria": "Modificação",
+   "descricao": "+5 em resistência contra efeitos de área",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Proteção pesada",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "testes_resistencia",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "efeitos de área",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_blindada_protecao_pesada",
+   "nome": "Blindada",
+   "categoria": "Modificação",
+   "descricao": "RD 5; espaço +1",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Proteção pesada",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.fisica",
+     "operacao": "definir",
+     "valor": 5,
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "espacos",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_discreta_protecao_leve",
+   "nome": "Discreta",
+   "categoria": "Modificação",
+   "descricao": "+5 para ocultar; espaço -1",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Proteção leve",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Crime",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "ocultar",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "espacos",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_reforcada_protecao",
+   "nome": "Reforçada",
+   "categoria": "Modificação",
+   "descricao": "Defesa +2; espaço +1; incompatível com Discreta",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 60–62",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Proteção",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "espacos",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_aprimorado_acessorio",
+   "nome": "Aprimorado",
+   "categoria": "Modificação",
+   "descricao": "O bônus de perícia do acessório vira +5 (com Função Adicional, pode ser escolhida de novo para ela)",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 64",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Acessório",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "bonus_acessorio",
+     "operacao": "definir",
+     "valor": 5,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_discreto_acessorio",
+   "nome": "Discreto",
+   "categoria": "Modificação",
+   "descricao": "+5 em Crime para ocultar, mesmo sem treino; espaço −1",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 64",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Acessório",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Crime",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "ocultar",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "espacos",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_funcao_adicional_acessorio",
+   "nome": "Função Adicional",
+   "categoria": "Modificação",
+   "descricao": "+2 em uma perícia adicional, com aprovação do mestre",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 64",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Acessório",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.escolha",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "mod_instrumental_acessorio",
+   "nome": "Instrumental",
+   "categoria": "Modificação",
+   "descricao": "O acessório também funciona como um kit de perícia específico",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 64",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "aplicaEm": "Acessório",
+   "aumentoCategoria": "I",
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "kit_pericia",
+     "operacao": "definir",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ]
+  }
+ ]
+}

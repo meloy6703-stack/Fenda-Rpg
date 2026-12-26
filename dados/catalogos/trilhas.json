@@ -1,0 +1,330 @@
+{
+ "schemaVersion": 3,
+ "categoria": "trilhas",
+ "totalRegistros": 18,
+ "registros": [
+  {
+   "id": "tri_aniquilador",
+   "nome": "Aniquilador",
+   "categoria": "Trilha",
+   "descricao": "Especialista em abater alvos com eficiência usando uma arma favorita.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 26",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_combatente",
+   "habilidadesIds": [
+    "afavoritacombatenteaniquilador",
+    "tecnicasecretacombatenteaniquilador",
+    "tecnicasublimecombatenteaniquilador",
+    "maquinadematarcombatenteaniquilador"
+   ]
+  },
+  {
+   "id": "tri_comandante_de_campo",
+   "nome": "Comandante de Campo",
+   "categoria": "Trilha",
+   "descricao": "Coordena e auxilia os aliados em combate.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 26",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_combatente",
+   "habilidadesIds": [
+    "inspirarconfiancacombatentecomandantedecampo",
+    "estrategistacombatentecomandantedecampo",
+    "brechanaguardacombatentecomandantedecampo",
+    "oficialcomandantecombatentecomandantedecampo"
+   ]
+  },
+  {
+   "id": "tri_guerreiro",
+   "nome": "Guerreiro",
+   "categoria": "Trilha",
+   "descricao": "Transforma o corpo em arma para o combate corpo a corpo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 27",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_combatente",
+   "habilidadesIds": [
+    "tecnicaletalcombatenteguerreiro",
+    "revidarcombatenteguerreiro",
+    "forcaopressoracombatenteguerreiro",
+    "potenciamaximacombatenteguerreiro"
+   ]
+  },
+  {
+   "id": "tri_operacoes_especiais",
+   "nome": "Operações Especiais",
+   "categoria": "Trilha",
+   "descricao": "Combatente de ações calculadas, que antecipa o inimigo e se posiciona bem.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 24–27",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_combatente",
+   "habilidadesIds": [
+    "iniciativaaprimoradacombatenteoperacoesespeciais",
+    "ataqueextracombatenteoperacoesespeciais",
+    "surtodeadrenalinacombatenteoperacoesespeciais",
+    "semprealertacombatenteoperacoesespeciais"
+   ]
+  },
+  {
+   "id": "tri_tropa_de_choque",
+   "nome": "Tropa de Choque",
+   "categoria": "Trilha",
+   "descricao": "Resiste a traumas físicos e protege os aliados.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 27",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_combatente",
+   "habilidadesIds": [
+    "cascagrossacombatentetropadechoque",
+    "caidentrocombatentetropadechoque",
+    "durodematarcombatentetropadechoque",
+    "inquebravelcombatentetropadechoque"
+   ]
+  },
+  {
+   "id": "tri_atirador_de_elite",
+   "nome": "Atirador de Elite",
+   "categoria": "Trilha",
+   "descricao": "Neutraliza ameaças à distância com precisão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 30",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_especialista",
+   "habilidadesIds": [
+    "miradeeliteespecialistaatiradordeelite",
+    "disparoletalespecialistaatiradordeelite",
+    "disparoimpactanteespecialistaatiradordeelite",
+    "atirarparamatarespecialistaatiradordeelite"
+   ]
+  },
+  {
+   "id": "tri_infiltrador",
+   "nome": "Infiltrador",
+   "categoria": "Trilha",
+   "descricao": "Infiltração e neutralização de alvos desprevenidos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 30",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_especialista",
+   "habilidadesIds": [
+    "ataquefurtivoespecialistainfiltrador",
+    "gatunoespecialistainfiltrador",
+    "assassinarespecialistainfiltrador",
+    "sombrafugazespecialistainfiltrador"
+   ]
+  },
+  {
+   "id": "tri_medico_de_campo",
+   "nome": "Médico de Campo",
+   "categoria": "Trilha",
+   "descricao": "Primeiros socorros e tratamento de emergência em campo.",
+   "requisitos": [
+    "Treinado em Medicina. As habilidades exigem um kit de medicina."
+   ],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 31",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_especialista",
+   "habilidadesIds": [
+    "paramedicoespecialistamedicodecampo",
+    "equipedetraumaespecialistamedicodecampo",
+    "resgateespecialistamedicodecampo",
+    "reanimacaoespecialistamedicodecampo"
+   ]
+  },
+  {
+   "id": "tri_negociador",
+   "nome": "Negociador",
+   "categoria": "Trilha",
+   "descricao": "Influencia pessoas com lábia ou intimidação.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 31",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_especialista",
+   "habilidadesIds": [
+    "eloquenciaespecialistanegociador",
+    "discursomotivadorespecialistanegociador",
+    "euconhecoumcaraespecialistanegociador",
+    "truquedemestreespecialistanegociador"
+   ]
+  },
+  {
+   "id": "tri_tecnico",
+   "nome": "Técnico",
+   "categoria": "Trilha",
+   "descricao": "Mantém, improvisa e sabota equipamentos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 28",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_especialista",
+   "habilidadesIds": [
+    "inventariootimizadoespecialistatecnico",
+    "remendaoespecialistatecnico",
+    "improvisarespecialistatecnico",
+    "preparadoparatudoespecialistatecnico"
+   ]
+  },
+  {
+   "id": "tri_conduite",
+   "nome": "Conduíte",
+   "categoria": "Trilha",
+   "descricao": "Amplia e acelera conjurações e interfere nos rituais alheios.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 34",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_ocultista",
+   "habilidadesIds": [
+    "ampliarritualocultistaconduite",
+    "acelerarritualocultistaconduite",
+    "anularritualocultistaconduite",
+    "canalizaromedoocultistaconduite"
+   ]
+  },
+  {
+   "id": "tri_flagelador",
+   "nome": "Flagelador",
+   "categoria": "Trilha",
+   "descricao": "Transforma dor em poder para os rituais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 34",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_ocultista",
+   "habilidadesIds": [
+    "poderdoflageloocultistaflagelador",
+    "abracaradorocultistaflagelador",
+    "absorveragoniaocultistaflagelador",
+    "medotangivelocultistaflagelador"
+   ]
+  },
+  {
+   "id": "tri_graduado",
+   "nome": "Graduado",
+   "categoria": "Trilha",
+   "descricao": "Conjurador versátil, com mais rituais e DT mais alta.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 35",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_ocultista",
+   "habilidadesIds": [
+    "saberampliadoocultistagraduado",
+    "grimorioritualisticoocultistagraduado",
+    "rituaiseficientesocultistagraduado",
+    "conhecendoomedoocultistagraduado"
+   ]
+  },
+  {
+   "id": "tri_intuitivo",
+   "nome": "Intuitivo",
+   "categoria": "Trilha",
+   "descricao": "Mente preparada para resistir ao Outro Lado.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 35",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_ocultista",
+   "habilidadesIds": [
+    "mentesaocultistaintuitivo",
+    "presencapoderosaocultistaintuitivo",
+    "inabalavelocultistaintuitivo",
+    "presencadomedoocultistaintuitivo"
+   ]
+  },
+  {
+   "id": "tri_lamina_paranormal",
+   "nome": "Lâmina Paranormal",
+   "categoria": "Trilha",
+   "descricao": "Mistura técnicas de luta e conjuração.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 32–35",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "classeId": "cls_ocultista",
+   "habilidadesIds": [
+    "laminamalditaocultistalaminaparanormal",
+    "gladiadorparanormalocultistalaminaparanormal",
+    "conjuracaomarcialocultistalaminaparanormal",
+    "laminadomedoocultistalaminaparanormal"
+   ]
+  },
+  {
+   "id": "sah_tri_durao",
+   "nome": "Durão",
+   "categoria": "Trilha",
+   "descricao": "Resiste e defende a si ou aos outros.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 32",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "classeId": "sah_cls_sobrevivente",
+   "habilidadesIds": [
+    "sah_hab_sobrevivente_durao",
+    "sah_hab_sobrevivente_pancada_forte"
+   ]
+  },
+  {
+   "id": "sah_tri_esperto",
+   "nome": "Esperto",
+   "categoria": "Trilha",
+   "descricao": "Conhecimento, inteligência e persuasão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 32",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "classeId": "sah_cls_sobrevivente",
+   "habilidadesIds": [
+    "sah_hab_sobrevivente_esperto",
+    "sah_hab_sobrevivente_entendido"
+   ]
+  },
+  {
+   "id": "sah_tri_esoterico",
+   "nome": "Esotérico",
+   "categoria": "Trilha",
+   "descricao": "Sensibilidade ao paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 32",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "classeId": "sah_cls_sobrevivente",
+   "habilidadesIds": [
+    "sah_hab_sobrevivente_esoterico",
+    "sah_hab_sobrevivente_iniciado"
+   ]
+  }
+ ]
+}

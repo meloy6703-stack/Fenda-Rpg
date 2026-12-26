@@ -1,0 +1,1 @@
+Complemento preliminar: 16 rituais, 11 armas, 9 trilhas (nomes e habilidades). Dados em staging, não integrados. Revisar valores e descrições contra PDF antes de integrar. Faltam habilidades detalhadas, poderes, equipamentos, itens amaldiçoados e regras. Não alterar HTML original.

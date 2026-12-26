@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catálogo FENDA",
+  "description": "Relacionamentos: origens.poderId e periciasIds; classes.habilidadesIds, poderesIds, trilhasIds e transicao; trilhas.classeId e habilidadesIds; poderes e poderes_paranormais.habilidadeId -> habilidades.id; habilidades.rituaisIds; condicoesCitadasIds -> condicoes.id (menção no texto, não implica aplicar a condição).",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "contagens",
+    "catalogos"
+  ],
+  "$defs": {
+    "efeito": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "natureza",
+            "alvo",
+            "operacao",
+            "valor"
+          ],
+          "properties": {
+            "natureza": {
+              "enum": [
+                "permanente",
+                "temporario",
+                "condicional"
+              ]
+            },
+            "alvo": {
+              "type": "string"
+            },
+            "operacao": {
+              "enum": [
+                "somar",
+                "subtrair",
+                "definir"
+              ]
+            },
+            "valor": {
+              "type": [
+                "number",
+                "string"
+              ]
+            },
+            "condicao": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "custoPE": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "natureza",
+            "motivo"
+          ],
+          "properties": {
+            "natureza": {
+              "const": "manual"
+            },
+            "motivo": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "registro": {
+      "type": "object",
+      "required": [
+        "id",
+        "nome",
+        "categoria",
+        "fonte",
+        "statusValidacao",
+        "pendencias",
+        "requisitos"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "nome": {
+          "type": "string"
+        },
+        "categoria": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requisitos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "custo": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "pe"
+          ],
+          "properties": {
+            "pe": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          }
+        },
+        "danos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "dados"
+            ],
+            "properties": {
+              "dados": {
+                "type": "string"
+              },
+              "tipo": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "automacao": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/efeito"
+          }
+        },
+        "pendencias": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "referencia": {
+      "type": "object",
+      "required": [
+        "id",
+        "habilidadeId",
+        "nome"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "habilidadeId": {
+          "type": "string"
+        },
+        "nome": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "properties": {
+    "catalogos": {
+      "type": "object",
+      "required": [
+        "pericias",
+        "condicoes",
+        "habilidades",
+        "rituais",
+        "armas",
+        "protecoes",
+        "equipamentos",
+        "itens_amaldicoados",
+        "modificacoes",
+        "maldicoes",
+        "trilhas",
+        "classes",
+        "origens",
+        "poderes",
+        "poderes_paranormais"
+      ],
+      "properties": {
+        "pericias": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "condicoes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "habilidades": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "rituais": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "armas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "protecoes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "equipamentos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "itens_amaldicoados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "modificacoes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "maldicoes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "trilhas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "classes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "origens": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registro"
+          }
+        },
+        "poderes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/referencia"
+          }
+        },
+        "poderes_paranormais": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/referencia"
+          }
+        }
+      }
+    }
+  }
+}

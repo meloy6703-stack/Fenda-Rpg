@@ -1,0 +1,289 @@
+{
+ "schemaVersion": 3,
+ "categoria": "classes",
+ "totalRegistros": 5,
+ "registros": [
+  {
+   "id": "cls_combatente",
+   "nome": "Combatente",
+   "categoria": "Classe",
+   "descricao": "Linha de frente, treinado em armas brancas e de fogo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 24–27",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "pvInicial": "20 + Vigor",
+   "pvPorNEX": "4 + Vigor",
+   "peInicial": "2 + Presença",
+   "pePorNEX": "2 + Presença",
+   "sanInicial": 12,
+   "sanPorNEX": 3,
+   "pericias": "Luta ou Pontaria; Fortitude ou Reflexos; +1 + Intelecto à escolha",
+   "proficiencias": [
+    "armas simples",
+    "armas táticas",
+    "proteções leves"
+   ],
+   "limitePEporNEX": "1 por nível (5% = 1; 99% = 20)",
+   "habilidadesIds": [
+    "ataqueespecialcombatente",
+    "aumentodeatributocombatente",
+    "graudetreinamentocombatente",
+    "versatilidadecombatente",
+    "habilidadedetrilhacombatente",
+    "poderdecombatentecombatente"
+   ],
+   "poderesIds": [
+    "armamentopesadocombatente",
+    "artistamarcialcombatente",
+    "ataquedeoportunidadecombatente",
+    "combatercomduasarmascombatente",
+    "combatedefensivocombatente",
+    "golpedemolidorcombatente",
+    "golpepesadocombatente",
+    "incansavelcombatente",
+    "prestezaatleticacombatente",
+    "protecaopesadacombatente",
+    "reflexosdefensivoscombatente",
+    "saquerapidocombatente",
+    "segurarogatilhocombatente",
+    "sentidotaticocombatente",
+    "tanquedeguerracombatente",
+    "tirocerteirocombatente",
+    "tirodecoberturacombatente",
+    "transcendercombatente",
+    "treinamentoempericiacombatente"
+   ],
+   "trilhasIds": [
+    "tri_aniquilador",
+    "tri_comandante_de_campo",
+    "tri_guerreiro",
+    "tri_operacoes_especiais",
+    "tri_tropa_de_choque"
+   ]
+  },
+  {
+   "id": "cls_especialista",
+   "nome": "Especialista",
+   "categoria": "Classe",
+   "descricao": "Versátil, resolve problemas com conhecimento, esperteza e lábia.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 28–31",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "pvInicial": "16 + Vigor",
+   "pvPorNEX": "3 + Vigor",
+   "peInicial": "3 + Presença",
+   "pePorNEX": "3 + Presença",
+   "sanInicial": 16,
+   "sanPorNEX": 4,
+   "pericias": "7 + Intelecto à escolha",
+   "proficiencias": [
+    "armas simples",
+    "proteções leves"
+   ],
+   "limitePEporNEX": "1 por nível (5% = 1; 99% = 20)",
+   "habilidadesIds": [
+    "ecleticoespecialista",
+    "peritoespecialista",
+    "engenhosidadeespecialista",
+    "aumentodeatributoespecialista",
+    "graudetreinamentoespecialista",
+    "versatilidadeespecialista",
+    "habilidadedetrilhaespecialista",
+    "poderdeespecialistaespecialista"
+   ],
+   "poderesIds": [
+    "artistamarcialespecialista",
+    "balisticaavancadaespecialista",
+    "conhecimentoaplicadoespecialista",
+    "hackerespecialista",
+    "maosrapidasespecialista",
+    "mochiladeutilidadesespecialista",
+    "movimentotaticoespecialista",
+    "natrilhacertaespecialista",
+    "nerdespecialista",
+    "ninjaurbanoespecialista",
+    "pensamentoagilespecialista",
+    "peritoemexplosivosespecialista",
+    "primeiraimpressaoespecialista",
+    "transcenderespecialista",
+    "treinamentoempericiaespecialista"
+   ],
+   "trilhasIds": [
+    "tri_atirador_de_elite",
+    "tri_infiltrador",
+    "tri_medico_de_campo",
+    "tri_negociador",
+    "tri_tecnico"
+   ]
+  },
+  {
+   "id": "cls_ocultista",
+   "nome": "Ocultista",
+   "categoria": "Classe",
+   "descricao": "Estudioso do paranormal que usa rituais contra o Outro Lado.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 32–35",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "pvInicial": "12 + Vigor",
+   "pvPorNEX": "2 + Vigor",
+   "peInicial": "4 + Presença",
+   "pePorNEX": "4 + Presença",
+   "sanInicial": 20,
+   "sanPorNEX": 5,
+   "pericias": "Ocultismo e Vontade; +3 + Intelecto à escolha",
+   "proficiencias": [
+    "armas simples"
+   ],
+   "limitePEporNEX": "1 por nível (5% = 1; 99% = 20)",
+   "habilidadesIds": [
+    "escolhidopelooutroladoocultista",
+    "aumentodeatributoocultista",
+    "graudetreinamentoocultista",
+    "versatilidadeocultista",
+    "habilidadedetrilhaocultista",
+    "poderdeocultistaocultista"
+   ],
+   "poderesIds": [
+    "camuflarocultismoocultista",
+    "criarseloocultista",
+    "envoltoemmisterioocultista",
+    "especialistaemelementoocultista",
+    "ferramentasparanormaisocultista",
+    "fluxodepoderocultista",
+    "guiadopeloparanormalocultista",
+    "identificacaoparanormalocultista",
+    "improvisarcomponentesocultista",
+    "intuicaoparanormalocultista",
+    "mestreemelementoocultista",
+    "ritualpotenteocultista",
+    "ritualprediletoocultista",
+    "tatuagemritualisticaocultista",
+    "transcenderocultista",
+    "treinamentoempericiaocultista"
+   ],
+   "trilhasIds": [
+    "tri_conduite",
+    "tri_flagelador",
+    "tri_graduado",
+    "tri_intuitivo",
+    "tri_lamina_paranormal"
+   ]
+  },
+  {
+   "id": "cls_mundano",
+   "nome": "Mundano",
+   "categoria": "Classe",
+   "descricao": "Pessoa comum em NEX 0% (regra opcional). Em NEX 5% passa para uma das três classes, após treinamento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, regras opcionais (p. 171)",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "pvInicial": "8 + Vigor",
+   "pvPorNEX": null,
+   "peInicial": "1 + Presença",
+   "pePorNEX": null,
+   "sanInicial": 8,
+   "sanPorNEX": null,
+   "pericias": "1 + Intelecto",
+   "proficiencias": [
+    "armas simples"
+   ],
+   "limitePEporNEX": "1 por nível (5% = 1; 99% = 20)",
+   "habilidadesIds": [
+    "empenhomundano"
+   ],
+   "poderesIds": [],
+   "trilhasIds": [],
+   "transicao": {
+    "nexAlcancado": 5,
+    "requisito": "Treinamento com agente de NEX 20% ou mais, pelo tempo que o mestre definir; o mestre pode conceder só parte dos benefícios.",
+    "pontosAtributo": 1,
+    "atributoMaximo": 3,
+    "fonte": "Livro v1.3, p. 172",
+    "opcoes": [
+     {
+      "classeId": "cls_combatente",
+      "pv": 12,
+      "pe": 1,
+      "san": 4,
+      "pericias": "Fortitude ou Reflexos e Luta ou Pontaria",
+      "proficiencias": [
+       "armas táticas",
+       "proteções leves"
+      ],
+      "habilidadesIds": [
+       "ataqueespecialcombatente"
+      ]
+     },
+     {
+      "classeId": "cls_especialista",
+      "pv": 8,
+      "pe": 2,
+      "san": 8,
+      "pericias": "6 à escolha",
+      "proficiencias": [
+       "proteções leves"
+      ],
+      "habilidadesIds": [
+       "ecleticoespecialista",
+       "peritoespecialista"
+      ]
+     },
+     {
+      "classeId": "cls_ocultista",
+      "pv": 4,
+      "pe": 3,
+      "san": 12,
+      "pericias": "Ocultismo, Vontade e mais 2 à escolha",
+      "proficiencias": [],
+      "habilidadesIds": [
+       "escolhidopelooutroladoocultista"
+      ]
+     }
+    ]
+   },
+   "regrasCriacao": "NEX 0%: atributos em 1 com 3 pontos (pode zerar um para ganhar 1); sem patente: um item de categoria I e itens de categoria 0 compatíveis com a origem."
+  },
+  {
+   "id": "sah_cls_sobrevivente",
+   "nome": "Sobrevivente",
+   "categoria": "Classe",
+   "descricao": "Pessoa comum em NEX 0% que evolui por estágios (um por missão). 3 pontos de atributo; sem patente: um item de categoria I e itens de categoria 0 compatíveis. Limite de PE sempre 1. Aumento de atributo no 3º estágio. Pode virar combatente (+8 PV), especialista (+4 PV, +1 PE, +4 SAN) ou ocultista (+2 PE, +8 SAN) por decisão da história.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 30",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "pvInicial": "8 + Vigor",
+   "pvPorNEX": "2 por estágio",
+   "peInicial": "2 + Presença",
+   "pePorNEX": "1 por estágio",
+   "sanInicial": 8,
+   "sanPorNEX": "2 por estágio",
+   "pericias": "1 + Intelecto",
+   "proficiencias": [
+    "armas simples"
+   ],
+   "limitePEporNEX": "sempre 1",
+   "habilidadesIds": [
+    "sah_hab_sobrevivente_empenho",
+    "sah_hab_sobrevivente_aumento_de_atributo_sobrevivente",
+    "sah_hab_sobrevivente_cicatrizado"
+   ],
+   "poderesIds": [],
+   "trilhasIds": [
+    "sah_tri_durao",
+    "sah_tri_esperto",
+    "sah_tri_esoterico"
+   ]
+  }
+ ]
+}

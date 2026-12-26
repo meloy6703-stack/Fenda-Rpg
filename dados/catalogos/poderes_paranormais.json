@@ -1,0 +1,139 @@
+{
+ "schemaVersion": 3,
+ "categoria": "poderes_paranormais",
+ "totalRegistros": 22,
+ "registros": [
+  {
+   "id": "ppn_aprenderritual",
+   "habilidadeId": "aprenderritual",
+   "nome": "Aprender Ritual",
+   "elemento": "Varia"
+  },
+  {
+   "id": "ppn_resistiraelemento",
+   "habilidadeId": "resistiraelemento",
+   "nome": "Resistir a <Elemento>",
+   "elemento": "Varia"
+  },
+  {
+   "id": "ppn_expansaodeconhecimento",
+   "habilidadeId": "expansaodeconhecimento",
+   "nome": "Expansão de Conhecimento",
+   "elemento": "Conhecimento"
+  },
+  {
+   "id": "ppn_percepcaoparanormal",
+   "habilidadeId": "percepcaoparanormal",
+   "nome": "Percepção Paranormal",
+   "elemento": "Conhecimento"
+  },
+  {
+   "id": "ppn_precognicao",
+   "habilidadeId": "precognicao",
+   "nome": "Precognição",
+   "elemento": "Conhecimento"
+  },
+  {
+   "id": "ppn_sensitivo",
+   "habilidadeId": "sensitivo",
+   "nome": "Sensitivo",
+   "elemento": "Conhecimento"
+  },
+  {
+   "id": "ppn_visaodooculto",
+   "habilidadeId": "visaodooculto",
+   "nome": "Visão do Oculto",
+   "elemento": "Conhecimento"
+  },
+  {
+   "id": "ppn_afortunado",
+   "habilidadeId": "afortunado",
+   "nome": "Afortunado",
+   "elemento": "Energia"
+  },
+  {
+   "id": "ppn_campoprotetor",
+   "habilidadeId": "campoprotetor",
+   "nome": "Campo Protetor",
+   "elemento": "Energia"
+  },
+  {
+   "id": "ppn_causalidadefortuita",
+   "habilidadeId": "causalidadefortuita",
+   "nome": "Causalidade Fortuita",
+   "elemento": "Energia"
+  },
+  {
+   "id": "ppn_golpedesorte",
+   "habilidadeId": "golpedesorte",
+   "nome": "Golpe de Sorte",
+   "elemento": "Energia"
+  },
+  {
+   "id": "ppn_manipularentropia",
+   "habilidadeId": "manipularentropia",
+   "nome": "Manipular Entropia",
+   "elemento": "Energia"
+  },
+  {
+   "id": "ppn_encararamorte",
+   "habilidadeId": "encararamorte",
+   "nome": "Encarar a Morte",
+   "elemento": "Morte"
+  },
+  {
+   "id": "ppn_escapardamorte",
+   "habilidadeId": "escapardamorte",
+   "nome": "Escapar da Morte",
+   "elemento": "Morte"
+  },
+  {
+   "id": "ppn_potencialaprimorado",
+   "habilidadeId": "potencialaprimorado",
+   "nome": "Potencial Aprimorado",
+   "elemento": "Morte"
+  },
+  {
+   "id": "ppn_potencialreaproveitado",
+   "habilidadeId": "potencialreaproveitado",
+   "nome": "Potencial Reaproveitado",
+   "elemento": "Morte"
+  },
+  {
+   "id": "ppn_surtotemporal",
+   "habilidadeId": "surtotemporal",
+   "nome": "Surto Temporal",
+   "elemento": "Morte"
+  },
+  {
+   "id": "ppn_anatomiainsana",
+   "habilidadeId": "anatomiainsana",
+   "nome": "Anatomia Insana",
+   "elemento": "Sangue"
+  },
+  {
+   "id": "ppn_armadesangue",
+   "habilidadeId": "armadesangue",
+   "nome": "Arma de Sangue",
+   "elemento": "Sangue"
+  },
+  {
+   "id": "ppn_sanguedeferro",
+   "habilidadeId": "sanguedeferro",
+   "nome": "Sangue de Ferro",
+   "elemento": "Sangue"
+  },
+  {
+   "id": "ppn_sanguefervente",
+   "habilidadeId": "sanguefervente",
+   "nome": "Sangue Fervente",
+   "elemento": "Sangue"
+  },
+  {
+   "id": "ppn_sanguevivo",
+   "habilidadeId": "sanguevivo",
+   "nome": "Sangue Vivo",
+   "elemento": "Sangue"
+  }
+ ]
+}

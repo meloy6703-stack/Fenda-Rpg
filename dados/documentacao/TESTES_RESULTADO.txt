@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: catálogo: JSON, IDs únicos e referências
+ok 1 - catálogo: JSON, IDs únicos e referências
+  ---
+  duration_ms: 9.837587
+  type: 'test'
+  ...
+# Subtest: PE: custo por versão, saldo, limite e clique repetido
+ok 2 - PE: custo por versão, saldo, limite e clique repetido
+  ---
+  duration_ms: 2.557477
+  type: 'test'
+  ...
+# Subtest: Aprimorar Mente: escolha, +1/+2/+3, sem PE extra nem perícias, remoção
+ok 3 - Aprimorar Mente: escolha, +1/+2/+3, sem PE extra nem perícias, remoção
+  ---
+  duration_ms: 1.505394
+  type: 'test'
+  ...
+# Subtest: Cinerária: DT, redução de custo, dano máximo só na área e por versão
+ok 4 - Cinerária: DT, redução de custo, dano máximo só na área e por versão
+  ---
+  duration_ms: 0.994496
+  type: 'test'
+  ...
+# Subtest: Faixas da Vidência continua pendente e sem automação
+ok 5 - Faixas da Vidência continua pendente e sem automação
+  ---
+  duration_ms: 0.379894
+  type: 'test'
+  ...
+# Subtest: Armadura de Sangue não acumula consigo; remoção por fonte preserva outras
+ok 6 - Armadura de Sangue não acumula consigo; remoção por fonte preserva outras
+  ---
+  duration_ms: 0.801321
+  type: 'test'
+  ...
+# Subtest: duração em rodadas, sustentação e um sustentado por vez
+ok 7 - duração em rodadas, sustentação e um sustentado por vez
+  ---
+  duration_ms: 1.064014
+  type: 'test'
+  ...
+# Subtest: Definhar exige resultado e aplica condição composta
+ok 8 - Definhar exige resultado e aplica condição composta
+  ---
+  duration_ms: 0.731942
+  type: 'test'
+  ...
+# Subtest: recursos e progressão
+ok 9 - recursos e progressão
+  ---
+  duration_ms: 0.52541
+  type: 'test'
+  ...
+# Subtest: inventário: equipar, desequipar, carga, modificação, maldição e Amaldiçoar Arma
+ok 10 - inventário: equipar, desequipar, carga, modificação, maldição e Amaldiçoar Arma
+  ---
+  duration_ms: 2.267998
+  type: 'test'
+  ...
+# Subtest: condições
+ok 11 - condições
+  ---
+  duration_ms: 0.42887
+  type: 'test'
+  ...
+# Subtest: rolagens: atributo zero, crítico, fórmulas seguras
+ok 12 - rolagens: atributo zero, crítico, fórmulas seguras
+  ---
+  duration_ms: 1.595119
+  type: 'test'
+  ...
+# Subtest: rolar ritual não gasta PE
+ok 13 - rolar ritual não gasta PE
+  ---
+  duration_ms: 2.530682
+  type: 'test'
+  ...
+# Subtest: combate: turnos, ataque crítico, bloqueio, escudo
+ok 14 - combate: turnos, ataque crítico, bloqueio, escudo
+  ---
+  duration_ms: 1.165729
+  type: 'test'
+  ...
+# Subtest: Homebrew e limite de uso
+ok 15 - Homebrew e limite de uso
+  ---
+  duration_ms: 0.729824
+  type: 'test'
+  ...
+# Subtest: salvar e restaurar; eventos de animação
+ok 16 - salvar e restaurar; eventos de animação
+  ---
+  duration_ms: 0.709733
+  type: 'test'
+  ...
+# Subtest: animador sem DOM não quebra; CSS cobre os cinco elementos
+ok 17 - animador sem DOM não quebra; CSS cobre os cinco elementos
+  ---
+  duration_ms: 0.590011
+  type: 'test'
+  ...
+# Subtest: suplemento: Sobrevivente por estágio e origens
+ok 18 - suplemento: Sobrevivente por estágio e origens
+  ---
+  duration_ms: 0.308935
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 46.866538

@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 3,
+ "categoria": "protecoes",
+ "totalRegistros": 3,
+ "registros": [
+  {
+   "id": "pro_escudo",
+   "nome": "Escudo",
+   "categoria": "Proteções",
+   "descricao": "Empunhado em uma mão, +2 na Defesa, acumula com proteção. Conta como proteção pesada para proficiência.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Defesa: +2",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": "+2",
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "empunhado",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "pro_protecao_leve",
+   "nome": "Proteção Leve",
+   "categoria": "Proteções",
+   "descricao": "Jaqueta de couro pesada ou colete de kevlar. +5 na Defesa. Sem proficiência: −2d20 em testes de Força e Agilidade.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Defesa: +5",
+   "categoriaItem": "I",
+   "espacos": 2,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": "+5",
+   "critico": null,
+   "danos": [
+    {
+     "dados": "2d20",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "equipada",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "pro_protecao_pesada",
+   "nome": "Proteção Pesada",
+   "categoria": "Proteções",
+   "descricao": "+10 na Defesa e resistência 2 a balístico, corte, impacto e perfuração; −5 em perícias com penalidade de carga. Sem proficiência: −2d20 em testes de Força e Agilidade.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 54–67",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": "Defesa: +10",
+   "categoriaItem": "II",
+   "espacos": 5,
+   "bonusCapacidade": null,
+   "elemento": null,
+   "alcance": null,
+   "municao": null,
+   "defesa": "+10",
+   "critico": null,
+   "danos": [
+    {
+     "dados": "2d20",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": "equipada",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.fisica",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "equipada",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "pericias_carga",
+     "operacao": "subtrair",
+     "valor": 5,
+     "condicao": "equipada",
+     "custoPE": null
+    }
+   ]
+  }
+ ]
+}

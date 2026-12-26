@@ -1,0 +1,964 @@
+{
+ "schemaVersion": 3,
+ "categoria": "pericias",
+ "totalRegistros": 28,
+ "registros": [
+  {
+   "id": "per_acrobacia",
+   "nome": "Acrobacia",
+   "categoria": "Perícia",
+   "descricao": "Proezas acrobáticas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 41",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": false,
+   "penalidadeCarga": true,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_acrobacia__amortecer_queda",
+     "nome": "Amortecer queda",
+     "treinamentoExigido": "veterano",
+     "dt": "15",
+     "acao": "reação",
+     "descricao": "Reduz o dano de queda em 1d6, mais 1d6 para cada 5 pontos acima da DT; se zerar o dano, cai de pé."
+    },
+    {
+     "id": "per_acrobacia__equilibrio",
+     "nome": "Equilíbrio",
+     "treinamentoExigido": null,
+     "dt": "10, 15 ou 20",
+     "acao": "movimento",
+     "descricao": "Anda por superfície precária (10 piso escorregadio, 15 estreita, 20 muito estreita): avança metade do deslocamento; falhando não avança, falhando por 5 ou mais cai. Sofrendo −1d20, avança o total. Fica desprevenido e testa de novo se sofrer dano."
+    },
+    {
+     "id": "per_acrobacia__escapar",
+     "nome": "Escapar",
+     "treinamentoExigido": null,
+     "dt": "Agi de quem amarrou +10, ou 30 (algemas)",
+     "acao": "completa",
+     "descricao": "Escapa de amarras."
+    },
+    {
+     "id": "per_acrobacia__levantar_se_rapidamente",
+     "nome": "Levantar-se rapidamente",
+     "treinamentoExigido": "treinado",
+     "dt": "20",
+     "acao": "livre",
+     "descricao": "Caído e com movimento disponível: passando, levanta como ação livre; falhando, gasta o movimento e segue caído."
+    },
+    {
+     "id": "per_acrobacia__passar_por_espaco_apertado",
+     "nome": "Passar por espaço apertado",
+     "treinamentoExigido": "treinado",
+     "dt": "25",
+     "acao": "completa",
+     "descricao": "Avança metade do deslocamento por lugar onde só a cabeça passaria."
+    },
+    {
+     "id": "per_acrobacia__passar_por_inimigo",
+     "nome": "Passar por inimigo",
+     "treinamentoExigido": null,
+     "dt": "oposto a Acrobacia, Iniciativa ou Luta (o melhor)",
+     "acao": "parte do movimento",
+     "descricao": "Atravessa o espaço do inimigo (terreno difícil); falhando, o movimento termina."
+    }
+   ]
+  },
+  {
+   "id": "per_adestramento",
+   "nome": "Adestramento",
+   "categoria": "Perícia",
+   "descricao": "Lidar com animais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 42",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_adestramento__acalmar_animal",
+     "nome": "Acalmar animal",
+     "treinamentoExigido": null,
+     "dt": "25",
+     "acao": "completa",
+     "descricao": "Acalma animal nervoso ou agressivo."
+    },
+    {
+     "id": "per_adestramento__cavalgar",
+     "nome": "Cavalgar",
+     "treinamentoExigido": null,
+     "dt": "0, 15 ou 20",
+     "acao": "movimento",
+     "descricao": "Montar é ação de movimento (livre com DT 20; falha por 5 ou mais derruba). Obstáculos: 15 pequenos ou terreno ruim, 20 grandes ou muito ruim; falha causa queda e 1d6. Galope: ação completa, avança um número de quadrados de 1,5m igual ao deslocamento da montaria mais o teste, em linha reta e sem terreno difícil."
+    },
+    {
+     "id": "per_adestramento__manejar_animal",
+     "nome": "Manejar animal",
+     "treinamentoExigido": null,
+     "dt": "15",
+     "acao": "movimento",
+     "descricao": "Faz o animal cumprir tarefa treinada; permite usar Adestramento como Pilotagem em veículos de tração animal."
+    }
+   ]
+  },
+  {
+   "id": "per_artes",
+   "nome": "Artes",
+   "categoria": "Perícia",
+   "descricao": "Expressão artística.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 42",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_artes__impressionar",
+     "nome": "Impressionar",
+     "treinamentoExigido": null,
+     "dt": "oposto a Vontade",
+     "acao": "minutos a horas",
+     "descricao": "Passando, +2 em perícias de Presença contra a pessoa na cena; falhando, −2 e sem nova tentativa na cena. Para uma plateia, um único teste usando o melhor bônus."
+    }
+   ]
+  },
+  {
+   "id": "per_atletismo",
+   "nome": "Atletismo",
+   "categoria": "Perícia",
+   "descricao": "Façanhas físicas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 42",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "For",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_atletismo__corrida",
+     "nome": "Corrida",
+     "treinamentoExigido": null,
+     "dt": null,
+     "acao": "completa",
+     "descricao": "Avança quadrados de 1,5m iguais ao deslocamento em quadrados mais o teste, em linha reta, sem terreno difícil, por rodadas iguais ao Vigor; depois Fortitude DT 5 (+5 por teste) ou fica fatigado."
+    },
+    {
+     "id": "per_atletismo__escalar",
+     "nome": "Escalar",
+     "treinamentoExigido": null,
+     "dt": "10, 15, 20 ou 25",
+     "acao": "movimento",
+     "descricao": "10 com apoios, 15 portão ou árvore, 20 muro com reentrâncias, 25 parede lisa. Avança metade do deslocamento (total sofrendo −1d20). Falha por 5 ou mais cai. Fica desprevenido; sofrendo dano testa de novo. Pode segurar aliado adjacente que cai (DT da superfície +5)."
+    },
+    {
+     "id": "per_atletismo__natacao",
+     "nome": "Natação",
+     "treinamentoExigido": null,
+     "dt": "10, 15 ou 20+",
+     "acao": "movimento",
+     "descricao": "10 água calma, 15 agitada, 20 ou mais tempestuosa. Passando avança metade; falhando boia; falhando por 5 ou mais afunda. Submerso, prende o fôlego por rodadas iguais ao Vigor, depois Fortitude DT 5 (+5 por teste) ou se afoga (0 PV). Sofre penalidade de carga."
+    },
+    {
+     "id": "per_atletismo__saltar",
+     "nome": "Saltar",
+     "treinamentoExigido": null,
+     "dt": "5 por 1,5m (distância); 15 por 1,5m (altura)",
+     "acao": "parte do movimento",
+     "descricao": "Sem 6m de impulso, DT +5."
+    }
+   ]
+  },
+  {
+   "id": "per_atualidades",
+   "nome": "Atualidades",
+   "categoria": "Perícia",
+   "descricao": "Conhecimentos gerais: política, esporte, entretenimento.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 43",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_atualidades__informacao",
+     "nome": "Informação",
+     "treinamentoExigido": null,
+     "dt": "15, 20 ou 25",
+     "acao": null,
+     "descricao": "15 comum, 20 específica, 25 quase desconhecida."
+    }
+   ]
+  },
+  {
+   "id": "per_ciencias",
+   "nome": "Ciências",
+   "categoria": "Perícia",
+   "descricao": "Matemática, física, química e biologia.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 43",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_ciencias__informacao",
+     "nome": "Informação",
+     "treinamentoExigido": null,
+     "dt": "20 ou 30",
+     "acao": null,
+     "descricao": "Simples sem teste; complexa DT 20; campo experimental DT 30."
+    }
+   ]
+  },
+  {
+   "id": "per_crime",
+   "nome": "Crime",
+   "categoria": "Perícia",
+   "descricao": "Atividades ilícitas. Arrombar e sabotar sem kit sofrem −5.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 43",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": true,
+   "penalidadeCarga": true,
+   "exigeKit": true,
+   "usos": [
+    {
+     "id": "per_crime__arrombar",
+     "nome": "Arrombar",
+     "treinamentoExigido": null,
+     "dt": "20, 25 ou 30",
+     "acao": "completa",
+     "descricao": "20 fechadura comum, 25 reforçada, 30 avançada."
+    },
+    {
+     "id": "per_crime__furto",
+     "nome": "Furto",
+     "treinamentoExigido": null,
+     "dt": "20",
+     "acao": "padrão",
+     "descricao": "Pega ou planta um objeto; a vítima testa Percepção contra o seu resultado."
+    },
+    {
+     "id": "per_crime__ocultar",
+     "nome": "Ocultar",
+     "treinamentoExigido": null,
+     "dt": "oposto a Percepção",
+     "acao": "padrão",
+     "descricao": "Esconde objeto em si; quem revistar recebe +10."
+    },
+    {
+     "id": "per_crime__sabotar",
+     "nome": "Sabotar",
+     "treinamentoExigido": "veterano",
+     "dt": "20 ou 30",
+     "acao": "1d4+1 completas",
+     "descricao": "20 simples, 30 complexa; falha por 5 ou mais dá errado. Pode fazer como ação completa sofrendo −1d20."
+    }
+   ]
+  },
+  {
+   "id": "per_diplomacia",
+   "nome": "Diplomacia",
+   "categoria": "Perícia",
+   "descricao": "Convencer com lábia e argumentos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 44",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_diplomacia__acalmar",
+     "nome": "Acalmar",
+     "treinamentoExigido": "treinado",
+     "dt": "20 (+5 por vez na cena)",
+     "acao": "padrão",
+     "descricao": "Estabiliza personagem adjacente enlouquecendo, que fica com 1 de Sanidade."
+    },
+    {
+     "id": "per_diplomacia__mudar_atitude",
+     "nome": "Mudar atitude",
+     "treinamentoExigido": null,
+     "dt": "oposto a Vontade",
+     "acao": "1 minuto",
+     "descricao": "Muda a atitude em um passo (dois se passar por 10 ou mais; piora se falhar por 5 ou mais). Como ação completa sofre −2d20. Uma vez por dia por pessoa."
+    },
+    {
+     "id": "per_diplomacia__persuasao",
+     "nome": "Persuasão",
+     "treinamentoExigido": null,
+     "dt": "20",
+     "acao": "1 minuto ou mais",
+     "descricao": "Obtém favor ou resposta; pedido custoso −5; perigoso −10 ou falha automática."
+    }
+   ]
+  },
+  {
+   "id": "per_enganacao",
+   "nome": "Enganação",
+   "categoria": "Perícia",
+   "descricao": "Blefes e trapaças.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 44",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": true,
+   "usos": [
+    {
+     "id": "per_enganacao__disfarce",
+     "nome": "Disfarce",
+     "treinamentoExigido": "treinado",
+     "dt": "oposto a Percepção",
+     "acao": "10 minutos",
+     "descricao": "Exige kit (sem ele −5). Imitando alguém específico, quem o conhece recebe +10."
+    },
+    {
+     "id": "per_enganacao__falsificacao",
+     "nome": "Falsificação",
+     "treinamentoExigido": "veterano",
+     "dt": "oposto a Percepção",
+     "acao": null,
+     "descricao": "Falsifica documento; complexo ou com assinatura sofre −2d20."
+    },
+    {
+     "id": "per_enganacao__fintar",
+     "nome": "Fintar",
+     "treinamentoExigido": "treinado",
+     "dt": "oposto a Reflexos",
+     "acao": "padrão",
+     "descricao": "Alvo em alcance curto fica desprevenido contra seu próximo ataque até o fim do seu próximo turno."
+    },
+    {
+     "id": "per_enganacao__insinuacao",
+     "nome": "Insinuação",
+     "treinamentoExigido": null,
+     "dt": "20",
+     "acao": null,
+     "descricao": "Passa mensagem disfarçada; outros podem opor Intuição."
+    },
+    {
+     "id": "per_enganacao__intriga",
+     "nome": "Intriga",
+     "treinamentoExigido": null,
+     "dt": "20 ou 30",
+     "acao": "1 dia ou mais",
+     "descricao": "Espalha um boato (30 se improvável); rastreável por Investigação contra o seu resultado."
+    },
+    {
+     "id": "per_enganacao__mentir",
+     "nome": "Mentir",
+     "treinamentoExigido": null,
+     "dt": "oposto a Intuição",
+     "acao": null,
+     "descricao": "Mentira muito implausível sofre −2d20."
+    }
+   ]
+  },
+  {
+   "id": "per_fortitude",
+   "nome": "Fortitude",
+   "categoria": "Perícia",
+   "descricao": "Resistir a efeitos que exigem vitalidade e prender o fôlego (DT 5 +5 por teste).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 45",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Vig",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  },
+  {
+   "id": "per_furtividade",
+   "nome": "Furtividade",
+   "categoria": "Perícia",
+   "descricao": "Discrição.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 45",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": false,
+   "penalidadeCarga": true,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_furtividade__esconder_se",
+     "nome": "Esconder-se",
+     "treinamentoExigido": null,
+     "dt": "oposto a Percepção",
+     "acao": "livre, no fim do turno",
+     "descricao": "Quem falhar não o percebe. Tendo se movido sofre −1d20 (evitável movendo só metade); após atacar ou chamar atenção, −3d20."
+    },
+    {
+     "id": "per_furtividade__seguir",
+     "nome": "Seguir",
+     "treinamentoExigido": null,
+     "dt": "oposto a Percepção",
+     "acao": null,
+     "descricao": "−5 sem esconderijos; vítima cautelosa recebe +5."
+    }
+   ]
+  },
+  {
+   "id": "per_iniciativa",
+   "nome": "Iniciativa",
+   "categoria": "Perícia",
+   "descricao": "Define a ordem de ação em cenas de ação.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 45",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  },
+  {
+   "id": "per_intimidacao",
+   "nome": "Intimidação",
+   "categoria": "Perícia",
+   "descricao": "Assustar ou coagir. São efeitos de medo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 45",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_intimidacao__assustar",
+     "nome": "Assustar",
+     "treinamentoExigido": "treinado",
+     "dt": "oposto a Vontade",
+     "acao": "padrão",
+     "descricao": "Alvo em alcance curto fica abalado pela cena; por 10 ou mais, apavorado 1 rodada e depois abalado. Não cumulativo."
+    },
+    {
+     "id": "per_intimidacao__coagir",
+     "nome": "Coagir",
+     "treinamentoExigido": null,
+     "dt": "oposto a Vontade",
+     "acao": "1 minuto ou mais",
+     "descricao": "Pessoa adjacente obedece; ordem perigosa dá +5 a ela ou falha. Fica hostil."
+    }
+   ]
+  },
+  {
+   "id": "per_intuicao",
+   "nome": "Intuição",
+   "categoria": "Perícia",
+   "descricao": "Empatia e sexto sentido.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 45",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_intuicao__perceber_mentira",
+     "nome": "Perceber mentira",
+     "treinamentoExigido": null,
+     "dt": "oposto a Enganação",
+     "acao": null,
+     "descricao": "Descobre se alguém mente."
+    },
+    {
+     "id": "per_intuicao__pressentimento",
+     "nome": "Pressentimento",
+     "treinamentoExigido": "treinado",
+     "dt": "20",
+     "acao": null,
+     "descricao": "Percebe índole de alguém ou algo estranho numa situação."
+    }
+   ]
+  },
+  {
+   "id": "per_investigacao",
+   "nome": "Investigação",
+   "categoria": "Perícia",
+   "descricao": "Descobrir pistas e informações.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 46",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_investigacao__interrogar",
+     "nome": "Interrogar",
+     "treinamentoExigido": null,
+     "dt": "20 ou 30",
+     "acao": "1 hora a 1 dia",
+     "descricao": "Geral sem teste; restrita 20; confidencial ou arriscada 30."
+    },
+    {
+     "id": "per_investigacao__procurar",
+     "nome": "Procurar",
+     "treinamentoExigido": null,
+     "dt": "15, 20 ou 30",
+     "acao": "completa a 1 dia",
+     "descricao": "15 discreto, 20 escondido, 30 muito bem escondido."
+    }
+   ]
+  },
+  {
+   "id": "per_luta",
+   "nome": "Luta",
+   "categoria": "Perícia",
+   "descricao": "Ataques corpo a corpo; DT é a Defesa do alvo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 46",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "For",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  },
+  {
+   "id": "per_medicina",
+   "nome": "Medicina",
+   "categoria": "Perícia",
+   "descricao": "Tratar ferimentos, doenças e venenos. Sem kit −5; em si mesmo −1d20.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 46",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": true,
+   "usos": [
+    {
+     "id": "per_medicina__primeiros_socorros",
+     "nome": "Primeiros socorros",
+     "treinamentoExigido": null,
+     "dt": "20 (+5 por vez na cena)",
+     "acao": "padrão",
+     "descricao": "Personagem adjacente morrendo e inconsciente perde as condições e fica com 1 PV."
+    },
+    {
+     "id": "per_medicina__cuidados_prolongados",
+     "nome": "Cuidados prolongados",
+     "treinamentoExigido": "veterano",
+     "dt": "20",
+     "acao": "ação de interlúdio",
+     "descricao": "Trata seres até o Intelecto; eles recuperam o dobro de PV ao dormir."
+    },
+    {
+     "id": "per_medicina__necropsia",
+     "nome": "Necropsia",
+     "treinamentoExigido": "treinado",
+     "dt": "20 (+10 causa rara)",
+     "acao": "10 minutos",
+     "descricao": "Determina causa e momento da morte."
+    },
+    {
+     "id": "per_medicina__tratamento",
+     "nome": "Tratamento",
+     "treinamentoExigido": "treinado",
+     "dt": "da doença ou veneno",
+     "acao": "completa",
+     "descricao": "Paciente recebe +5 na próxima Fortitude contra o efeito."
+    }
+   ]
+  },
+  {
+   "id": "per_ocultismo",
+   "nome": "Ocultismo",
+   "categoria": "Perícia",
+   "descricao": "Estudo do paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 47",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_ocultismo__identificar_criatura",
+     "nome": "Identificar criatura",
+     "treinamentoExigido": null,
+     "dt": "Presença Perturbadora",
+     "acao": "completa",
+     "descricao": "Descobre uma característica, mais uma a cada 5 acima; falha por 5 ou mais leva a conclusão errada."
+    },
+    {
+     "id": "per_ocultismo__identificar_item_amaldicoado",
+     "nome": "Identificar item amaldiçoado",
+     "treinamentoExigido": null,
+     "dt": "20",
+     "acao": "ação de interlúdio",
+     "descricao": "Como ação completa sofre −2d20."
+    },
+    {
+     "id": "per_ocultismo__identificar_ritual",
+     "nome": "Identificar ritual",
+     "treinamentoExigido": null,
+     "dt": "10 +5 por círculo",
+     "acao": "reação",
+     "descricao": "Reconhece o ritual sendo lançado."
+    },
+    {
+     "id": "per_ocultismo__informacao",
+     "nome": "Informação",
+     "treinamentoExigido": null,
+     "dt": "20 ou 30",
+     "acao": null,
+     "descricao": "Simples sem teste; complexa 20; mistérios 30."
+    }
+   ]
+  },
+  {
+   "id": "per_percepcao",
+   "nome": "Percepção",
+   "categoria": "Perícia",
+   "descricao": "Notar coisas com os sentidos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 47",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_percepcao__observar",
+     "nome": "Observar",
+     "treinamentoExigido": null,
+     "dt": "15 a 30",
+     "acao": null,
+     "descricao": "Vê o discreto ou escondido; contra Furtividade ou Crime usa o resultado deles; ler lábios DT 20."
+    },
+    {
+     "id": "per_percepcao__ouvir",
+     "nome": "Ouvir",
+     "treinamentoExigido": null,
+     "dt": "0, 15 ou mais",
+     "acao": null,
+     "descricao": "Conversa próxima 0, sussurros 15, através de porta +5; dormindo −2d20; ser invisível DT 20 ou Furtividade +10."
+    }
+   ]
+  },
+  {
+   "id": "per_pilotagem",
+   "nome": "Pilotagem",
+   "categoria": "Perícia",
+   "descricao": "Veículos terrestres e aquáticos (aéreos se veterano).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 47",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_pilotagem__pilotar",
+     "nome": "Pilotar",
+     "treinamentoExigido": null,
+     "dt": "15 ou 25",
+     "acao": "movimento por turno",
+     "descricao": "Comum sem teste; situação ruim 15 e terrível 25, por turno."
+    }
+   ]
+  },
+  {
+   "id": "per_pontaria",
+   "nome": "Pontaria",
+   "categoria": "Perícia",
+   "descricao": "Ataques à distância; DT é a Defesa do alvo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 47",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  },
+  {
+   "id": "per_profissao",
+   "nome": "Profissão",
+   "categoria": "Perícia",
+   "descricao": "Profissão específica definida com o mestre. Dá um item extra por missão: categoria I (treinado), II (veterano) ou III (expert).",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 47",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  },
+  {
+   "id": "per_reflexos",
+   "nome": "Reflexos",
+   "categoria": "Perícia",
+   "descricao": "Reagir rápido a armadilhas, explosões e fintas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 48",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Agi",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  },
+  {
+   "id": "per_religiao",
+   "nome": "Religião",
+   "categoria": "Perícia",
+   "descricao": "Teologia e religiões.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 48",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_religiao__acalmar",
+     "nome": "Acalmar",
+     "treinamentoExigido": null,
+     "dt": "20",
+     "acao": null,
+     "descricao": "Acalma personagem enlouquecendo, como Diplomacia."
+    },
+    {
+     "id": "per_religiao__informacao",
+     "nome": "Informação",
+     "treinamentoExigido": null,
+     "dt": "10, 20 ou 30",
+     "acao": null,
+     "descricao": "Mitos, profecias e relíquias."
+    },
+    {
+     "id": "per_religiao__rito",
+     "nome": "Rito",
+     "treinamentoExigido": "veterano",
+     "dt": "20",
+     "acao": null,
+     "descricao": "Realiza cerimônia religiosa."
+    }
+   ]
+  },
+  {
+   "id": "per_sobrevivencia",
+   "nome": "Sobrevivência",
+   "categoria": "Perícia",
+   "descricao": "Guiar-se e evitar perigos na natureza.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 48",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_sobrevivencia__acampamento",
+     "nome": "Acampamento",
+     "treinamentoExigido": "treinado",
+     "dt": "15, 20 ou 25",
+     "acao": null,
+     "descricao": "Abrigo e comida; clima ou região ruim −5 cumulativo. Permite alimentar-se e dormir ao relento."
+    },
+    {
+     "id": "per_sobrevivencia__identificar_animal",
+     "nome": "Identificar animal",
+     "treinamentoExigido": "treinado",
+     "dt": "20",
+     "acao": "completa",
+     "descricao": "Identifica animal exótico."
+    },
+    {
+     "id": "per_sobrevivencia__orientar_se",
+     "nome": "Orientar-se",
+     "treinamentoExigido": null,
+     "dt": "conforme terreno",
+     "acao": "1 por dia",
+     "descricao": "Passando avança o normal; falhando, metade; falhando por 5 ou mais, se perde."
+    },
+    {
+     "id": "per_sobrevivencia__rastrear",
+     "nome": "Rastrear",
+     "treinamentoExigido": "treinado",
+     "dt": "15, 20 ou 25",
+     "acao": "1 por dia",
+     "descricao": "15 grupo grande ou solo macio, 20 solo comum, 25 solo duro. Visibilidade ou clima ruim −1d20; DT +1 por dia; meio deslocamento."
+    }
+   ]
+  },
+  {
+   "id": "per_tatica",
+   "nome": "Tática",
+   "categoria": "Perícia",
+   "descricao": "Educação militar.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 48",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": [
+    {
+     "id": "per_tatica__analisar_terreno",
+     "nome": "Analisar terreno",
+     "treinamentoExigido": null,
+     "dt": "20",
+     "acao": "movimento",
+     "descricao": "Descobre cobertura, camuflagem ou terreno elevado."
+    },
+    {
+     "id": "per_tatica__plano_de_acao",
+     "nome": "Plano de ação",
+     "treinamentoExigido": "veterano",
+     "dt": "20",
+     "acao": "padrão",
+     "descricao": "Aliado em alcance médio recebe +5 em Iniciativa; se passar você na ordem, age logo depois de você."
+    }
+   ]
+  },
+  {
+   "id": "per_tecnologia",
+   "nome": "Tecnologia",
+   "categoria": "Perícia",
+   "descricao": "Eletrônica e informática. Uso cotidiano não exige teste.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 48",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Int",
+   "somenteTreinada": true,
+   "penalidadeCarga": false,
+   "exigeKit": true,
+   "usos": [
+    {
+     "id": "per_tecnologia__falsificacao",
+     "nome": "Falsificação",
+     "treinamentoExigido": "veterano",
+     "dt": "oposto a Percepção",
+     "acao": null,
+     "descricao": "Como em Enganação, para documentos eletrônicos."
+    },
+    {
+     "id": "per_tecnologia__hackear",
+     "nome": "Hackear",
+     "treinamentoExigido": null,
+     "dt": "15, 20 ou 25",
+     "acao": "1d4+1 completas",
+     "descricao": "15 pessoal, 20 profissional, 25 grande servidor; como ação completa −1d20; falha por 5 ou mais permite rastreio."
+    },
+    {
+     "id": "per_tecnologia__localizar_arquivo",
+     "nome": "Localizar arquivo",
+     "treinamentoExigido": null,
+     "dt": "15, 20 ou 25",
+     "acao": "completa a 1d6+2 completas",
+     "descricao": "Acha arquivo em sistema acessado, conforme o tamanho."
+    },
+    {
+     "id": "per_tecnologia__operar_dispositivo",
+     "nome": "Operar dispositivo",
+     "treinamentoExigido": null,
+     "dt": "15, 20 ou 25",
+     "acao": "1d4+1 completas",
+     "descricao": "Exige kit (sem ele −5); como ação completa −1d20."
+    }
+   ]
+  },
+  {
+   "id": "per_vontade",
+   "nome": "Vontade",
+   "categoria": "Perícia",
+   "descricao": "Resistir a efeitos mentais e conjurar em condições adversas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 49",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "atributo": "Pre",
+   "somenteTreinada": false,
+   "penalidadeCarga": false,
+   "exigeKit": false,
+   "usos": []
+  }
+ ]
+}

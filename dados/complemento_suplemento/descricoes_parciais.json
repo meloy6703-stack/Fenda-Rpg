@@ -1,0 +1,325 @@
+{
+  "rituais": [
+    [
+      "Esfolar",
+      "Sangue",
+      1,
+      48,
+      "Padrão; curto; 1 ser; instantânea; Reflexos parcial. Causa 3d4+3 de corte e sangramento; sucesso reduz dano à metade e evita condição.",
+      "+2 PE: médio, 5d4+5, explosão de 6 m; requer 2º círculo.",
+      "+5 PE: longo, 10d4+10, explosão de 6 m; resistência não evita condição; requer 3º círculo."
+    ],
+    [
+      "Sede de Adrenalina",
+      "Sangue",
+      2,
+      49,
+      "Reação; pessoal; instantânea. Repete teste falho de Acrobacia ou Atletismo usando Presença ou reduz dano de impacto em 20; uma vez por rodada; após reduzir queda a zero fica atordoado por uma rodada.",
+      "+3 PE: redução 40.",
+      "+7 PE: redução 70; 4º círculo e afinidade."
+    ],
+    [
+      "Odor da Caçada",
+      "Sangue",
+      3,
+      49,
+      "Padrão; pessoal; cena. Faro; +5 em testes de Atletismo e uma ação de esforço extra por rodada em perseguição como caçador; na próxima cena sofre fome e sede.",
+      "+4 PE: toque, 1 ser.",
+      "+9 PE: curto, até 5 seres; afinidade."
+    ],
+    [
+      "Martírio de Sangue",
+      "Sangue",
+      4,
+      50,
+      "Padrão; pessoal; duração veja texto. Faro, visão no escuro, cura acelerada 10, +10 em ataques, dano corpo a corpo e Defesa, 30 PV temporários, ataques desarmados letais com um dado adicional; não conjura rituais e sofre penalidade em interação social. Transformação irreversível ao fim da cena. ",
+      null,
+      "+5 PE: bônus +20 e 50 PV temporários; afinidade."
+    ],
+    [
+      "Apagar as Luzes",
+      "Morte",
+      1,
+      50,
+      "Padrão; pessoal; instantânea. Apaga fontes de luz em alcance curto, criando penumbra ou escuridão; visão no escuro até fim da cena.",
+      "+2 PE: alcance longo; 2º círculo.",
+      "+5 PE: como discente e até cinco outros seres ganham visão no escuro; 3º círculo."
+    ],
+    [
+      "Língua Morta",
+      "Morte",
+      2,
+      51,
+      "Padrão; toque; cadáver; sustentada. Uma pergunta por rodada, até três; ao final vira esqueleto de Lodo. Respostas dependem do mestre e do estado do cadáver.",
+      "+3 PE: quatro rodadas; vira enraizado.",
+      "+7 PE: cinco rodadas; vira marionete; 4º círculo e afinidade."
+    ],
+    [
+      "Fedor Pútrido",
+      "Morte",
+      3,
+      52,
+      "Padrão; pessoal; sustentada. Animais se afastam; penalidade em Diplomacia; +5 em Furtividade, Enganação para disfarce e visibilidade reduzida quando imóvel. Cada rodada causa 1d4 de Morte ignorando resistência.",
+      "+4 PE: toque, 1 voluntário.",
+      "+9 PE: curto, até 5 voluntários; afinidade."
+    ],
+    [
+      "Singularidade Temporal",
+      "Morte",
+      4,
+      52,
+      "Padrão; curto; objeto não paranormal Médio; instantânea. Acelera decomposição, podendo danificar ou destruir; objeto em uso permite Fortitude do portador.",
+      "+5 PE: objeto Grande.",
+      "+10 PE: objeto Enorme."
+    ],
+    [
+      "Desfazer Sinapses",
+      "Conhecimento",
+      1,
+      53,
+      "Padrão; curto; 1 ser; instantânea; Vontade parcial. 2d6+2 de Conhecimento e frustrado por uma rodada; sucesso reduz dano à metade e evita condição.",
+      "+2 PE: longo, 3d6+3, até cinco seres; 2º círculo.",
+      "+5 PE: 8d6+8 e esmorecido; sucesso deixa frustrado; 3º círculo."
+    ],
+    [
+      "Aurora da Verdade",
+      "Conhecimento",
+      2,
+      53,
+      "Padrão; curto; esfera de 3 m; sustentada; Vontade parcial. Seres na área devem dizer a verdade se falharem; podem calar. Revela seres escondidos, camuflados ou invisíveis.",
+      "+3 PE: médio, esfera 9 m, conjurador imune.",
+      "+7 PE: longo, cena, ouve tudo na área; 4º círculo e afinidade."
+    ],
+    [
+      "Relembrar Fragmento",
+      "Conhecimento",
+      3,
+      54,
+      "Padrão; toque; objeto; instantânea. Restaura informação escrita ilegível enquanto tocado; não recupera destruição paranormal.",
+      "+4 PE: restauração até fim da missão.",
+      "+9 PE: permite alterar informação de modo convincente até fim da missão; afinidade."
+    ],
+    [
+      "Pronunciar Sigilo",
+      "Conhecimento",
+      4,
+      54,
+      "Padrão; curto; 1 ser; instantânea; Vontade parcial. Escolha esquecer (atordoado 1d4+1 rodadas; sucesso desprevenido), cegar (sucesso ofuscado 1d4 rodadas) ou inexistir (desaparece 1d4+1 rodadas, sucesso uma rodada; uma vez por cena por alvo).",
+      "+5 PE: extremo.",
+      "+10 PE: até cinco seres; afinidade."
+    ],
+    [
+      "Overclock",
+      "Energia",
+      1,
+      55,
+      "Reação; pessoal; instantânea. Após falhar em Tecnologia com eletrônico, permite desafio de estátua conduzido pelo mestre para obter informação; falha gera distorções.",
+      "+2 PE: falha apenas após dois erros; 2º círculo.",
+      "+5 PE: três erros; 3º círculo."
+    ],
+    [
+      "Tremeluzir",
+      "Energia",
+      2,
+      55,
+      "Padrão; pessoal; sustentada. Atravessa sólidos com ação de movimento; 25% de chance de falha. Em perseguição corta caminho sem penalidade. Sofre 1d4 de Energia por rodada ignorando resistência; 1d4 adicional se terminar dentro de sólido.",
+      "+3 PE: toque, 1 voluntário.",
+      "+7 PE: curto, até cinco voluntários; 4º círculo."
+    ],
+    [
+      "Mutar",
+      "Energia",
+      3,
+      56,
+      "Padrão; pessoal; cena. Suprime sons produzidos e ouvidos pelo alvo; +10 em Furtividade e reduz visibilidade em furtividade em 1, a critério do mestre.",
+      "+4 PE: toque, 1 ser.",
+      "+9 PE: curto, até cinco seres; afinidade em Energia."
+    ],
+    [
+      "Milagre Ionizante",
+      "Energia",
+      4,
+      56,
+      "Completa; toque; 1 ser; instantânea. Remove uma condição elegível ou doença/veneno; não remove efeitos de Energia ou permanentes. Alvo testa Fortitude DT 30 ou contrai vírus do infecticídio.",
+      null,
+      null
+    ]
+  ],
+  "trilhas": [
+    [
+      "Agente Secreto",
+      "Combatente",
+      15,
+      "Infiltração e autoridade institucional.",
+      "Carteirada|O Sorriso|Método Investigativo|Multifacetado"
+    ],
+    [
+      "Caçador",
+      "Combatente",
+      16,
+      "Rastreia criaturas e explora suas fraquezas.",
+      "Rastrear o Paranormal|Estudar Fraquezas|Atacar das Sombras|Estudar a Presa"
+    ],
+    [
+      "Monstruoso",
+      "Combatente",
+      17,
+      "Transformação paranormal progressiva por elemento; usa progressão de NEX especial.",
+      "Ser Amaldiçoado|Ser Macabro|Ser Assustador|Ser Aterrorizante"
+    ],
+    [
+      "Bibliotecário",
+      "Especialista",
+      23,
+      "Pesquisa, leitura e conhecimento aplicado.",
+      "Conhecimento Prático|Leitor Contumaz|Rato de Biblioteca|A Força do Saber"
+    ],
+    [
+      "Perseverante",
+      "Especialista",
+      24,
+      "Sobrevivência, fuga e resistência.",
+      "Soluções Improvisadas|Fuga Obstinada|Determinação Inquestionável|Só Mais um Passo"
+    ],
+    [
+      "Muambeiro",
+      "Especialista",
+      25,
+      "Fabricação, reparos e improvisação de equipamento.",
+      "Macete|Fabricação Própria|Laboratório de Campo|Achado Conveniente"
+    ],
+    [
+      "Exorcista",
+      "Ocultista",
+      27,
+      "Fé e rituais de proteção.",
+      "Revelação do Mal|Poder da Fé|Pararreligiosidade|Chagas da Resistência"
+    ],
+    [
+      "Possuído",
+      "Ocultista",
+      28,
+      "Entidade interior, pontos de possessão e poderes elementais.",
+      "Poder Não Desejado|As Vozes Dentro de Mim|Ele Me Ensina|Tornamo-nos Um"
+    ],
+    [
+      "Parapsicólogo",
+      "Ocultista",
+      29,
+      "Psicologia aplicada ao paranormal; exige Profissão (psicólogo).",
+      "Terapia|Palavras-chave|Reprogramação Mental|A Sanidade Está em Você"
+    ]
+  ],
+  "armas": [
+    [
+      "Pregador Pneumático",
+      "0",
+      "1d4",
+      "20/x4",
+      "Curto",
+      "Perfuração",
+      1,
+      "Simples, disparo uma mão; capacidade para 30 pregos ou uma missão inteira."
+    ],
+    [
+      "Estilingue",
+      "0",
+      "1d4",
+      "20/x2",
+      "Curto",
+      "Impacto",
+      1,
+      "Simples, disparo duas mãos; soma Força ao dano; pedras ou esferas; pode lançar granadas em alcance longo."
+    ],
+    [
+      "Revólver Compacto",
+      "I",
+      "2d4",
+      "19/x3",
+      "Curto",
+      "Balístico",
+      1,
+      "Arma de fogo leve; treinado em Crime pode carregar sem ocupar espaço; capacidade 5 balas."
+    ],
+    [
+      "Baioneta",
+      "0",
+      "1d4",
+      "19/x2",
+      null,
+      "Perfuração",
+      1,
+      "Tática leve; ação de movimento para fixar em arma de fogo de duas mãos; dano passa a 1d6; penalidade de um dado em ataques à distância com arma equipada."
+    ],
+    [
+      "Faca Tática",
+      "0",
+      "1d6",
+      "19/x2",
+      "Curto",
+      "Corte",
+      1,
+      "Tática leve; +2 no ataque de contra-ataque; ao bloquear, 2 PE e sacrificar a faca para +5 RD."
+    ],
+    [
+      "Gancho de Carne",
+      "0",
+      "1d4",
+      "20/x4",
+      null,
+      "Perfuração",
+      1,
+      "Tática leve; pode prender corda e arremessar para fixar a até 4,5 m."
+    ],
+    [
+      "Bastão Policial",
+      "0",
+      "1d6",
+      "20/x2",
+      "Curto",
+      "Impacto",
+      1,
+      "Tática uma mão; ao esquivar com bastão, +1 Defesa; arma ágil."
+    ],
+    [
+      "Picareta",
+      "0",
+      "1d6",
+      "20/x4",
+      null,
+      "Perfuração",
+      1,
+      "Tática uma mão; ferramenta de escavação."
+    ],
+    [
+      "Shuriken",
+      "0",
+      "1d4",
+      "20/x2",
+      "Curto",
+      "Perfuração",
+      0.5,
+      "Tática arremesso; treinado em Luta pode gastar 1 PE uma vez por rodada para atacar outro alvo no alcance; pacote 10."
+    ],
+    [
+      "Pistola Pesada",
+      "I",
+      "2d8",
+      "18/x2",
+      "Curto",
+      "Balístico",
+      1,
+      "Tática fogo uma mão; penalidade de um dado no ataque, anulada usando duas mãos; capacidade 10 balas."
+    ],
+    [
+      "Espingarda de Cano Duplo",
+      "I",
+      "4d6",
+      "20/x3",
+      "Curto",
+      "Balístico",
+      2,
+      "Tática fogo duas mãos; dois cartuchos; disparar ambos impõe penalidade de um dado e aumenta dano para 6d6."
+    ]
+  ]
+}

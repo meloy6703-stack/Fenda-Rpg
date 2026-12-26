@@ -1,0 +1,85 @@
+{
+ "fonte": "Sobrevivendo ao Horror, páginas impressas 7–61",
+ "status": "origens e Sobrevivente incluídos; restante ainda não transcrito",
+ "ausentes": {
+  "trilhas": [
+   "Agente Secreto",
+   "Caçador",
+   "Monstruoso",
+   "Bibliotecário",
+   "Perseverante",
+   "Muambeiro",
+   "Exorcista",
+   "Possuído",
+   "Parapsicólogo"
+  ],
+  "poderes_paranormais": [
+   "Absorver Conhecimento",
+   "Antecipar Vitalidade",
+   "Apatia Herege",
+   "Aura de Pavor",
+   "Conexão Empática",
+   "Espreitar da Besta",
+   "Instintos Sanguinários",
+   "Valer-se do Caos"
+  ],
+  "rituais": [
+   "Esfolar",
+   "Sede de Adrenalina",
+   "Odor da Caçada",
+   "Martírio de Sangue",
+   "Apagar as Luzes",
+   "Língua Morta",
+   "Fedor Pútrido",
+   "Singularidade Temporal",
+   "Desfazer Sinapses",
+   "Aurora da Verdade",
+   "Relembrar Fragmento",
+   "Pronunciar Sigilo",
+   "Overclock",
+   "Tremeluzir",
+   "Mutar",
+   "Milagre Ionizante"
+  ],
+  "armas": [
+   "Baioneta",
+   "Bastão Policial",
+   "Espingarda de Cano Duplo",
+   "Estilingue",
+   "Faca Tática",
+   "Gancho de Carne",
+   "Picareta",
+   "Pistola Pesada",
+   "Pregador Pneumático",
+   "Revólver Compacto",
+   "Shuriken"
+  ],
+  "itens_amaldicoados": [
+   "Ampulheta do Tempo Sofrido",
+   "Arreio Neural",
+   "Câmera Obscura",
+   "Centrifugador Existencial",
+   "Conector de Membros",
+   "Dose d’A Praga",
+   "Enxame Fantasmagórico",
+   "Espelho Refletor",
+   "Fuzil Alheio",
+   "Injeção de Lodo",
+   "Instantâneo Mortal",
+   "Mandíbula Agonizante",
+   "A Primeira Adaga",
+   "Projétil de Lodo",
+   "Rádio Chiador",
+   "Repositório do Fracasso",
+   "Retalho Tenebroso",
+   "Tábula do Saber Custoso"
+  ]
+ },
+ "outras_pendencias": [
+  "poderes de classe e gerais",
+  "habilidades de trilha",
+  "equipamentos gerais",
+  "oito origens anteriores sem fonte",
+  "Barganha Insana"
+ ]
+}

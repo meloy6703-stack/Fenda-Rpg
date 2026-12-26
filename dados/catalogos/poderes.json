@@ -1,0 +1,538 @@
+{
+ "schemaVersion": 3,
+ "categoria": "poderes",
+ "totalRegistros": 106,
+ "observacao": "Somente referências; o conteúdo fica em habilidades.json.",
+ "registros": [
+  {
+   "id": "pdr_armamentopesadocombatente",
+   "habilidadeId": "armamentopesadocombatente",
+   "nome": "Armamento Pesado"
+  },
+  {
+   "id": "pdr_artistamarcialcombatente",
+   "habilidadeId": "artistamarcialcombatente",
+   "nome": "Artista Marcial"
+  },
+  {
+   "id": "pdr_ataquedeoportunidadecombatente",
+   "habilidadeId": "ataquedeoportunidadecombatente",
+   "nome": "Ataque de Oportunidade"
+  },
+  {
+   "id": "pdr_combatercomduasarmascombatente",
+   "habilidadeId": "combatercomduasarmascombatente",
+   "nome": "Combater com Duas Armas"
+  },
+  {
+   "id": "pdr_combatedefensivocombatente",
+   "habilidadeId": "combatedefensivocombatente",
+   "nome": "Combate Defensivo"
+  },
+  {
+   "id": "pdr_golpedemolidorcombatente",
+   "habilidadeId": "golpedemolidorcombatente",
+   "nome": "Golpe Demolidor"
+  },
+  {
+   "id": "pdr_golpepesadocombatente",
+   "habilidadeId": "golpepesadocombatente",
+   "nome": "Golpe Pesado"
+  },
+  {
+   "id": "pdr_incansavelcombatente",
+   "habilidadeId": "incansavelcombatente",
+   "nome": "Incansável"
+  },
+  {
+   "id": "pdr_prestezaatleticacombatente",
+   "habilidadeId": "prestezaatleticacombatente",
+   "nome": "Presteza Atlética"
+  },
+  {
+   "id": "pdr_protecaopesadacombatente",
+   "habilidadeId": "protecaopesadacombatente",
+   "nome": "Proteção Pesada"
+  },
+  {
+   "id": "pdr_reflexosdefensivoscombatente",
+   "habilidadeId": "reflexosdefensivoscombatente",
+   "nome": "Reflexos Defensivos"
+  },
+  {
+   "id": "pdr_saquerapidocombatente",
+   "habilidadeId": "saquerapidocombatente",
+   "nome": "Saque Rápido"
+  },
+  {
+   "id": "pdr_segurarogatilhocombatente",
+   "habilidadeId": "segurarogatilhocombatente",
+   "nome": "Segurar o Gatilho"
+  },
+  {
+   "id": "pdr_sentidotaticocombatente",
+   "habilidadeId": "sentidotaticocombatente",
+   "nome": "Sentido Tático"
+  },
+  {
+   "id": "pdr_tanquedeguerracombatente",
+   "habilidadeId": "tanquedeguerracombatente",
+   "nome": "Tanque de Guerra"
+  },
+  {
+   "id": "pdr_tirocerteirocombatente",
+   "habilidadeId": "tirocerteirocombatente",
+   "nome": "Tiro Certeiro"
+  },
+  {
+   "id": "pdr_tirodecoberturacombatente",
+   "habilidadeId": "tirodecoberturacombatente",
+   "nome": "Tiro de Cobertura"
+  },
+  {
+   "id": "pdr_transcendercombatente",
+   "habilidadeId": "transcendercombatente",
+   "nome": "Transcender"
+  },
+  {
+   "id": "pdr_treinamentoempericiacombatente",
+   "habilidadeId": "treinamentoempericiacombatente",
+   "nome": "Treinamento em Perícia"
+  },
+  {
+   "id": "pdr_artistamarcialespecialista",
+   "habilidadeId": "artistamarcialespecialista",
+   "nome": "Artista Marcial"
+  },
+  {
+   "id": "pdr_balisticaavancadaespecialista",
+   "habilidadeId": "balisticaavancadaespecialista",
+   "nome": "Balística Avançada"
+  },
+  {
+   "id": "pdr_conhecimentoaplicadoespecialista",
+   "habilidadeId": "conhecimentoaplicadoespecialista",
+   "nome": "Conhecimento Aplicado"
+  },
+  {
+   "id": "pdr_hackerespecialista",
+   "habilidadeId": "hackerespecialista",
+   "nome": "Hacker"
+  },
+  {
+   "id": "pdr_maosrapidasespecialista",
+   "habilidadeId": "maosrapidasespecialista",
+   "nome": "Mãos Rápidas"
+  },
+  {
+   "id": "pdr_mochiladeutilidadesespecialista",
+   "habilidadeId": "mochiladeutilidadesespecialista",
+   "nome": "Mochila de Utilidades"
+  },
+  {
+   "id": "pdr_movimentotaticoespecialista",
+   "habilidadeId": "movimentotaticoespecialista",
+   "nome": "Movimento Tático"
+  },
+  {
+   "id": "pdr_natrilhacertaespecialista",
+   "habilidadeId": "natrilhacertaespecialista",
+   "nome": "Na Trilha Certa"
+  },
+  {
+   "id": "pdr_nerdespecialista",
+   "habilidadeId": "nerdespecialista",
+   "nome": "Nerd"
+  },
+  {
+   "id": "pdr_ninjaurbanoespecialista",
+   "habilidadeId": "ninjaurbanoespecialista",
+   "nome": "Ninja Urbano"
+  },
+  {
+   "id": "pdr_pensamentoagilespecialista",
+   "habilidadeId": "pensamentoagilespecialista",
+   "nome": "Pensamento Ágil"
+  },
+  {
+   "id": "pdr_peritoemexplosivosespecialista",
+   "habilidadeId": "peritoemexplosivosespecialista",
+   "nome": "Perito em Explosivos"
+  },
+  {
+   "id": "pdr_primeiraimpressaoespecialista",
+   "habilidadeId": "primeiraimpressaoespecialista",
+   "nome": "Primeira Impressão"
+  },
+  {
+   "id": "pdr_transcenderespecialista",
+   "habilidadeId": "transcenderespecialista",
+   "nome": "Transcender"
+  },
+  {
+   "id": "pdr_treinamentoempericiaespecialista",
+   "habilidadeId": "treinamentoempericiaespecialista",
+   "nome": "Treinamento em Perícia"
+  },
+  {
+   "id": "pdr_camuflarocultismoocultista",
+   "habilidadeId": "camuflarocultismoocultista",
+   "nome": "Camuflar Ocultismo"
+  },
+  {
+   "id": "pdr_criarseloocultista",
+   "habilidadeId": "criarseloocultista",
+   "nome": "Criar Selo"
+  },
+  {
+   "id": "pdr_envoltoemmisterioocultista",
+   "habilidadeId": "envoltoemmisterioocultista",
+   "nome": "Envolto em Mistério"
+  },
+  {
+   "id": "pdr_especialistaemelementoocultista",
+   "habilidadeId": "especialistaemelementoocultista",
+   "nome": "Especialista em Elemento"
+  },
+  {
+   "id": "pdr_ferramentasparanormaisocultista",
+   "habilidadeId": "ferramentasparanormaisocultista",
+   "nome": "Ferramentas Paranormais"
+  },
+  {
+   "id": "pdr_fluxodepoderocultista",
+   "habilidadeId": "fluxodepoderocultista",
+   "nome": "Fluxo de Poder"
+  },
+  {
+   "id": "pdr_guiadopeloparanormalocultista",
+   "habilidadeId": "guiadopeloparanormalocultista",
+   "nome": "Guiado pelo Paranormal"
+  },
+  {
+   "id": "pdr_identificacaoparanormalocultista",
+   "habilidadeId": "identificacaoparanormalocultista",
+   "nome": "Identificação Paranormal"
+  },
+  {
+   "id": "pdr_improvisarcomponentesocultista",
+   "habilidadeId": "improvisarcomponentesocultista",
+   "nome": "Improvisar Componentes"
+  },
+  {
+   "id": "pdr_intuicaoparanormalocultista",
+   "habilidadeId": "intuicaoparanormalocultista",
+   "nome": "Intuição Paranormal"
+  },
+  {
+   "id": "pdr_mestreemelementoocultista",
+   "habilidadeId": "mestreemelementoocultista",
+   "nome": "Mestre em Elemento"
+  },
+  {
+   "id": "pdr_ritualpotenteocultista",
+   "habilidadeId": "ritualpotenteocultista",
+   "nome": "Ritual Potente"
+  },
+  {
+   "id": "pdr_ritualprediletoocultista",
+   "habilidadeId": "ritualprediletoocultista",
+   "nome": "Ritual Predileto"
+  },
+  {
+   "id": "pdr_tatuagemritualisticaocultista",
+   "habilidadeId": "tatuagemritualisticaocultista",
+   "nome": "Tatuagem Ritualística"
+  },
+  {
+   "id": "pdr_transcenderocultista",
+   "habilidadeId": "transcenderocultista",
+   "nome": "Transcender"
+  },
+  {
+   "id": "pdr_treinamentoempericiaocultista",
+   "habilidadeId": "treinamentoempericiaocultista",
+   "nome": "Treinamento em Perícia"
+  },
+  {
+   "id": "pdr_aprenderritual",
+   "habilidadeId": "aprenderritual",
+   "nome": "Aprender Ritual"
+  },
+  {
+   "id": "pdr_resistiraelemento",
+   "habilidadeId": "resistiraelemento",
+   "nome": "Resistir a <Elemento>"
+  },
+  {
+   "id": "pdr_expansaodeconhecimento",
+   "habilidadeId": "expansaodeconhecimento",
+   "nome": "Expansão de Conhecimento"
+  },
+  {
+   "id": "pdr_percepcaoparanormal",
+   "habilidadeId": "percepcaoparanormal",
+   "nome": "Percepção Paranormal"
+  },
+  {
+   "id": "pdr_precognicao",
+   "habilidadeId": "precognicao",
+   "nome": "Precognição"
+  },
+  {
+   "id": "pdr_sensitivo",
+   "habilidadeId": "sensitivo",
+   "nome": "Sensitivo"
+  },
+  {
+   "id": "pdr_visaodooculto",
+   "habilidadeId": "visaodooculto",
+   "nome": "Visão do Oculto"
+  },
+  {
+   "id": "pdr_afortunado",
+   "habilidadeId": "afortunado",
+   "nome": "Afortunado"
+  },
+  {
+   "id": "pdr_campoprotetor",
+   "habilidadeId": "campoprotetor",
+   "nome": "Campo Protetor"
+  },
+  {
+   "id": "pdr_causalidadefortuita",
+   "habilidadeId": "causalidadefortuita",
+   "nome": "Causalidade Fortuita"
+  },
+  {
+   "id": "pdr_golpedesorte",
+   "habilidadeId": "golpedesorte",
+   "nome": "Golpe de Sorte"
+  },
+  {
+   "id": "pdr_manipularentropia",
+   "habilidadeId": "manipularentropia",
+   "nome": "Manipular Entropia"
+  },
+  {
+   "id": "pdr_encararamorte",
+   "habilidadeId": "encararamorte",
+   "nome": "Encarar a Morte"
+  },
+  {
+   "id": "pdr_escapardamorte",
+   "habilidadeId": "escapardamorte",
+   "nome": "Escapar da Morte"
+  },
+  {
+   "id": "pdr_potencialaprimorado",
+   "habilidadeId": "potencialaprimorado",
+   "nome": "Potencial Aprimorado"
+  },
+  {
+   "id": "pdr_potencialreaproveitado",
+   "habilidadeId": "potencialreaproveitado",
+   "nome": "Potencial Reaproveitado"
+  },
+  {
+   "id": "pdr_surtotemporal",
+   "habilidadeId": "surtotemporal",
+   "nome": "Surto Temporal"
+  },
+  {
+   "id": "pdr_anatomiainsana",
+   "habilidadeId": "anatomiainsana",
+   "nome": "Anatomia Insana"
+  },
+  {
+   "id": "pdr_armadesangue",
+   "habilidadeId": "armadesangue",
+   "nome": "Arma de Sangue"
+  },
+  {
+   "id": "pdr_sanguedeferro",
+   "habilidadeId": "sanguedeferro",
+   "nome": "Sangue de Ferro"
+  },
+  {
+   "id": "pdr_sanguefervente",
+   "habilidadeId": "sanguefervente",
+   "nome": "Sangue Fervente"
+  },
+  {
+   "id": "pdr_sanguevivo",
+   "habilidadeId": "sanguevivo",
+   "nome": "Sangue Vivo"
+  },
+  {
+   "id": "pdr_saberepoderacademico",
+   "habilidadeId": "saberepoderacademico",
+   "nome": "Saber é Poder"
+  },
+  {
+   "id": "pdr_tecnicamedicinalagentedesaude",
+   "habilidadeId": "tecnicamedicinalagentedesaude",
+   "nome": "Técnica Medicinal"
+  },
+  {
+   "id": "pdr_vislumbresdopassadoamnesico",
+   "habilidadeId": "vislumbresdopassadoamnesico",
+   "nome": "Vislumbres do Passado"
+  },
+  {
+   "id": "pdr_magnumopusartista",
+   "habilidadeId": "magnumopusartista",
+   "nome": "Magnum Opus"
+  },
+  {
+   "id": "pdr_110atleta",
+   "habilidadeId": "110atleta",
+   "nome": "110%"
+  },
+  {
+   "id": "pdr_ingredientesecretochef",
+   "habilidadeId": "ingredientesecretochef",
+   "nome": "Ingrediente Secreto"
+  },
+  {
+   "id": "pdr_investigacaocientificacientistaforense",
+   "habilidadeId": "investigacaocientificacientistaforense",
+   "nome": "Investigação Científica"
+  },
+  {
+   "id": "pdr_ocrimecompensacriminoso",
+   "habilidadeId": "ocrimecompensacriminoso",
+   "nome": "O Crime Compensa"
+  },
+  {
+   "id": "pdr_tracosdooutroladocultistaarrependido",
+   "habilidadeId": "tracosdooutroladocultistaarrependido",
+   "nome": "Traços do Outro Lado"
+  },
+  {
+   "id": "pdr_calejadodesgarrado",
+   "habilidadeId": "calejadodesgarrado",
+   "nome": "Calejado"
+  },
+  {
+   "id": "pdr_destemidoduble",
+   "habilidadeId": "destemidoduble",
+   "nome": "Destemido"
+  },
+  {
+   "id": "pdr_ferramentafavoritaengenheiro",
+   "habilidadeId": "ferramentafavoritaengenheiro",
+   "nome": "Ferramenta Favorita"
+  },
+  {
+   "id": "pdr_bagagemdeleituraescritor",
+   "habilidadeId": "bagagemdeleituraescritor",
+   "nome": "Bagagem de Leitura"
+  },
+  {
+   "id": "pdr_processootimizadoexecutivo",
+   "habilidadeId": "processootimizadoexecutivo",
+   "nome": "Processo Otimizado"
+  },
+  {
+   "id": "pdr_fraternidadegauderiagauderioabutre",
+   "habilidadeId": "fraternidadegauderiagauderioabutre",
+   "nome": "Fraternidade Gaudéria"
+  },
+  {
+   "id": "pdr_mobilidadeacrobaticaginasta",
+   "habilidadeId": "mobilidadeacrobaticaginasta",
+   "nome": "Mobilidade Acrobática"
+  },
+  {
+   "id": "pdr_faroparapistasinvestigador",
+   "habilidadeId": "faroparapistasinvestigador",
+   "nome": "Faro para Pistas"
+  },
+  {
+   "id": "pdr_fontesconfiaveisjornalista",
+   "habilidadeId": "fontesconfiaveisjornalista",
+   "nome": "Fontes Confiáveis"
+  },
+  {
+   "id": "pdr_maopesadalutador",
+   "habilidadeId": "maopesadalutador",
+   "nome": "Mão Pesada"
+  },
+  {
+   "id": "pdr_patrocinadordaordemmagnata",
+   "habilidadeId": "patrocinadordaordemmagnata",
+   "nome": "Patrocinador da Ordem"
+  },
+  {
+   "id": "pdr_posicaodecombatemercenario",
+   "habilidadeId": "posicaodecombatemercenario",
+   "nome": "Posição de Combate"
+  },
+  {
+   "id": "pdr_parabellummilitar",
+   "habilidadeId": "parabellummilitar",
+   "nome": "Para Bellum"
+  },
+  {
+   "id": "pdr_ferramentadetrabalhooperario",
+   "habilidadeId": "ferramentadetrabalhooperario",
+   "nome": "Ferramenta de Trabalho"
+  },
+  {
+   "id": "pdr_patrulhapolicial",
+   "habilidadeId": "patrulhapolicial",
+   "nome": "Patrulha"
+  },
+  {
+   "id": "pdr_auladecampoprofessor",
+   "habilidadeId": "auladecampoprofessor",
+   "nome": "Aula de Campo"
+  },
+  {
+   "id": "pdr_acalentarreligioso",
+   "habilidadeId": "acalentarreligioso",
+   "nome": "Acalentar"
+  },
+  {
+   "id": "pdr_antessorevoltado",
+   "habilidadeId": "antessorevoltado",
+   "nome": "Antes Só"
+  },
+  {
+   "id": "pdr_espiritocivicoservidorpublico",
+   "habilidadeId": "espiritocivicoservidorpublico",
+   "nome": "Espírito Cívico"
+  },
+  {
+   "id": "pdr_eujasabiateoricodaconspiracao",
+   "habilidadeId": "eujasabiateoricodaconspiracao",
+   "nome": "Eu Já Sabia"
+  },
+  {
+   "id": "pdr_motordebuscati",
+   "habilidadeId": "motordebuscati",
+   "nome": "Motor de Busca"
+  },
+  {
+   "id": "pdr_desbravadortrabalhadorrural",
+   "habilidadeId": "desbravadortrabalhadorrural",
+   "nome": "Desbravador"
+  },
+  {
+   "id": "pdr_impostortrambiqueiro",
+   "habilidadeId": "impostortrambiqueiro",
+   "nome": "Impostor"
+  },
+  {
+   "id": "pdr_dedicacaouniversitario",
+   "habilidadeId": "dedicacaouniversitario",
+   "nome": "Dedicação"
+  },
+  {
+   "id": "pdr_cicatrizespsicologicasvitima",
+   "habilidadeId": "cicatrizespsicologicasvitima",
+   "nome": "Cicatrizes Psicológicas"
+  }
+ ]
+}

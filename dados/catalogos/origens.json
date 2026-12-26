@@ -1,0 +1,1170 @@
+{
+ "schemaVersion": 3,
+ "categoria": "origens",
+ "totalRegistros": 54,
+ "registros": [
+  {
+   "id": "ori_academico",
+   "nome": "Acadêmico",
+   "categoria": "Origem",
+   "descricao": "Pesquisador ou professor universitário cujo trabalho chamou a atenção da Ordem.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 16",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Ciências",
+    "Investigação"
+   ],
+   "periciasIds": [
+    "per_ciencias",
+    "per_investigacao"
+   ],
+   "poderId": "saberepoderacademico",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_agente_de_saude",
+   "nome": "Agente de Saúde",
+   "categoria": "Origem",
+   "descricao": "Profissional dedicado ao atendimento e cuidado de pacientes.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Intuição",
+    "Medicina"
+   ],
+   "periciasIds": [
+    "per_intuicao",
+    "per_medicina"
+   ],
+   "poderId": "tecnicamedicinalagentedesaude",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_amnesico",
+   "nome": "Amnésico",
+   "categoria": "Origem",
+   "descricao": "Pessoa sem lembranças de grande parte do passado, possivelmente devido ao paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 16",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Duas à escolha do mestre"
+   ],
+   "periciasIds": [],
+   "poderId": "vislumbresdopassadoamnesico",
+   "limitacoes": "1 vez por sessão"
+  },
+  {
+   "id": "ori_artista",
+   "nome": "Artista",
+   "categoria": "Origem",
+   "descricao": "Profissional criativo cuja obra ou experiência atraiu a Ordem.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 17",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Artes",
+    "Enganação"
+   ],
+   "periciasIds": [
+    "per_artes",
+    "per_enganacao"
+   ],
+   "poderId": "magnumopusartista",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_atleta",
+   "nome": "Atleta",
+   "categoria": "Origem",
+   "descricao": "Competidor esportivo que teve contato direto ou indireto com o paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 17",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Acrobacia",
+    "Atletismo"
+   ],
+   "periciasIds": [
+    "per_acrobacia",
+    "per_atletismo"
+   ],
+   "poderId": "110atleta",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_chef",
+   "nome": "Chef",
+   "categoria": "Origem",
+   "descricao": "Cozinheiro profissional ou amador.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 17",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Fortitude",
+    "Profissão (cozinheiro)"
+   ],
+   "periciasIds": [
+    "per_fortitude"
+   ],
+   "poderId": "ingredientesecretochef",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_cientista_forense",
+   "nome": "Cientista Forense",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Ciências",
+    "Investigação"
+   ],
+   "periciasIds": [
+    "per_ciencias",
+    "per_investigacao"
+   ],
+   "poderId": "investigacaocientificacientistaforense",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_criminoso",
+   "nome": "Criminoso",
+   "categoria": "Origem",
+   "descricao": "Pessoa com passado de atividades ilegais recrutada pela Ordem.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 18",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Crime",
+    "Furtividade"
+   ],
+   "periciasIds": [
+    "per_crime",
+    "per_furtividade"
+   ],
+   "poderId": "ocrimecompensacriminoso",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_cultista_arrependido",
+   "nome": "Cultista Arrependido",
+   "categoria": "Origem",
+   "descricao": "Ex-integrante de culto paranormal que abandonou suas antigas crenças.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 18",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Ocultismo",
+    "Religião"
+   ],
+   "periciasIds": [
+    "per_ocultismo",
+    "per_religiao"
+   ],
+   "poderId": "tracosdooutroladocultistaarrependido",
+   "limitacoes": "Começa com metade da Sanidade da classe"
+  },
+  {
+   "id": "ori_desgarrado",
+   "nome": "Desgarrado",
+   "categoria": "Origem",
+   "descricao": "Pessoa que viveu à margem da sociedade e aprendeu a sobreviver sem conforto.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 18",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Fortitude",
+    "Sobrevivência"
+   ],
+   "periciasIds": [
+    "per_fortitude",
+    "per_sobrevivencia"
+   ],
+   "poderId": "calejadodesgarrado",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_duble",
+   "nome": "Dublê",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Pilotagem",
+    "Reflexos"
+   ],
+   "periciasIds": [
+    "per_pilotagem",
+    "per_reflexos"
+   ],
+   "poderId": "destemidoduble",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_engenheiro",
+   "nome": "Engenheiro",
+   "categoria": "Origem",
+   "descricao": "Profissional de projetos, construção ou invenções práticas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 18",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Profissão",
+    "Tecnologia"
+   ],
+   "periciasIds": [
+    "per_profissao",
+    "per_tecnologia"
+   ],
+   "poderId": "ferramentafavoritaengenheiro",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_escritor",
+   "nome": "Escritor",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Artes",
+    "Atualidades"
+   ],
+   "periciasIds": [
+    "per_artes",
+    "per_atualidades"
+   ],
+   "poderId": "bagagemdeleituraescritor",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_executivo",
+   "nome": "Executivo",
+   "categoria": "Origem",
+   "descricao": "Trabalhador de escritório ou administrador que descobriu atividades paranormais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 18",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Diplomacia",
+    "Profissão"
+   ],
+   "periciasIds": [
+    "per_diplomacia",
+    "per_profissao"
+   ],
+   "poderId": "processootimizadoexecutivo",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_gauderio_abutre",
+   "nome": "Gaudério Abutre",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Luta",
+    "Pilotagem"
+   ],
+   "periciasIds": [
+    "per_luta",
+    "per_pilotagem"
+   ],
+   "poderId": "fraternidadegauderiagauderioabutre",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_ginasta",
+   "nome": "Ginasta",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Acrobacia",
+    "Reflexos"
+   ],
+   "periciasIds": [
+    "per_acrobacia",
+    "per_reflexos"
+   ],
+   "poderId": "mobilidadeacrobaticaginasta",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_investigador",
+   "nome": "Investigador",
+   "categoria": "Origem",
+   "descricao": "Profissional da investigação pública ou privada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 18",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Investigação",
+    "Percepção"
+   ],
+   "periciasIds": [
+    "per_investigacao",
+    "per_percepcao"
+   ],
+   "poderId": "faroparapistasinvestigador",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_jornalista",
+   "nome": "Jornalista",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Atualidades",
+    "Investigação"
+   ],
+   "periciasIds": [
+    "per_atualidades",
+    "per_investigacao"
+   ],
+   "poderId": "fontesconfiaveisjornalista",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_lutador",
+   "nome": "Lutador",
+   "categoria": "Origem",
+   "descricao": "Praticante de artes marciais ou combate de rua.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Luta",
+    "Reflexos"
+   ],
+   "periciasIds": [
+    "per_luta",
+    "per_reflexos"
+   ],
+   "poderId": "maopesadalutador",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_magnata",
+   "nome": "Magnata",
+   "categoria": "Origem",
+   "descricao": "Pessoa com grande patrimônio e recursos financeiros.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Diplomacia",
+    "Pilotagem"
+   ],
+   "periciasIds": [
+    "per_diplomacia",
+    "per_pilotagem"
+   ],
+   "poderId": "patrocinadordaordemmagnata",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_mercenario",
+   "nome": "Mercenário",
+   "categoria": "Origem",
+   "descricao": "Combatente contratado para serviços de segurança ou combate.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Iniciativa",
+    "Intimidação"
+   ],
+   "periciasIds": [
+    "per_iniciativa",
+    "per_intimidacao"
+   ],
+   "poderId": "posicaodecombatemercenario",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_militar",
+   "nome": "Militar",
+   "categoria": "Origem",
+   "descricao": "Integrante ou ex-integrante das forças armadas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Pontaria",
+    "Tática"
+   ],
+   "periciasIds": [
+    "per_pontaria",
+    "per_tatica"
+   ],
+   "poderId": "parabellummilitar",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_operario",
+   "nome": "Operário",
+   "categoria": "Origem",
+   "descricao": "Trabalhador manual ou industrial com experiência em ferramentas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Fortitude",
+    "Profissão"
+   ],
+   "periciasIds": [
+    "per_fortitude",
+    "per_profissao"
+   ],
+   "poderId": "ferramentadetrabalhooperario",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_policial",
+   "nome": "Policial",
+   "categoria": "Origem",
+   "descricao": "Integrante de uma força de segurança pública.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Percepção",
+    "Pontaria"
+   ],
+   "periciasIds": [
+    "per_percepcao",
+    "per_pontaria"
+   ],
+   "poderId": "patrulhapolicial",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_professor",
+   "nome": "Professor",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Ciências",
+    "Intuição"
+   ],
+   "periciasIds": [
+    "per_ciencias",
+    "per_intuicao"
+   ],
+   "poderId": "auladecampoprofessor",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_religioso",
+   "nome": "Religioso",
+   "categoria": "Origem",
+   "descricao": "Devoto ou sacerdote que auxilia pessoas em questões espirituais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Religião",
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_religiao",
+    "per_vontade"
+   ],
+   "poderId": "acalentarreligioso",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_revoltado",
+   "nome": "Revoltado",
+   "categoria": "Origem",
+   "descricao": null,
+   "requisitos": [],
+   "custo": null,
+   "fonte": "https://crisordemparanormal.com/novo-agente (catálogo oficial, etapa Origem)",
+   "statusValidacao": "PENDENTE: suplemento não disponível; dados não validados",
+   "pendencias": [
+    "descrição narrativa e validação: suplemento oficial não disponível"
+   ],
+   "periciasTreinadas": [
+    "Furtividade",
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_furtividade",
+    "per_vontade"
+   ],
+   "poderId": "antessorevoltado",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_servidor_publico",
+   "nome": "Servidor Público",
+   "categoria": "Origem",
+   "descricao": "Funcionário de órgão governamental.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Intuição",
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_intuicao",
+    "per_vontade"
+   ],
+   "poderId": "espiritocivicoservidorpublico",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_teorico_da_conspiracao",
+   "nome": "Teórico da Conspiração",
+   "categoria": "Origem",
+   "descricao": "Investigador de segredos e conspirações que descobriu o paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Investigação",
+    "Ocultismo"
+   ],
+   "periciasIds": [
+    "per_investigacao",
+    "per_ocultismo"
+   ],
+   "poderId": "eujasabiateoricodaconspiracao",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_t_i",
+   "nome": "T.I.",
+   "categoria": "Origem",
+   "descricao": "Profissional ou entusiasta de informática.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Investigação",
+    "Tecnologia"
+   ],
+   "periciasIds": [
+    "per_investigacao",
+    "per_tecnologia"
+   ],
+   "poderId": "motordebuscati",
+   "limitacoes": "Precisa de internet; critério do mestre"
+  },
+  {
+   "id": "ori_trabalhador_rural",
+   "nome": "Trabalhador Rural",
+   "categoria": "Origem",
+   "descricao": "Pessoa que trabalha no campo e conhece a natureza.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Adestramento",
+    "Sobrevivência"
+   ],
+   "periciasIds": [
+    "per_adestramento",
+    "per_sobrevivencia"
+   ],
+   "poderId": "desbravadortrabalhadorrural",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_trambiqueiro",
+   "nome": "Trambiqueiro",
+   "categoria": "Origem",
+   "descricao": "Pessoa que sobrevive por meio de golpes e enganação.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Crime",
+    "Enganação"
+   ],
+   "periciasIds": [
+    "per_crime",
+    "per_enganacao"
+   ],
+   "poderId": "impostortrambiqueiro",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_universitario",
+   "nome": "Universitário",
+   "categoria": "Origem",
+   "descricao": "Estudante de ensino superior que entrou em contato com o paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Atualidades",
+    "Investigação"
+   ],
+   "periciasIds": [
+    "per_atualidades",
+    "per_investigacao"
+   ],
+   "poderId": "dedicacaouniversitario",
+   "limitacoes": null
+  },
+  {
+   "id": "ori_vitima",
+   "nome": "Vítima",
+   "categoria": "Origem",
+   "descricao": "Sobrevivente de uma experiência paranormal traumática.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, p. 19",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "periciasTreinadas": [
+    "Reflexos",
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_reflexos",
+    "per_vontade"
+   ],
+   "poderId": "cicatrizespsicologicasvitima",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_amigo_dos_animais",
+   "nome": "Amigo dos Animais",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Adestramento, Percepção; poder Companheiro Animal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 7",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Adestramento",
+    "Percepção"
+   ],
+   "periciasIds": [
+    "per_adestramento",
+    "per_percepcao"
+   ],
+   "poderId": "sah_hab_companheiro_animal",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_astronauta",
+   "nome": "Astronauta",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Ciências, Fortitude; poder Acostumado ao Extremo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 8",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Ciências",
+    "Fortitude"
+   ],
+   "periciasIds": [
+    "per_ciencias",
+    "per_fortitude"
+   ],
+   "poderId": "sah_hab_acostumado_ao_extremo",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_chef_do_outro_lado",
+   "nome": "Chef do Outro Lado",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Ocultismo, Profissão; poder Fome do Outro Lado.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 8",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Ocultismo",
+    "Profissão"
+   ],
+   "periciasIds": [
+    "per_ocultismo",
+    "per_profissao"
+   ],
+   "poderId": "sah_hab_fome_do_outro_lado",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_colegial",
+   "nome": "Colegial",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Atualidades, Tecnologia; poder Poder da Amizade.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 9",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Atualidades",
+    "Tecnologia"
+   ],
+   "periciasIds": [
+    "per_atualidades",
+    "per_tecnologia"
+   ],
+   "poderId": "sah_hab_poder_da_amizade",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_cosplayer",
+   "nome": "Cosplayer",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Artes, Vontade; poder Não é fantasia, é cosplay!.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 9",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Artes",
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_artes",
+    "per_vontade"
+   ],
+   "poderId": "sah_hab_nao_e_fantasia_e_cosplay",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_diplomata",
+   "nome": "Diplomata",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Atualidades, Diplomacia; poder Conexões.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 9",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Atualidades",
+    "Diplomacia"
+   ],
+   "periciasIds": [
+    "per_atualidades",
+    "per_diplomacia"
+   ],
+   "poderId": "sah_hab_conexoes",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_explorador",
+   "nome": "Explorador",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Fortitude, Sobrevivência; poder Manual do Sobrevivente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 9",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Fortitude",
+    "Sobrevivência"
+   ],
+   "periciasIds": [
+    "per_fortitude",
+    "per_sobrevivencia"
+   ],
+   "poderId": "sah_hab_manual_do_sobrevivente",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_experimento",
+   "nome": "Experimento",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Atletismo, Fortitude; poder Mutação.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 9",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Atletismo",
+    "Fortitude"
+   ],
+   "periciasIds": [
+    "per_atletismo",
+    "per_fortitude"
+   ],
+   "poderId": "sah_hab_mutacao",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_fanatico_por_criaturas",
+   "nome": "Fanático por Criaturas",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Investigação, Ocultismo; poder Conhecimento Oculto.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 10",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Investigação",
+    "Ocultismo"
+   ],
+   "periciasIds": [
+    "per_investigacao",
+    "per_ocultismo"
+   ],
+   "poderId": "sah_hab_conhecimento_oculto",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_fotografo",
+   "nome": "Fotógrafo",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Artes, Percepção; poder Através da Lente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 10",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Artes",
+    "Percepção"
+   ],
+   "periciasIds": [
+    "per_artes",
+    "per_percepcao"
+   ],
+   "poderId": "sah_hab_atraves_da_lente",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_inventor_paranormal",
+   "nome": "Inventor Paranormal",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Profissão, Vontade; poder Invenção Paranormal.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 10",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Profissão",
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_profissao",
+    "per_vontade"
+   ],
+   "poderId": "sah_hab_invencao_paranormal",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_jovem_mistico",
+   "nome": "Jovem Místico",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Ocultismo, Religião; poder A Culpa é das Estrelas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 11",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Ocultismo",
+    "Religião"
+   ],
+   "periciasIds": [
+    "per_ocultismo",
+    "per_religiao"
+   ],
+   "poderId": "sah_hab_a_culpa_e_das_estrelas",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_legista_do_turno_da_noite",
+   "nome": "Legista do Turno da Noite",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Ciências, Medicina; poder Luto Habitual.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 11",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Ciências",
+    "Medicina"
+   ],
+   "periciasIds": [
+    "per_ciencias",
+    "per_medicina"
+   ],
+   "poderId": "sah_hab_luto_habitual",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_mateiro",
+   "nome": "Mateiro",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Percepção, Sobrevivência; poder Mapa Celeste.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 12",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Percepção",
+    "Sobrevivência"
+   ],
+   "periciasIds": [
+    "per_percepcao",
+    "per_sobrevivencia"
+   ],
+   "poderId": "sah_hab_mapa_celeste",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_mergulhador",
+   "nome": "Mergulhador",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Atletismo, Fortitude; poder Fôlego de Nadador.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 12",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Atletismo",
+    "Fortitude"
+   ],
+   "periciasIds": [
+    "per_atletismo",
+    "per_fortitude"
+   ],
+   "poderId": "sah_hab_folego_de_nadador",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_motorista",
+   "nome": "Motorista",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Pilotagem, Reflexos; poder Mãos no Volante.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 13",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Pilotagem",
+    "Reflexos"
+   ],
+   "periciasIds": [
+    "per_pilotagem",
+    "per_reflexos"
+   ],
+   "poderId": "sah_hab_maos_no_volante",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_nerd_entusiasta",
+   "nome": "Nerd Entusiasta",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Ciências, Tecnologia; poder O Inteligentão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 13",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Ciências",
+    "Tecnologia"
+   ],
+   "periciasIds": [
+    "per_ciencias",
+    "per_tecnologia"
+   ],
+   "poderId": "sah_hab_o_inteligentao",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_profetizado",
+   "nome": "Profetizado",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Vontade; poder Luta ou Fuga.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 13",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Vontade"
+   ],
+   "periciasIds": [
+    "per_vontade"
+   ],
+   "poderId": "sah_hab_luta_ou_fuga",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_psicologo",
+   "nome": "Psicólogo",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Intuição, Profissão; poder Terapia.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 13",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Intuição",
+    "Profissão"
+   ],
+   "periciasIds": [
+    "per_intuicao",
+    "per_profissao"
+   ],
+   "poderId": "sah_hab_terapia",
+   "limitacoes": null
+  },
+  {
+   "id": "sah_ori_reporter_investigativo",
+   "nome": "Repórter Investigativo",
+   "categoria": "Origem",
+   "descricao": "Origem do suplemento: perícias Atualidades, Investigação; poder Encontrar a Verdade.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Sobrevivendo ao Horror, p. 13",
+   "statusValidacao": "conferido com o suplemento (OCR)",
+   "pendencias": [],
+   "suplemento": "sobrevivendo_ao_horror",
+   "periciasTreinadas": [
+    "Atualidades",
+    "Investigação"
+   ],
+   "periciasIds": [
+    "per_atualidades",
+    "per_investigacao"
+   ],
+   "poderId": "sah_hab_encontrar_a_verdade",
+   "limitacoes": null
+  }
+ ]
+}

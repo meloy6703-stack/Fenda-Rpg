@@ -1,0 +1,37 @@
+:root{--fenda-roxo:#7c3aed;--fenda-dur:600ms;--fenda-int:1;--sangue:#c0182b;--morte:#6b6b73;--conhecimento:#d9a520;--energia:#9b2cff;--medo:#eef0f4}
+.fx{animation-duration:var(--fenda-dur);animation-timing-function:ease-out}
+.fx-dano{animation-name:fx-tremor}.fx-cura,.fx-pe-ganho,.fx-san-ganho{animation-name:fx-brilho;--c:#35d07f}.fx-san-perda{animation-name:fx-turvo}.fx-pe-gasto{animation-name:fx-encolher}
+.fx-subir{animation-name:fx-brilho;--c:var(--fenda-roxo)}.fx-descer{animation-name:fx-turvo}.fx-ativar{animation-name:fx-pulso}.fx-encerrar,.fx-remover,.fx-fechar{animation-name:fx-sair;animation-fill-mode:forwards}
+.fx-entrar,.fx-abrir,.fx-adicionar{animation-name:fx-entrar}.fx-aba{animation-name:fx-deslizar}.fx-critico{animation-name:fx-critico;--c:#ffd54a}.fx-erro{animation-name:fx-tremor;outline:1px solid var(--sangue)}.fx-confirmar{animation-name:fx-pulso}
+.fx-barra{transition:width var(--fenda-dur) ease,transform var(--fenda-dur) ease}
+.fx-expandir{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.fx-expandir.aberto{grid-template-rows:1fr}.fx-expandir>*{overflow:hidden}
+.fx-numero{position:absolute;left:50%;top:0;pointer-events:none;font-weight:700;color:var(--c,#fff);text-shadow:0 0 6px #000;animation:fx-flutuar 1.1s ease-out forwards}
+.fx-camada{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9999}
+.fx-particula{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--c);animation:fx-particula 900ms ease-out forwards}
+.el{position:absolute;inset:0;--c:var(--fenda-roxo);opacity:0;animation-duration:calc(var(--fenda-dur)*2)}
+.el::after{content:"";position:absolute;inset:25%;border-radius:50%;border:2px solid var(--c);box-shadow:0 0 40px var(--c),inset 0 0 40px var(--c)}
+.el-sangue{--c:var(--sangue);animation-name:el-sangue}.el-morte{--c:var(--morte);animation-name:el-morte;animation-timing-function:cubic-bezier(.1,.9,.2,1)}.el-morte::after{border-style:dashed double}
+.el-conhecimento{--c:var(--conhecimento);animation-name:el-conhecimento}.el-conhecimento::before{content:"᛭ ᚠ ᛉ ᛟ ᚦ ᛃ";position:absolute;top:46%;width:100%;text-align:center;font-size:2rem;color:var(--c);letter-spacing:1rem}
+.el-energia{--c:var(--energia);animation-name:el-energia;animation-timing-function:steps(8)}.el-medo{--c:var(--medo);animation-name:el-medo;background:radial-gradient(circle,#fff3,transparent 65%);backdrop-filter:blur(calc(3px*var(--fenda-int)))}
+.v-normal{--fenda-int:1}.v-discente{--fenda-int:1.35}.v-verdadeira{--fenda-int:1.75}.v-discente::after{border-width:4px}.v-verdadeira::after{border-width:7px}
+@keyframes el-sangue{15%,45%{opacity:calc(.5*var(--fenda-int));transform:scale(1)}30%{transform:scale(1.08) skewX(2deg)}100%{opacity:0;transform:scale(1.5)}}
+@keyframes el-morte{30%{opacity:calc(.5*var(--fenda-int))}100%{opacity:0;transform:rotate(240deg) scale(.3);filter:grayscale(1)}}
+@keyframes el-conhecimento{30%{opacity:calc(.55*var(--fenda-int))}100%{opacity:0;transform:scale(1.2) rotate(30deg)}}
+@keyframes el-energia{10%{opacity:.8;transform:translateX(-8px);filter:hue-rotate(60deg)}30%{opacity:.2;transform:translateX(10px)}50%{opacity:.9;transform:translateY(-6px);filter:hue-rotate(-60deg)}100%{opacity:0}}
+@keyframes el-medo{40%{opacity:calc(.45*var(--fenda-int));transform:scale(1.1)}70%{transform:scale(.95)}100%{opacity:0;transform:scale(1.3)}}
+@keyframes fx-tremor{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@keyframes fx-brilho{40%{box-shadow:0 0 18px var(--c)}}
+@keyframes fx-turvo{50%{opacity:.45;transform:scale(.98)}}
+@keyframes fx-encolher{50%{transform:scaleX(.96)}}
+@keyframes fx-pulso{50%{transform:scale(1.06)}}
+@keyframes fx-entrar{from{opacity:0;transform:translateY(8px)}}
+@keyframes fx-sair{to{opacity:0;transform:scale(.94)}}
+@keyframes fx-deslizar{from{opacity:0;transform:translateX(16px)}}
+@keyframes fx-critico{30%{transform:scale(1.15);box-shadow:0 0 30px var(--c)}}
+@keyframes fx-flutuar{to{opacity:0;transform:translate(-50%,-40px)}}
+@keyframes fx-particula{to{opacity:0;transform:translate(var(--x),var(--y))}}
+.fenda-desempenho .el::after{box-shadow:none}.fenda-desempenho .el-medo{backdrop-filter:none}.fenda-desempenho .fx-particula{display:none}
+.fenda-reduzido .fx,.fenda-reduzido .fx-numero{animation-name:fx-fade}.fenda-reduzido .el,.fenda-reduzido .fx-particula{display:none}
+@keyframes fx-fade{from{opacity:.5}}
+.fenda-sem-animacao .fx,.fenda-sem-animacao .el,.fenda-sem-animacao .fx-numero,.fenda-sem-animacao .fx-particula{animation:none!important;display:revert}.fenda-sem-animacao .el,.fenda-sem-animacao .fx-particula{display:none}
+@media (prefers-reduced-motion:reduce){.fx,.fx-numero{animation-name:fx-fade!important}.el,.fx-particula{display:none}.fx-barra,.fx-expandir{transition:none}}

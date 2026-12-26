@@ -1,0 +1,62 @@
+{
+  "versao": 1,
+  "interface": {
+    "acoes": [
+      "conjurar",
+      "rolarDano",
+      "rolarCura",
+      "editar",
+      "encerrar"
+    ],
+    "editor": [
+      "versao",
+      "custo",
+      "gatilho",
+      "alvo",
+      "duracao",
+      "efeitos",
+      "condicoes",
+      "acumulo",
+      "manutencao"
+    ],
+    "homebrew": true,
+    "rituaisAtivos": [
+      "idInstancia",
+      "ritualId",
+      "versao",
+      "conjuradorId",
+      "alvos",
+      "duracao",
+      "efeitos",
+      "custoPago",
+      "encerrar"
+    ]
+  },
+  "regras": [
+    "Conjuração e rolagem independentes; descontar PE uma vez por conjuração confirmada.",
+    "Validar requisitos, saldo, limite de PE e alvos antes de aplicar.",
+    "Não aplicar efeitos pendentes automaticamente.",
+    "Recalcular a partir dos valores base e instâncias ativas; remover apenas a instância encerrada.",
+    "Confirmar alcance e área com mestre quando não houver mapa integrado.",
+    "Custos e duração específicos da versão devem prevalecer; revisar versões incompletas.",
+    "Manutenção sustentada exige confirmação por turno.",
+    "Homebrew e ajustes oficiais devem ser salvos como configurações separadas por ficha/campanha."
+  ],
+  "planejado": [
+    "atributos",
+    "PV PE SAN",
+    "pericias",
+    "DT",
+    "custos",
+    "dano e cura",
+    "defesa",
+    "resistencias",
+    "condicoes",
+    "acoes adicionais",
+    "inventario",
+    "modificacoes",
+    "maldicoes",
+    "progressao"
+  ],
+  "status": "especificacao declarativa; motor e interface ainda não implementados"
+}

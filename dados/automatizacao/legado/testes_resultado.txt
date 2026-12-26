@@ -1,0 +1,1 @@
+Testes de conjuração, escolha, duplicação, rolagem, duração e recursos: OK

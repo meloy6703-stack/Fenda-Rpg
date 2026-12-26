@@ -1,0 +1,983 @@
+{
+ "schemaVersion": 3,
+ "categoria": "itens_amaldicoados",
+ "totalRegistros": 29,
+ "registros": [
+  {
+   "id": "ama_amarras_mortais",
+   "nome": "Amarras Mortais",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "1/rodada, ação padrão e 2 PE: agarrar alvo Grande ou menor em alcance curto com +10. Ação de movimento puxa o agarrado para adjacente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_agarrado"
+   ]
+  },
+  {
+   "id": "ama_aneis_do_elo_mental",
+   "nome": "Anéis do Elo Mental",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Usados por duas pessoas por 24h, criam ligação telepática. Testam Vontade com os melhores dados e bônus da dupla, mas dano mental e condições mentais ou de medo de uma atingem a outra.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "CONHECIMENTO",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_arcabuz_dos_moretti",
+   "nome": "Arcabuz dos Moretti",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Arma simples de fogo, uma mão, +2 no ataque, dano de Energia, alcance curto, x3, sem munição. A cada disparo role 1d6 para o dano: 2d4, 2d6, 2d8, 2d10, 2d12 ou 2d20.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": null
+    },
+    {
+     "dados": "2d4",
+     "tipo": null
+    },
+    {
+     "dados": "2d6",
+     "tipo": null
+    },
+    {
+     "dados": "2d8",
+     "tipo": null
+    },
+    {
+     "dados": "2d10",
+     "tipo": null
+    },
+    {
+     "dados": "2d12",
+     "tipo": null
+    },
+    {
+     "dados": "2d20",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ataque",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "empunhado",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_bateria_reversa",
+   "nome": "Bateria Reversa",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação padrão e 2 PE drenam um eletrônico em alcance curto; cheia, outra ação recarrega um aparelho. Cada uso: Ocultismo (DT 15, +5 por uso no dia) ou explode: 12d6 de Energia em 3m.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "12d6",
+     "tipo": "Energia"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_casaco_de_lodo",
+   "nome": "Casaco de Lodo",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Resistência 5 a corte, impacto, Morte e perfuração; vulnerável a balístico e Energia.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.corte_impacto_morte_perfuracao",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "vestido",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_coletora",
+   "nome": "Coletora",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação completa apunhala pessoa morrendo, matando-a e guardando 1d8 PE (máximo 20), usáveis após uma semana portando. Causa pesadelos e descanso sempre ruim.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_morrendo"
+   ]
+  },
+  {
+   "id": "ama_coracao_pulsante",
+   "nome": "Coração Pulsante",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Empunhado, ao sofrer dano use reação para reduzi-lo à metade. Cada uso: Fortitude (DT 15, +5 por uso no dia) ou é destruído. O recipiente precisa ser drenado diariamente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "SANGUE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_coroa_de_espinhos",
+   "nome": "Coroa de Espinhos",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "1/rodada, reação converte dano mental em dano de Sangue; impede recuperar Sanidade por descanso. Exige uma semana de uso.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "SANGUE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_cranio_espiral",
+   "nome": "Crânio Espiral",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Empunhado, 1/rodada, ação livre: uma ação padrão adicional. Vontade (DT 15, +5 por uso no dia); falhando, recebe o benefício, envelhece 1d4 anos e não usa mais no dia.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_dedo_decepado",
+   "nome": "Dedo Decepado",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Concede um poder paranormal do antigo dono (define o elemento). Ao dormir ou relaxar, 1 em 1d4: não recupera PV, PE nem Sanidade. Visto, −10 em Diplomacia. Exige uma semana de uso.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "VARIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_faixas_da_videncia",
+   "nome": "Faixas da Vidência",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Faixa de tecido com símbolos de Morte. O usuário é considerado cego para alvos além do alcance médio. Contra efeitos em alcance médio, nunca fica desprevenido, recebe +10 em testes de resistência e +10 na Defesa ao esquivar. Uma vez por cena de investigação, pode gastar 2 PE para receber +5 no teste de procurar pistas por meio de um vislumbre do passado.",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE para procurar pistas, uma vez por cena de investigação",
+    "variavel": false
+   },
+   "fonte": "C.R.I.S. — modal Adicionar Itens, Conteúdo oficial",
+   "statusValidacao": "descrição fornecida pelo usuário; fonte oficial ainda não localizada",
+   "pendencias": [
+    "confirmar fonte oficial"
+   ],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_cego"
+   ]
+  },
+  {
+   "id": "ama_frasco_de_lodo",
+   "nome": "Frasco de Lodo",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Uso único, ação padrão. Ferida de até 1 rodada: cura 6d8+20 PV. Mais antiga: par cura 3d8+10, ímpar causa 3d8+10 de Morte.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "6d8+20",
+     "tipo": null
+    },
+    {
+     "dados": "3d8+10",
+     "tipo": null
+    },
+    {
+     "dados": "3d8+10",
+     "tipo": "Morte"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_frasco_de_vitalidade",
+   "nome": "Frasco de Vitalidade",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Em 1 minuto, sofra até 20 de dano para encher. Ação padrão bebe e recupera o mesmo valor em PV; Fortitude DT 20 ou enjoado por 1 rodada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "SANGUE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_enjoado"
+   ]
+  },
+  {
+   "id": "ama_jaqueta_de_verissimo",
+   "nome": "Jaqueta de Veríssimo",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Resistência paranormal 15. Reação e 2 PE para receber o dano no lugar de um aliado adjacente. Item único.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "IV",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MEDO",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.paranormal",
+     "operacao": "somar",
+     "valor": 15,
+     "condicao": "vestida",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_lanterna_reveladora",
+   "nome": "Lanterna Reveladora",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação padrão e 1 PE: por uma cena emite luz com efeito de Terceiro Olho. Criaturas de Sangue iluminadas priorizam atacar o portador.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "CONHECIMENTO",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_mascara_das_pessoas_nas_sombras",
+   "nome": "Máscara das Pessoas nas Sombras",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Resistência a Conhecimento 10. Movimento e 2 PE: entra em sombra adjacente e sai em outra visível em alcance médio. Pode ter consequências severas.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "CONHECIMENTO",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.Conhecimento",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": "vestida",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_municao_jurada",
+   "nome": "Munição Jurada",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Vinculada a um ser em ritual de uma hora: contra ele, +10 no ataque, margem de ameaça dobrada e +6d12 de Conhecimento. Impõe −2 em Defesa e ataques contra outros.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "CONHECIMENTO",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "6d12",
+     "tipo": "Conhecimento"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ataque",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": "contra o ser vinculado",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "dano",
+     "operacao": "somar",
+     "valor": "6d12",
+     "condicao": "idem",
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "margem_ameaca_multiplicador",
+     "operacao": "definir",
+     "valor": 2,
+     "condicao": "idem",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_peitoral_da_segunda_chance",
+   "nome": "Peitoral da Segunda Chance",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ao chegar a 0 PV, gasta 5 PE e reanima com 4d10 PV (falha sem PE). 1 em 1d10 a cada ativação: morte instantânea.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "4d10",
+     "tipo": null
+    },
+    {
+     "dados": "1d10",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_pergaminho_da_pertinacia",
+   "nome": "Pergaminho da Pertinácia",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação padrão: 5 PE temporários até o fim da cena. Ocultismo (DT 15, +5 por uso no dia) ou se desfaz.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "CONHECIMENTO",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_perola_de_sangue",
+   "nome": "Pérola de Sangue",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação de movimento: +5 em testes de Agilidade, Força e Vigor na cena. Depois, Fortitude DT 20: falha deixa fatigado no dia; falha por 5 ou mais deixa morrendo, e morrer assim o torna criatura de Sangue.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "SANGUE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "teste_agi_for_vig",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "na cena",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_fatigado",
+    "con_morrendo"
+   ]
+  },
+  {
+   "id": "ama_punhos_enraivecidos",
+   "nome": "Punhos Enraivecidos",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Desarmado causa +1d8 de Sangue e é letal. Ao acertar, ataque extra no mesmo alvo por 2 PE, depois 4 PE e assim por diante, até errar ou acabar os PE.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "SANGUE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": "Sangue"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "dano_desarmado",
+     "operacao": "somar",
+     "valor": "1d8",
+     "condicao": "usando",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_relogio_de_arnaldo",
+   "nome": "Relógio de Arnaldo",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "1/rodada, 1 PE rola de novo um resultado 1; o custo sobe +1 a cada uso no dia. Item único.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_selos_paranormais",
+   "nome": "Selos Paranormais",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Cada selo guarda um ritual. Empunhe e leia (ação padrão ou a do ritual, a maior); exige conhecer o ritual ou Ocultismo (DT 20 + custo). Vira cinzas. Categoria igual ao círculo.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "igual ao círculo do ritual",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "VARIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_seringa_de_transfiguracao",
+   "nome": "Seringa de Transfiguração",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação padrão colhe sangue de adjacente (involuntário exige ataque); outra injeta em alguém, que assume a aparência do doador por um dia. Ao voltar, 1 em 1d6: perde 1 PV permanente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "SANGUE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_talisma_da_sorte",
+   "nome": "Talismã da Sorte",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ao sofrer dano, reação e 3 PE, role 1d4: 2 ou 3 evita; 4 evita e o talismã queima; 1 sofre o dobro e ele queima.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d4",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_teclado_de_conexao_neural",
+   "nome": "Teclado de Conexão Neural",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ligado a um computador (movimento), conecta à mente: sem barreiras técnicas ou de idioma, +10 para hackear, metade do tempo para achar arquivos. 1d6 de dano mental por rodada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "1d6",
+     "tipo": "mental"
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_tela_do_pesadelo",
+   "nome": "Tela do Pesadelo",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação padrão e 2 PE: quem tocar testa Vontade (DT do usuário +5) ou fica atordoado e sofre 4d6 mental, repetindo até passar, enlouquecer ou a tela ser destruída.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [
+    {
+     "dados": "4d6",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_atordoado"
+   ]
+  },
+  {
+   "id": "ama_veiculo_energizado",
+   "nome": "Veículo Energizado",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Não precisa de combustível. Motorista usa reação e Pilotagem DT 25 para atravessar um obstáculo sem colidir.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "ENERGIA",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "ama_vislumbre_do_fim",
+   "nome": "Vislumbre do Fim",
+   "categoria": "Itens Amaldiçoados",
+   "descricao": "Ação de movimento sobre um ser visível: em pessoa comum, contagem até a morte; em Marcado ou criatura, pior resistência e vulnerabilidades.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 144–151",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "subtipo": null,
+   "categoriaItem": "II",
+   "espacos": 1,
+   "bonusCapacidade": null,
+   "elemento": "MORTE",
+   "alcance": null,
+   "municao": null,
+   "defesa": null,
+   "critico": null,
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  }
+ ]
+}

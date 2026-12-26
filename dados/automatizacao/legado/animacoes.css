@@ -1,0 +1,9 @@
+
+:root{--fenda-accent:#8b5cf6}
+@keyframes fenda-pulse{0%,100%{filter:brightness(1)}45%{filter:brightness(1.6);box-shadow:0 0 16px var(--fenda-accent)}}
+@keyframes fenda-hit{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+@keyframes fenda-enter{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes fenda-exit{to{opacity:0;transform:scale(.96)}}
+.fenda-pulse{animation:fenda-pulse .45s ease-out}.fenda-hit{animation:fenda-hit .24s ease-out}.fenda-enter{animation:fenda-enter .22s ease-out}.fenda-exit{animation:fenda-exit .18s ease-in}
+[data-fenda-bar]{transition:width .35s ease,background-color .25s ease}
+@media(prefers-reduced-motion:reduce){.fenda-pulse,.fenda-hit,.fenda-enter,.fenda-exit{animation:none}[data-fenda-bar]{transition:none}}

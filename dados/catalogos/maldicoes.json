@@ -1,0 +1,978 @@
+{
+ "schemaVersion": 3,
+ "categoria": "maldicoes",
+ "totalRegistros": 35,
+ "registros": [
+  {
+   "id": "mal_antielemento_conhecimento",
+   "nome": "Antielemento",
+   "categoria": "Maldição",
+   "descricao": "Contra criatura do elemento da maldição, gaste 2 PE ao atacar: acertando, +4d8 de dano. Elemento aleatório: 1d4 (Conhecimento, Energia, Morte, Sangue).",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Arma",
+   "danos": [
+    {
+     "dados": "4d8",
+     "tipo": "dano"
+    },
+    {
+     "dados": "1d4",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "dados_dano",
+     "operacao": "somar",
+     "valor": "4d8",
+     "condicao": "contra o elemento",
+     "custoPE": 2
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_ritualistica_conhecimento",
+   "nome": "Ritualística",
+   "categoria": "Maldição",
+   "descricao": "Armazena ritual que afeta ser ou objeto; paga PE na preparação e libera ao acertar",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_senciente_conhecimento",
+   "nome": "Senciente",
+   "categoria": "Maldição",
+   "descricao": "Movimento e 2 PE para animar arma; ataque por rodada; 1 PE por turno para manter",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_empuxo_energia",
+   "nome": "Empuxo",
+   "categoria": "Maldição",
+   "descricao": "Arremesso com alcance curto ou +1 categoria; +1 dado de dano; retorna",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "alcance_arremesso",
+     "operacao": "definir",
+     "valor": "curto",
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "dados_dano",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": "arremessada",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_energetica_energia",
+   "nome": "Energética",
+   "categoria": "Maldição",
+   "descricao": "2 PE por ataque: +5 ataque, ignora RD e converte dano em Energia",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "ataque",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "no ataque",
+     "custoPE": 2
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_vibrante_energia",
+   "nome": "Vibrante",
+   "categoria": "Maldição",
+   "descricao": "Concede Ataque Extra ou reduz custo em 1 PE",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "ataque_adicional",
+     "operacao": "definir",
+     "valor": 1,
+     "condicao": "habilidade",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_consumidora_morte",
+   "nome": "Consumidora",
+   "categoria": "Maldição",
+   "descricao": "Alvos atingidos ficam lentos até o fim da cena. Ao atacar, gaste 2 PE: acertando, o alvo fica imóvel por 1 rodada.",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Morte",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_lento"
+   ]
+  },
+  {
+   "id": "mal_erosiva_morte",
+   "nome": "Erosiva",
+   "categoria": "Maldição",
+   "descricao": "+1d8 Morte; 2 PE ao acertar para 2d4 Morte por duas rodadas",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Morte",
+   "aplicaEm": "Arma",
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": null
+    },
+    {
+     "dados": "2d4",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_repulsora_morte",
+   "nome": "Repulsora",
+   "categoria": "Maldição",
+   "descricao": "+2 Defesa empunhada; 2 PE ao bloquear para +5 Defesa adicional",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Morte",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "empunhada",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_lancinante_sangue",
+   "nome": "Lancinante",
+   "categoria": "Maldição",
+   "descricao": "+1d8 Sangue multiplicado no crítico",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Arma",
+   "danos": [
+    {
+     "dados": "1d8",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_predadora_sangue",
+   "nome": "Predadora",
+   "categoria": "Maldição",
+   "descricao": "Ignora camuflagem e cobertura leve; alcance +1 categoria e dobra margem de ameaça",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Arma",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "margem_ameaca_multiplicador",
+     "operacao": "definir",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "ignora_camuflagem",
+     "operacao": "definir",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_sanguinaria_sangue",
+   "nome": "Sanguinária",
+   "categoria": "Maldição",
+   "descricao": "Quem é atingido fica sangrando, e o sangramento acumula (dois acertos: 2d6 por rodada). Em um crítico, o alvo fica fraco e você recebe 2d10 PV temporários.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Arma",
+   "danos": [
+    {
+     "dados": "2d6",
+     "tipo": null
+    },
+    {
+     "dados": "2d10",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": [
+    "con_fraco",
+    "con_sangrando"
+   ]
+  },
+  {
+   "id": "mal_abascanta_conhecimento",
+   "nome": "Abascanta",
+   "categoria": "Maldição",
+   "descricao": "+5 resistência contra rituais; reação e PE do ritual para refletir uma vez por cena",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "testes_resistencia",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": "contra rituais",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_profetica_conhecimento",
+   "nome": "Profética",
+   "categoria": "Maldição",
+   "descricao": "RD Conhecimento 10; 2 PE para repetir teste de resistência",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.Conhecimento",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_sombria_conhecimento",
+   "nome": "Sombria",
+   "categoria": "Maldição",
+   "descricao": "+5 Furtividade, ignora penalidade de carga; movimento e 1 PE para disfarçar proteção",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Furtividade",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_cinetica_energia",
+   "nome": "Cinética",
+   "categoria": "Maldição",
+   "descricao": "+2 Defesa e RD 2 (leve/escudo) ou 5 (pesada)",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.dano",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": "5 em proteção pesada",
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_lepida_energia",
+   "nome": "Lépida",
+   "categoria": "Maldição",
+   "descricao": "+10 Atletismo e +3m; 2 PE para movimento sobrenatural",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pericia.Atletismo",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "deslocamento",
+     "operacao": "somar",
+     "valor": 3,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_voltaica_energia",
+   "nome": "Voltaica",
+   "categoria": "Maldição",
+   "descricao": "RD Energia 10; movimento e 2 PE para causar 2d6 Energia em adjacentes no fim do turno",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Proteção",
+   "danos": [
+    {
+     "dados": "2d6",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.Energia",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_letargica_morte",
+   "nome": "Letárgica",
+   "categoria": "Maldição",
+   "descricao": "+2 Defesa; chance de ignorar dano extra de crítico e ataque furtivo: 25% leve/escudo, 50% pesada",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Morte",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 2,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_repulsiva_morte",
+   "nome": "Repulsiva",
+   "categoria": "Maldição",
+   "descricao": "Movimento e 2 PE: atacantes corpo a corpo sofrem 2d8 Morte até fim da cena",
+   "requisitos": [],
+   "custo": {
+    "pe": 2,
+    "texto": "2 PE",
+    "variavel": false
+   },
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Morte",
+   "aplicaEm": "Proteção",
+   "danos": [
+    {
+     "dados": "2d8",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.Morte",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_regenerativa_sangue",
+   "nome": "Regenerativa",
+   "categoria": "Maldição",
+   "descricao": "RD Sangue 10; movimento e 1 PE para curar 1d12 PV",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Proteção",
+   "danos": [
+    {
+     "dados": "1d12",
+     "tipo": null
+    }
+   ],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.Sangue",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_sadica_sangue",
+   "nome": "Sádica",
+   "categoria": "Maldição",
+   "descricao": "+1 ataque e dano por 10 PV perdidos desde início do turno",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Proteção",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_carisma_conhecimento",
+   "nome": "Carisma",
+   "categoria": "Maldição",
+   "descricao": "+1 Presença sem PE adicionais",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "atributo.pre",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_conjuracao_conhecimento",
+   "nome": "Conjuração",
+   "categoria": "Maldição",
+   "descricao": "Permite conjurar ritual de 1º círculo; se conhecido, custo -1 PE",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_escudo_mental_conhecimento",
+   "nome": "Escudo Mental",
+   "categoria": "Maldição",
+   "descricao": "RD mental 10",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.mental",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_reflexao_conhecimento",
+   "nome": "Reflexão",
+   "categoria": "Maldição",
+   "descricao": "Reação e custo do ritual em PE para refletir uma vez por rodada",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_sagacidade_conhecimento",
+   "nome": "Sagacidade",
+   "categoria": "Maldição",
+   "descricao": "+1 Intelecto sem perícias ou treinamento adicionais",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Conhecimento",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "atributo.int",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_defesa_energia",
+   "nome": "Defesa",
+   "categoria": "Maldição",
+   "descricao": "+5 Defesa",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "defesa",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_destreza_energia",
+   "nome": "Destreza",
+   "categoria": "Maldição",
+   "descricao": "+1 Agilidade",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "atributo.agi",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_potencia_energia",
+   "nome": "Potência",
+   "categoria": "Maldição",
+   "descricao": "+1 DT de habilidades, poderes e rituais",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "dt_habilidades",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    },
+    {
+     "natureza": "condicional",
+     "alvo": "dt_rituais",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_esforco_adicional_energia",
+   "nome": "Esforço Adicional",
+   "categoria": "Maldição",
+   "descricao": "+5 PE após um dia de uso",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Energia",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "pe_max",
+     "operacao": "somar",
+     "valor": 5,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_disposicao_sangue",
+   "nome": "Disposição",
+   "categoria": "Maldição",
+   "descricao": "+1 Vigor",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "atributo.vig",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_pujanca_sangue",
+   "nome": "Pujança",
+   "categoria": "Maldição",
+   "descricao": "+1 Força",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "atributo.for",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_vitalidade_sangue",
+   "nome": "Vitalidade",
+   "categoria": "Maldição",
+   "descricao": "+15 PV após um dia de uso",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Sangue",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "atributo.vig",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  },
+  {
+   "id": "mal_protecao_elemental_variavel",
+   "nome": "Proteção Elemental",
+   "categoria": "Maldição",
+   "descricao": "RD 10 contra elemento escolhido",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 145–147",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "elemento": "Variável",
+   "aplicaEm": "Acessório",
+   "danos": [],
+   "automacao": [
+    {
+     "natureza": "condicional",
+     "alvo": "resistencia.elemento_escolhido",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": null,
+     "custoPE": null
+    }
+   ],
+   "condicoesCitadasIds": []
+  }
+ ]
+}

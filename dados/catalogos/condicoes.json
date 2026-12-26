@@ -1,0 +1,799 @@
+{
+ "schemaVersion": 3,
+ "categoria": "condicoes",
+ "totalRegistros": 38,
+ "registros": [
+  {
+   "id": "con_abalado",
+   "nome": "Abalado",
+   "categoria": "Condição",
+   "descricao": "−1d20 em testes. Abalado de novo fica apavorado.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "medo",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.testes",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_agarrado",
+   "nome": "Agarrado",
+   "categoria": "Condição",
+   "descricao": "Desprevenido e imóvel, −1d20 em ataques e só ataca com armas leves. Disparo contra quem está na manobra tem 50% de acertar o alvo errado.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "paralisia",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.ataque",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_alquebrado",
+   "nome": "Alquebrado",
+   "categoria": "Condição",
+   "descricao": "Habilidades e rituais custam +1 PE.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "custo_pe",
+     "operacao": "somar",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_apavorado",
+   "nome": "Apavorado",
+   "categoria": "Condição",
+   "descricao": "−2d20 em testes de perícia; deve fugir da fonte e não se aproxima dela por vontade própria.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "medo",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.pericias",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_asfixiado",
+   "nome": "Asfixiado",
+   "categoria": "Condição",
+   "descricao": "Prende o fôlego por rodadas iguais ao Vigor; depois Fortitude por rodada (DT 5 +5 por teste) ou cai inconsciente e perde 1d6 PV por rodada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_atordoado",
+   "nome": "Atordoado",
+   "categoria": "Condição",
+   "descricao": "Desprevenido e não faz ações.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_caido",
+   "nome": "Caído",
+   "categoria": "Condição",
+   "descricao": "−2d20 em ataques corpo a corpo, deslocamento 1,5m, −5 na Defesa contra corpo a corpo e +5 contra ataques à distância.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.ataque_corpo",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_cego",
+   "nome": "Cego",
+   "categoria": "Condição",
+   "descricao": "Desprevenido e lento, não observa com Percepção, −2d20 em perícias de Agilidade e Força; alvos têm camuflagem total.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "sentidos",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.agi_for",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_confuso",
+   "nome": "Confuso",
+   "categoria": "Condição",
+   "descricao": "1d6 no início do turno: 1 move em direção aleatória (1d8); 2–3 não age; 4–5 ataca o mais próximo (ou a si); 6 encerra.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_debilitado",
+   "nome": "Debilitado",
+   "categoria": "Condição",
+   "descricao": "−2d20 em testes de Agilidade, Força e Vigor. De novo, fica inconsciente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.agi_for_vig",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_desprevenido",
+   "nome": "Desprevenido",
+   "categoria": "Condição",
+   "descricao": "−5 na Defesa e −1d20 em Reflexos.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "defesa",
+     "operacao": "subtrair",
+     "valor": 5,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    },
+    {
+     "natureza": "temporario",
+     "alvo": "d20.reflexos",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_doente",
+   "nome": "Doente",
+   "categoria": "Condição",
+   "descricao": "Sob efeito de uma doença.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_em_chamas",
+   "nome": "Em Chamas",
+   "categoria": "Condição",
+   "descricao": "1d6 de fogo no início do turno; ação padrão ou água apaga.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_enjoado",
+   "nome": "Enjoado",
+   "categoria": "Condição",
+   "descricao": "Só uma ação padrão ou de movimento por rodada.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_enlouquecendo",
+   "nome": "Enlouquecendo",
+   "categoria": "Condição",
+   "descricao": "Três turnos assim na mesma cena: o personagem fica insano. Encerra com Diplomacia (DT 20 +5 por vez) ou curando 1 de Sanidade.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_enredado",
+   "nome": "Enredado",
+   "categoria": "Condição",
+   "descricao": "Lento, vulnerável e −1d20 em ataques.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "paralisia",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.ataque",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    },
+    {
+     "natureza": "temporario",
+     "alvo": "defesa",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_envenenado",
+   "nome": "Envenenado",
+   "categoria": "Condição",
+   "descricao": "Varia conforme o veneno; dano recorrente sempre acumula.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_esmorecido",
+   "nome": "Esmorecido",
+   "categoria": "Condição",
+   "descricao": "−2d20 em testes de Intelecto e Presença.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.int_pre",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_exausto",
+   "nome": "Exausto",
+   "categoria": "Condição",
+   "descricao": "Debilitado, lento e vulnerável. De novo, fica inconsciente.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "fadiga",
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_fascinado",
+   "nome": "Fascinado",
+   "categoria": "Condição",
+   "descricao": "−2d20 em Percepção e só observa. Ação hostil contra ele encerra; sacudir é ação padrão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.percepcao",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_fatigado",
+   "nome": "Fatigado",
+   "categoria": "Condição",
+   "descricao": "Fraco e vulnerável. De novo, fica exausto.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "fadiga",
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_fraco",
+   "nome": "Fraco",
+   "categoria": "Condição",
+   "descricao": "−1d20 em testes de Agilidade, Força e Vigor. De novo, fica debilitado.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.agi_for_vig",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_frustrado",
+   "nome": "Frustrado",
+   "categoria": "Condição",
+   "descricao": "−1d20 em testes de Intelecto e Presença. De novo, fica esmorecido.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.int_pre",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_imovel",
+   "nome": "Imóvel",
+   "categoria": "Condição",
+   "descricao": "Deslocamento 0m.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "paralisia",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "deslocamento",
+     "operacao": "definir",
+     "valor": 0,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_inconsciente",
+   "nome": "Inconsciente",
+   "categoria": "Condição",
+   "descricao": "Indefeso e não age; acordar alguém é ação padrão.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_indefeso",
+   "nome": "Indefeso",
+   "categoria": "Condição",
+   "descricao": "Desprevenido com −10 na Defesa, falha em Reflexos e pode sofrer golpe de misericórdia.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "defesa",
+     "operacao": "subtrair",
+     "valor": 10,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_lento",
+   "nome": "Lento",
+   "categoria": "Condição",
+   "descricao": "Deslocamento à metade; não corre nem faz investida.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "paralisia",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "deslocamento_multiplicador",
+     "operacao": "definir",
+     "valor": 0.5,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_machucado",
+   "nome": "Machucado",
+   "categoria": "Condição",
+   "descricao": "Com metade ou menos dos PV totais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_morrendo",
+   "nome": "Morrendo",
+   "categoria": "Condição",
+   "descricao": "Com 0 PV; três turnos assim na cena causam a morte. Medicina (DT 20 +5 por vez) ou efeitos específicos encerram.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_ofuscado",
+   "nome": "Ofuscado",
+   "categoria": "Condição",
+   "descricao": "−1d20 em ataques e Percepção.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "sentidos",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.ataque",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    },
+    {
+     "natureza": "temporario",
+     "alvo": "d20.percepcao",
+     "operacao": "subtrair",
+     "valor": 1,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_paralisado",
+   "nome": "Paralisado",
+   "categoria": "Condição",
+   "descricao": "Imóvel e indefeso; só ações mentais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "paralisia",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "deslocamento",
+     "operacao": "definir",
+     "valor": 0,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_pasmo",
+   "nome": "Pasmo",
+   "categoria": "Condição",
+   "descricao": "Não faz ações.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "mental",
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_perturbado",
+   "nome": "Perturbado",
+   "categoria": "Condição",
+   "descricao": "Na primeira vez na cena, recebe um efeito de insanidade.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_petrificado",
+   "nome": "Petrificado",
+   "categoria": "Condição",
+   "descricao": "Inconsciente, com resistência a dano 10.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "resistencia.dano",
+     "operacao": "somar",
+     "valor": 10,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_sangrando",
+   "nome": "Sangrando",
+   "categoria": "Condição",
+   "descricao": "No início do turno, Vigor DT 20 estabiliza; falhando, perde 1d6 PV. Medicina DT 20 (ação completa) estabiliza.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_surdo",
+   "nome": "Surdo",
+   "categoria": "Condição",
+   "descricao": "Não ouve, −2d20 em Iniciativa e condição ruim para rituais.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": "sentidos",
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "d20.iniciativa",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  },
+  {
+   "id": "con_surpreendido",
+   "nome": "Surpreendido",
+   "categoria": "Condição",
+   "descricao": "Desprevenido e não age.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "manual",
+     "motivo": "aplicar conforme a descrição"
+    }
+   ]
+  },
+  {
+   "id": "con_vulneravel",
+   "nome": "Vulnerável",
+   "categoria": "Condição",
+   "descricao": "−2 na Defesa.",
+   "requisitos": [],
+   "custo": null,
+   "fonte": "Livro v1.3, pp. 310–311",
+   "statusValidacao": "conferido com o livro",
+   "pendencias": [],
+   "grupo": null,
+   "automacao": [
+    {
+     "natureza": "temporario",
+     "alvo": "defesa",
+     "operacao": "subtrair",
+     "valor": 2,
+     "condicao": "enquanto na condição",
+     "custoPE": null
+    }
+   ]
+  }
+ ]
+}

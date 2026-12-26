@@ -1,0 +1,46 @@
+✔ catálogo: JSON, IDs únicos e referências (7.223359ms)
+✔ PE: custo por versão, saldo, limite e clique repetido (2.104657ms)
+✔ Aprimorar Mente: escolha, +1/+2/+3, sem PE extra nem perícias, remoção (1.079169ms)
+✔ Cinerária: DT, redução de custo, dano máximo só na área e por versão (0.83048ms)
+✔ Faixas da Vidência continua pendente e sem automação (0.22315ms)
+✔ Armadura de Sangue não acumula consigo; remoção por fonte preserva outras (0.543625ms)
+✔ duração em rodadas, sustentação e um sustentado por vez (0.525909ms)
+✔ Definhar exige resultado e aplica condição composta (0.498689ms)
+✔ recursos e progressão (0.23661ms)
+✔ inventário: equipar, desequipar, carga, modificação, maldição e Amaldiçoar Arma (1.394455ms)
+✔ condições (0.200357ms)
+✔ rolagens: atributo zero, crítico, fórmulas seguras (0.790391ms)
+✔ rolar ritual não gasta PE (1.306155ms)
+✔ combate: turnos, ataque crítico, bloqueio, escudo (0.836059ms)
+✔ Homebrew e limite de uso (0.480041ms)
+✔ salvar e restaurar; eventos de animação (0.539218ms)
+✔ animador sem DOM não quebra; CSS cobre os cinco elementos (0.343399ms)
+✔ suplemento: Sobrevivente por estágio e origens (0.274447ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25.853903
+✔ DT base preservada sem efeito (0.878751ms)
+✔ Cinerária normal: DT +5, sem desconto (0.515103ms)
+✔ Discente: desconto 2, custo mínimo 1, custo zero preservado (0.105616ms)
+✔ Verdadeira: maximização, sem empilhar versões (0.667038ms)
+✔ Sair da área e voltar desativa e reativa os efeitos (0.186857ms)
+✔ Encerrar não altera os valores permanentes (0.122181ms)
+✔ Homebrew não recebe Cinerária só pelo nome; config personalizada persiste (0.176772ms)
+✔ Fórmula maximizada usa faces máximas, fórmula normal usa sorteio (11.55254ms)
+✔ Histórico da campanha mostra última rolagem abaixo sem mudar armazenamento (6.371598ms)
+✔ Abertura online grava cache e abertura offline usa última cópia (1.105337ms)
+✔ Conflito guarda cópia local antes de receber revisão nova (0.921134ms)
+✔ Ritual por interface: custo, PE, versão, ativação e desconto da próxima conjuração (7.306283ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.980601
