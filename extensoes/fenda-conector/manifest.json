@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "FENDA RPG — Conector de fichas",
+  "version": "1.0.0",
+  "description": "Importa suas fichas do César OP e Fichas OP para o FENDA RPG usando sua sessão autorizada.",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": [
+    "https://fenda-rpg-omega.vercel.app/*",
+    "https://cesarop.com/*",
+    "https://www.cesarop.com/*",
+    "https://fichasop.com/*",
+    "https://www.fichasop.com/*"
+  ],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": ["https://fenda-rpg-omega.vercel.app/*"],
+    "js": ["bridge.js"],
+    "run_at": "document_idle"
+  }],
+  "action": {"default_title": "FENDA RPG"}
+}

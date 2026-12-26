@@ -1,0 +1,20 @@
+FENDA RPG — Conector de fichas (Chrome / Edge)
+
+INSTALAÇÃO ÚNICA
+1. Extraia o ZIP em uma pasta permanente.
+2. Abra chrome://extensions/ (Chrome) ou edge://extensions/ (Edge).
+3. Ative o Modo do desenvolvedor.
+4. Clique em Carregar sem compactação e selecione a pasta que contém manifest.json.
+5. Atualize https://fenda-rpg-omega.vercel.app/ com Ctrl+F5.
+
+IMPORTAÇÃO
+Abra Agentes > Importar por link, cole o endereço da ficha e clique em Buscar ficha.
+O conector abre o site de origem e usa a sua sessão. Se necessário, entre na sua
+conta e abra a ficha solicitada. Se faltar acesso ou a leitura falhar, volte ao
+FENDA e clique em Tentar novamente. A prévia permite conferir e salvar a ficha.
+Não são importadas senhas, cookies, tokens nem HTML bruto. A extensão não
+acessa fichas sem autorização e não envia dados a servidores externos.
+
+LIMITES
+Funciona em navegadores desktop que aceitam extensões Chromium. Não está
+publicada na Chrome Web Store. Não é compatível com Chrome para Android/iOS.

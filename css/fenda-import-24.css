@@ -14,3 +14,7 @@
 /* A transferência pela sessão é uma alternativa visível à consulta pública. */
 .li24-actions button[data-li24-open]{border-color:#b68cf9;color:#f0dfff}
 .link-import24 [data-li24-assist][open]>summary{margin-bottom:10px}
+
+.li28-connector{border:1px solid #4d3d65;border-radius:10px;padding:14px;background:#191523}
+.li28-connector>p{margin:8px 0;color:#d6cce6}
+.li28-connector details{padding:10px;margin-top:6px}
