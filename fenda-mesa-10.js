@@ -27,7 +27,14 @@ function recalled(){
 }
 function agent(){return db().agents.find(a=>a.id===selected)}
 function roster(data){return (data.members||[]).filter(m=>m.snapshot?.sheet)}
-const meters=s=>'<span>PV '+h(s.hp)+'/'+h(s.hpMax)+'</span> <span>PS '+h(s.san)+'/'+h(s.sanMax)+'</span> <span>PE '+h(s.pe)+'/'+h(s.peMax)+'</span>';
+const meters=s=>[['PV',s.hp,s.hpMax,'hp'],['PS',s.san,s.sanMax,'san'],['PE',s.pe,s.peMax,'pe']].map(([label,value,max,kind])=>{
+ const safe=Math.max(0,Math.min(100,Number(max)>0?Number(value)/Number(max)*100:0))||0;
+ return '<span class="fm-resource fm-resource-'+kind+'"><span>'+label+' <b>'+h(value??0)+'/'+h(max??0)+'</b></span><i style="--meter:'+safe+'%"></i></span>'
+ }).join('');
+function overview(data){
+ const members=data.members||[],agents=sharedAgents(data),rolls=(data.events||[]).filter(e=>e.payload?.kind==='roll'),waiting=members.filter(m=>!m.snapshot?.sheet).length;
+ return {players:members.length,agents:agents.length,waiting,rolls:rolls.length};
+}
 function linkFor(invite){return new URL('#convite-fenda/'+invite,location.href).href}
 function activeChoice(){
  const a=agent();return a?'<span>Transmitindo a ficha de '+h(a.name)+'</span>':'<span>Nenhuma ficha compartilhada</span>'
@@ -95,7 +102,7 @@ function mount(page,id){
 }
 function status(e){
  const box=panel?.querySelector('[data-mesa-status]');
- if(box)box.textContent=e.message||'Falha ao acessar a mesa.';
+ if(box){box.textContent=e.message||'Falha ao acessar a mesa.';const live=panel.querySelector('[data-mesa-sync]');if(live){live.dataset.state='error';live.textContent='Falha de conexão'}}
  else if(panel?.isConnected)panel.textContent=e.message||'Falha ao acessar a mesa.';
 }
 async function run(fn){
@@ -109,10 +116,19 @@ async function refresh(){
 function render(data){
  if(!panel?.isConnected)return;
  if(!panel.querySelector('[data-mesa-members]')){
-  panel.innerHTML='<section class="banner5"><h1 data-mesa-title></h1></section><div class="tabs fm-tabs">'+['Visão geral','Agentes','Jogadores','Ameaças','Combates','Rolagens','Anotações','Portrait','Homebrew'].map(t=>'<button type="button" data-mesa="tab:'+t+'">'+t+'</button>').join('')+'</div><div class="fm-controls"><label>Minha ficha <select data-mesa-agent></select></label><span data-mesa-sharing></span></div><div class="campaignActions" data-mesa-host></div><section class="fp-camp-section" data-mesa-portrait hidden></section><section class="fm-board" data-mesa-board aria-label="Painel da mesa"></section><section class="fm-board" data-mesa-homebrew aria-label="Homebrew da mesa"></section><div class="fm-grid"><section><div data-fm-combat><h2>Iniciativa</h2><div data-mesa-combat></div></div><div data-fm-members><h2>Jogadores</h2><div data-mesa-members></div></div><div data-fm-agents><h2>Agentes</h2><div class="cards" data-mesa-agents></div></div></section><section class="fm-chat"><h2>Diário da mesa</h2><div data-mesa-events></div><form data-mesa-form="chat"><input name="message" maxlength="500" aria-label="Mensagem" placeholder="Mensagem" required><button class="btn small">Enviar</button></form><form data-mesa-form="roll"><input name="message" value="1d20" maxlength="70" aria-label="Fórmula de dados" required><button class="btn small">Rolar dados</button></form></section></div><p role="status" data-mesa-status></p>'
+  panel.innerHTML='<section class="banner5 fm-hero"><div class="fm-hero-copy"><div class="fm-hero-label"><span data-mesa-role></span><span class="fm-sync" data-mesa-sync role="status"></span></div><h1 data-mesa-title></h1><p data-mesa-caption></p></div><div class="fm-hero-actions" data-mesa-host></div></section><div class="tabs fm-tabs" role="group" aria-label="Áreas da campanha">'+['Visão geral','Agentes','Jogadores','Ameaças','Combates','Rolagens','Anotações','Portrait','Homebrew'].map(t=>'<button type="button" data-mesa="tab:'+t+'" aria-pressed="false">'+t+'</button>').join('')+'</div><section class="fm-overview" data-mesa-summary aria-label="Resumo da campanha"></section><div class="fm-controls"><label>Minha ficha <select data-mesa-agent></select></label><span data-mesa-sharing></span></div><section class="fp-camp-section fm-stream" data-mesa-portrait hidden></section><div class="fm-grid"><section class="fm-main"><div data-fm-combat class="fm-panel"><h2>Iniciativa</h2><div data-mesa-combat></div></div><div data-fm-members class="fm-panel"><h2>Jogadores</h2><div data-mesa-members></div></div><div data-fm-agents class="fm-panel"><h2>Agentes</h2><div class="cards fm-agent-grid" data-mesa-agents></div></div></section><section class="fm-chat fm-panel"><div class="fm-chat-head"><h2>Rolagens e chat</h2><span class="fm-chat-count" data-mesa-logcount></span></div><div data-mesa-events aria-label="Histórico da mesa" tabindex="0"></div><form data-mesa-form="chat"><input name="message" maxlength="500" aria-label="Mensagem" placeholder="Escrever mensagem…" required><button class="btn small">Enviar</button></form><form data-mesa-form="roll"><input name="message" value="1d20" maxlength="70" aria-label="Fórmula de dados" required><button class="btn small">Rolar dados</button></form></section></div><section class="fm-board" data-mesa-board aria-label="Painel da mesa"></section><section class="fm-board" data-mesa-homebrew aria-label="Homebrew da mesa"></section><p role="status" class="fm-error" data-mesa-status></p>'
  }
  const node=k=>panel.querySelector('[data-mesa-'+k+']');
  node('title').textContent=data.title;node('status').textContent='';
+ node('role').textContent=data.host?'Mestre':'Jogador';
+ node('sync').dataset.state='ok';node('sync').textContent='Sincronizado';
+ node('caption').textContent='Campanha compartilhada';
+ const stats=overview(data);
+ const summaryMarkup=[
+ ['Jogadores',stats.players,'Jogadores'],['Agentes vinculados',stats.agents,'Agentes'],['Sem ficha',stats.waiting,'Jogadores'],['Rolagens no diário',stats.rolls,'Rolagens']
+ ].map(([label,total,tab])=>'<button type="button" class="fm-metric" data-mesa="tab:'+tab+'"><span>'+label+'</span><strong>'+total+'</strong></button>').join('');
+ if(node('summary')._markup!==summaryMarkup){node('summary').innerHTML=summaryMarkup;node('summary')._markup=summaryMarkup}
+ node('logcount').textContent=stats.rolls+' rolagem(ns)';
  const local=data.host?localCampaign(data.id||currentId):null;
  const banner=panel.querySelector('.banner5');const photo=local&&site.getPhoto?.(local.photo);
  let cover=banner.querySelector('img');if(photo){if(!cover){cover=document.createElement('img');cover.alt='';banner.prepend(cover)}if(cover.getAttribute('src')!==photo)cover.src=photo}else cover?.remove();
@@ -123,25 +139,29 @@ function render(data){
  if(document.activeElement!==select)select.value=selected||'';
  node('sharing').innerHTML=activeChoice();
  const button=(action,label)=>'<button type="button" class="btn outline small" data-mesa="'+action+'">'+label+'</button>';
- node('host').innerHTML=data.host?button('invite','Copiar convite')+(local?link('campaigns/'+local.id,'Gerenciar / adicionar agentes','btn outline small'):'')+button('rotate','Renovar convite')+button('close','Encerrar mesa'):button('leave','Sair da mesa');
- node('portrait').innerHTML=local?'<h2>Portrait / Transmissão</h2>'+button('portrait-local','Configurar Portrait coletivo'):'<h2>Portrait / Transmissão</h2>'+(agent()?link('agents/'+agent().id,'Abrir minha ficha para configurar o Portrait','btn outline'):'<p>Compartilhe sua ficha primeiro.</p>');
+ const hostMarkup=data.host?'<button type="button" class="btn fm-primary" data-mesa="invite">Copiar convite</button>'+button('tab:Portrait','Portrait / OBS')+(local?link('campaigns/'+local.id,'Gerenciar agentes','btn outline small'):'')+'<details class="fm-more"><summary>Configurações</summary>'+button('rotate','Renovar convite')+button('close','Encerrar mesa')+'</details>':button('tab:Portrait','Meu Portrait')+button('leave','Sair da mesa');if(node('host')._markup!==hostMarkup){node('host').innerHTML=hostMarkup;node('host')._markup=hostMarkup}
+ const streamMarkup='<div class="fm-stream-intro"><h2>Portrait e transmissão</h2><p>Configure os retratos, teste a animação e verifique a fonte antes de abrir a sessão no OBS.</p></div><div class="fm-stream-options">'+(local?'<article><h3>Layout coletivo</h3><p>Posicione os agentes no canvas da transmissão.</p>'+button('portrait-local','Configurar layout')+'</article>':'')+(agent()?'<article><h3>Portrait individual</h3><p>Personalize a foto, os recursos e os dados.</p>'+button('portrait-agent','Configurar meu Portrait')+'</article>':'<article><h3>Portrait individual</h3><p>Escolha sua ficha na campanha para configurar o retrato.</p></article>')+'</div><details class="fm-stream-check"><summary>Conferência antes da sessão</summary><ul><li>Confirme as fichas na aba Agentes.</li><li>Verifique o link e a resolução no editor.</li><li>No OBS, confira o enquadramento e faça uma rolagem real por jogador.</li><li>Não capture as anotações privadas do mestre.</li></ul></details>';
+ if(node('portrait')._markup!==streamMarkup){node('portrait').innerHTML=streamMarkup;node('portrait')._markup=streamMarkup}
  
  const c=data.combat;
- node('combat').innerHTML=(c.order.length?'<p>Rodada '+h(c.round)+' · Vez de '+h(c.order[c.turn]?.name||'')+'</p><ol>'+c.order.map(o=>'<li>'+h(o.name)+' · '+h(o.value)+'</li>').join('')+'</ol>':'<p>Combate ainda não iniciado.</p>')+
+ const combatMarkup=(c.order.length?'<div class="fm-turn-now"><span>Rodada '+h(c.round)+'</span><strong>'+h(c.order[c.turn]?.name||'')+'</strong><small>Turno atual</small></div><ol class="fm-turn-list">'+c.order.map((o,i)=>'<li class="'+(i===c.turn?'current':'')+'"><span>'+h(o.name)+'</span><b>'+h(o.value)+'</b></li>').join('')+'</ol>':'<p>Combate ainda não iniciado.</p>')+
  (data.host?(c.order.length?button('next','Próximo turno')+button('stop','Encerrar combate'):button('start','Rolar iniciativa')):'');
- node('members').innerHTML=data.members.map(m=>'<article class="fm-member"><strong>'+h(m.snapshot?.portrait?.participantName||m.snapshot?.sheet?.player|| (m.mine?'Você':'Jogador '+m.id.slice(0,8)))+'</strong><div>'+(m.snapshot?.sheet?'Ficha compartilhada: '+h(m.snapshot.sheet.name):'Entrou na campanha · aguardando ficha')+'</div>'+
+ if(node('combat')._markup!==combatMarkup){node('combat').innerHTML=combatMarkup;node('combat')._markup=combatMarkup}
+ const memberMarkup=data.members.map(m=>'<article class="fm-member"><div class="fm-member-info"><strong>'+h(m.snapshot?.portrait?.participantName||m.snapshot?.sheet?.player|| (m.mine?'Você':'Jogador '+m.id.slice(0,8)))+'</strong><small>'+(m.snapshot?.sheet?h(m.snapshot.sheet.name):'Aguardando ficha')+'</small></div><span class="fm-member-tag '+(m.snapshot?.sheet?'linked':'waiting')+'">'+(m.snapshot?.sheet?'Vinculada':'Sem ficha')+'</span>'+
  (m.mine&&agent()?link('agents/'+agent().id,'Abrir ficha','text'):'')+(data.host&&!m.mine?button('kick:'+m.id,'Remover'):'')+'</article>').join('')||'<p>Aguardando fichas.</p>';
+ if(node('members')._markup!==memberMarkup){node('members').innerHTML=memberMarkup;node('members')._markup=memberMarkup}
  const entries=sharedAgents(data);
- node('agents').innerHTML=entries.map(({member:m,agent:a,photo})=>{
+ const agentsMarkup=entries.map(({member:m,agent:a,photo})=>{
  const own=m.mine&&db().agents.find(v=>v.id===a.id);
  if(own&&site.card)return site.card(own,'agents');
  const image=FendaPortrait09.safeImage(photo);
- return '<article class="agentcard"><span class="face"><span class="portrait">'+(image?'<img src="'+h(image)+'" alt="">':'')+'</span></span><div class="cardtxt"><div class="cardname"><b>'+h(a.name)+'</b></div><div>'+h(a.class||'Agente')+(a.nex!=null?' · NEX '+h(a.nex)+'%':'')+'</div><small>'+meters(a)+'</small>'+button('sheet:'+m.id+':'+(a.id||''),'Ver resumo')+'</div></article>'
+ return '<article class="agentcard"><span class="face"><span class="portrait">'+(image?'<img src="'+h(image)+'" alt="">':'')+'</span></span><div class="cardtxt"><div class="cardname"><b>'+h(a.name)+'</b></div><div>'+h(a.class||'Agente')+(a.nex!=null?' · NEX '+h(a.nex)+'%':'')+'</div><div class="fm-meters">'+meters(a)+'</div>'+button('sheet:'+m.id+':'+(a.id||''),'Ver resumo')+'</div></article>'
  }).join('')||'<p>Nenhum agente vinculado à campanha.</p>';
-  const log=node('events');const last=data.events.at(-1)?.id||0;
+  if(node('agents')._markup!==agentsMarkup){node('agents').innerHTML=agentsMarkup;node('agents')._markup=agentsMarkup}
+ const log=node('events');const last=data.events.at(-1)?.id||0;
  if(log.dataset.last!==String(last)){
   const bottom=log.scrollHeight-log.scrollTop-log.clientHeight<60;
-  log.innerHTML=data.events.map(e=>{const p=e.payload,t=new Date(e.at);return '<article><small>'+h(p.name)+' · '+h(t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}))+'</small><div>'+h(p.text)+(p.kind==='roll'?' <strong>'+h(p.total)+'</strong><span> '+h((Array.isArray(p.dice)?p.dice:[]).join(', '))+'</span>':'')+'</div></article>'}).join('');
+  log.innerHTML=data.events.map(e=>{const p=e.payload,t=new Date(e.at),roll=p.kind==='roll';return '<article class="fm-event '+(roll?'is-roll':'')+'"><small>'+h(p.name)+' <time>'+h(t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}))+'</time></small><div class="fm-event-body"><div>'+h(p.text)+(roll?'<small>'+h((Array.isArray(p.dice)?p.dice:[]).join(' · '))+'</small>':'')+'</div>'+(roll?'<strong class="fm-total">'+h(p.total)+'</strong>':'')+'</div></article>'}).join('')||'<p class="fm-empty">As mensagens e rolagens da campanha aparecerão aqui.</p>';
   if(bottom)log.scrollTop=log.scrollHeight;log.dataset.last=last
  }
  applyTab();
@@ -149,10 +169,10 @@ function render(data){
 function applyTab(){
  if(!panel)return;
  const all=sharedTab==='Visão geral';
- for(const [selector,visible] of [['[data-fm-members]',all||sharedTab==='Jogadores'],['[data-fm-agents]',all||sharedTab==='Agentes'],['[data-mesa-members]',all||sharedTab==='Jogadores'],['[data-mesa-portrait]',sharedTab==='Portrait'],['[data-fm-combat]',all||sharedTab==='Combates'],['.fm-chat',all||sharedTab==='Rolagens'],['[data-mesa-board]',all||['Ameaças','Anotações'].includes(sharedTab)],['[data-mesa-homebrew]',all||sharedTab==='Homebrew'],['[data-fm-notes]',all||sharedTab==='Anotações'],['[data-fm-threats]',all||sharedTab==='Ameaças']]){
+ for(const [selector,visible] of [['[data-fm-members]',all||sharedTab==='Jogadores'],['[data-fm-agents]',all||sharedTab==='Agentes'],['[data-mesa-members]',all||sharedTab==='Jogadores'],['[data-mesa-portrait]',sharedTab==='Portrait'],['[data-fm-combat]',all||sharedTab==='Combates'],['.fm-chat',all||sharedTab==='Rolagens'],['[data-mesa-board]',all||['Ameaças','Anotações'].includes(sharedTab)],['[data-mesa-homebrew]',sharedTab==='Homebrew'],['[data-mesa-summary]',all],['[data-fm-notes]',all||sharedTab==='Anotações'],['[data-fm-threats]',all||sharedTab==='Ameaças']]){
   const el=panel.querySelector(selector);if(el)el.hidden=!visible;
  }
- for(const b of panel.querySelectorAll('.fm-tabs button'))b.classList.toggle('on',b.dataset.mesa==='tab:'+sharedTab);
+ for(const b of panel.querySelectorAll('.fm-tabs button')){const active=b.dataset.mesa==='tab:'+sharedTab;b.classList.toggle('on',active);b.setAttribute('aria-pressed',String(active))}
 }
 async function loadBoard(id,ticket){
  try{
@@ -297,6 +317,7 @@ async function event(label,result,room=currentId){
 }
 async function handle(action,button){
  if(action.startsWith('tab:')){sharedTab=action.slice(4);applyTab();return}
+ if(action==='portrait-agent'){const a=agent();if(a)window.FendaPortraitEditor09?.editor(a);return}
  if(action==='portrait-local'){const c=table.host&&localCampaign(currentId);if(c)window.FendaPortraitEditor09?.campaign(c);return}
  if(action.startsWith('sheet:')){const [,member,id]=action.split(':');const entry=sharedAgents(table).find(x=>x.member.id===member&&String(x.agent.id||'')===id);if(entry){const a=entry.agent;modal(a.name,'<p>'+h(a.class||'')+' · '+h(a.origin||'')+'</p><p>'+meters(a)+'</p><p>NEX '+h(a.nex??'—')+'%</p><p>Resumo compartilhado pelo dono da ficha.</p>',null,'')}return}
  
@@ -355,7 +376,8 @@ async function list(){
  const box=document.querySelector('#mesa-list-10');if(!box||!account()?.active)return;
  try{
   const rooms=await call('list',{});if(!box.isConnected)return;
-  box.innerHTML=rooms.length?'<h2>Mesas compartilhadas</h2>'+'<div class="campaign-grid">'+rooms.filter(r=>!db().campaigns.some(c=>c.fendaMesa10===r.id)).map(r=>'<article class="ccard"><div class="coverpattern"></div><footer><div><b>'+h(r.title)+'</b><small>Campanha compartilhada</small></div>'+link('mesa-fenda/'+r.id,'Acessar','btn')+'</footer></article>').join('')+'</div>':'';
+  const shared=rooms.filter(r=>!db().campaigns.some(c=>c.fendaMesa10===r.id));
+  box.innerHTML=shared.length?'<h2>Campanhas compartilhadas</h2>'+'<div class="campaign-grid">'+shared.map(r=>'<article class="ccard"><div class="coverpattern"></div><footer><div><b>'+h(r.title)+'</b><small>Campanha compartilhada</small></div>'+link('mesa-fenda/'+r.id,'Acessar','btn')+'</footer></article>').join('')+'</div>':'';
  }catch(e){if(box.isConnected)box.textContent=e.message}
 }
 async function sheetChanged(){
@@ -385,5 +407,5 @@ async function remote(c){
   return {...portrait,id,rolls}
  })
 }
-return {mount,list,open,joinBox,schedule,report,remote,shareableEntry,sharedAgents};
+return {mount,list,open,joinBox,schedule,report,remote,shareableEntry,sharedAgents,overview};
 };

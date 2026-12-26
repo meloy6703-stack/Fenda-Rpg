@@ -92,3 +92,47 @@
 
 /* Fallback para Chromium do OBS */
 .fp-die{height:var(--die-size);min-width:var(--die-size)}
+
+/* Studio de Portrait — interface do editor, sem alterações na fonte do OBS. */
+dialog.fp-dialog{width:min(1180px,94vw);max-width:1180px}
+.fp-dialog .modalhead{border-bottom:1px solid #332943;padding:18px 22px}
+.fp-dialog .modalbody{padding:18px 22px}
+.fp-dialog .modalfoot{border-top:1px solid #332943}
+.fp-editor{--fp-line:#3a304b;--fp-muted:#b6adbf;--fp-panel:#17131f;gap:22px;grid-template-columns:minmax(0,1.2fr) minmax(300px,.85fr)}
+.fp-editor h3,.fp-editor h4{margin:0;color:#f3ebff;font-weight:700}
+.fp-editor h3{font-size:1rem}.fp-editor h4{font-size:.92rem;margin-top:12px}
+.fp-editor .fp-preview{background:#14111a;border:1px solid var(--fp-line);border-radius:14px;padding:16px;top:0;min-width:0}
+.fp-stage-head,.fp-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.fp-stage{background:repeating-conic-gradient(#25222c 0 25%,#1b1821 0 50%) 0/18px 18px;border:1px solid #372d45;border-radius:9px;padding:8px;overflow:hidden;display:flex;justify-content:center;align-items:center;min-height:130px}
+.fp-stage>.fp-deck{width:100%;max-height:none}
+.fp-dimensions{font-size:.78rem;font-variant-numeric:tabular-nums;color:#d7c3ee;background:#292037;border-radius:6px;padding:4px 8px;white-space:nowrap}
+.fp-stage-note{font-size:.8rem;line-height:1.5;color:var(--fp-muted);margin:10px 0 0}
+.fp-stage-note:empty{display:none}
+.fp-editor .fp-buttons{gap:8px;margin:12px 0 0;align-items:center}
+.fp-editor .fp-buttons button{margin:0;white-space:normal;min-height:34px;line-height:1.3;border-radius:7px;font-size:.82rem;padding:7px 11px}
+.fp-editor .fp-primary,.fp-editor button.fp-active{background:#8b52c7;border:1px solid #af79ec;color:#fff}
+.fp-editor button:disabled{opacity:.4;cursor:not-allowed}
+.fp-editor .fp-fields{display:grid;gap:12px;min-width:0;align-content:start}
+.fp-editor .fp-source,.fp-editor .fp-setting,.fp-editor .fp-fields>details{margin:0;padding:15px;background:var(--fp-panel);border:1px solid var(--fp-line);border-radius:12px}
+.fp-editor .fp-source{border-color:#65468a;background:linear-gradient(150deg,#241a33,#17131f 60%)}
+.fp-source-badge{font-size:.72rem;white-space:nowrap;padding:4px 8px;border:1px solid #625671;border-radius:999px;color:#ddd0ed}
+.fp-source-badge[data-state="ready"]{background:#17372d;border-color:#3c896b;color:#adf2d4}
+.fp-source-badge[data-state="error"]{background:#3e2525;border-color:#a45a61;color:#ffc3c3}
+.fp-source-badge[data-state="saved"]{background:#30213f;border-color:#8558af;color:#e1c4ff}
+.fp-status{font-size:.85rem;line-height:1.45;color:#d4c9e1;margin:0}
+.fp-source-actions .fp-primary{flex:1 1 145px}
+.fp-obs-help{margin-top:14px;border-top:1px solid var(--fp-line);padding-top:12px}
+.fp-editor summary{cursor:pointer;color:#e5d9f6;font-size:.92rem;font-weight:700;list-style-position:inside;line-height:1.5}
+.fp-editor .fp-fields>details[open] summary{margin-bottom:12px}
+.fp-editor .fp-group{margin-top:10px;gap:10px}
+.fp-editor .fp-fields label{font-size:.84rem;color:#d7cce6;gap:6px;min-width:0}
+.fp-editor .fp-fields input:not([type=checkbox]):not([type=color]),.fp-editor .fp-fields select{background:#100e16;border:1px solid #4c3c5e;border-radius:6px;min-height:35px;padding:7px 9px;color:#fff}
+.fp-editor .fp-fields input[type=color]{width:100%;height:36px;border:1px solid #4c3c5e;background:#100e16;border-radius:6px}
+.fp-editor .fp-check{align-items:center;margin:8px 0}
+.fp-editor .fp-check input{accent-color:#b181ec}
+.fp-files{grid-template-columns:1fr}
+.fp-files>div{padding:10px;border:1px solid #382e45;border-radius:8px;background:#110e18}
+.fp-seat{margin-top:8px;padding:10px;border:1px solid #3a304b;border-radius:7px;background:#130f1a}
+.fp-obs-help li,.fp-obs-help p{font-size:.8rem;color:var(--fp-muted);line-height:1.55;margin:6px 0}
+.fp-obs-help ol{padding-left:22px}
+@media(max-width:780px){.fp-editor{grid-template-columns:1fr;gap:14px}.fp-editor .fp-preview{position:static}.fp-dialog .modalbody{padding:12px}.fp-dialog .modalhead{padding:14px}.fp-stage{padding:5px}}
