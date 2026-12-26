@@ -10,3 +10,7 @@
 .li24-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .li24-actions a,.li24-actions button{white-space:normal;min-height:34px}
 .link-import24 textarea{width:100%;resize:vertical;min-height:90px}
+
+/* A transferência pela sessão é uma alternativa visível à consulta pública. */
+.li24-actions button[data-li24-open]{border-color:#b68cf9;color:#f0dfff}
+.link-import24 [data-li24-assist][open]>summary{margin-bottom:10px}

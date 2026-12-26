@@ -15,7 +15,10 @@ const keys={'Acrobacia':'AGI','Adestramento':'PRE','Artes':'PRE','Atletismo':'FO
 const attr={agi:'AGI',agilidade:'AGI',agility:'AGI',for:'FOR',forca:'FOR',strength:'FOR',int:'INT',intelecto:'INT',intellect:'INT',pre:'PRE',presenca:'PRE',presence:'PRE',vig:'VIG',vigor:'VIG'};
 const canonical=v=>Object.keys(keys).find(k=>norm(k)===norm(str(v).replace(/[+*]/g,'')));
 function parseLink(input){
- let u;try{u=new URL(str(input,1200))}catch{throw Error('Cole um link completo, começando com https://.')}
+ let value=str(input,1200);
+ const md=value.match(/^\[[^\]]*\]\((https?:\/\/[^\s)]+)\)$/i);if(md)value=md[1];
+ if(/^(?:www\.)?(?:cesarop\.com|fichasop\.com)\//i.test(value))value='https://'+value;
+ let u;try{u=new URL(value)}catch{throw Error('Cole um link completo, começando com https://.')}
  if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Use um link HTTPS oficial.');
  if(hosts.fichas.includes(u.hostname)){
   const m=u.pathname.match(/^\/fichas\/([a-z0-9-]{16,80})\/?$/i);if(m)return {provider:'fichas',kind:'shared',id:m[1],url:'https://fichasop.com/fichas/'+m[1]};
@@ -100,6 +103,12 @@ function validateCopy(pack){
  }
  return make(pack.provider,x.name,fields,warnings);
 }
+function matchesTransfer(expected,origin,link){
+ try{
+  const a=typeof expected==='string'?parseLink(expected):expected,b=parseLink(link);
+  return !!a&&a.provider===b.provider&&a.kind===b.kind&&a.id===b.id&&hosts[b.provider].some(h=>origin==='https://'+h);
+ }catch{return false}
+}
 function bookmarklet(){
  // Injetamos apenas este conversor local; não carregamos scripts remotos na página de origem.
  const work=async function(api){
@@ -112,12 +121,24 @@ function bookmarklet(){
     const node=document.querySelector('[data-page]');if(node){try{raw=JSON.parse(node.getAttribute('data-page'))}catch{}}
     if(!raw?.props?.character&&!raw?.character){const r=await fetch(location.pathname,{credentials:'same-origin',redirect:'error',headers:{Accept:'text/html'}});if(!r.ok)throw Error('Abra a ficha com sua conta autorizada.');raw=api.parsePage(await r.text())}
    }
-   const data=api.convert(link.provider,raw),pack=JSON.stringify({format:'fenda-link-24',...data});
+   const data=api.convert(link.provider,raw),payload={format:'fenda-link-24',...data},pack=JSON.stringify(payload);
+   // A transferência só é enviada ao domínio FENDA conhecido, sem sessão, cookies ou HTML bruto.
+   const origin='https://fenda-rpg-omega.vercel.app';
+   if(window.opener&&!window.opener.closed){
+    const request=globalThis.crypto?.randomUUID?.()||String(Date.now())+Math.random();
+    const delivered=await new Promise(resolve=>{
+     let timer;const done=value=>{clearTimeout(timer);window.removeEventListener('message',ack);resolve(value)};
+     const ack=e=>{if(e.source===window.opener&&e.origin===origin&&e.data?.type==='fenda-import-ack27'&&e.data.request===request)done(true)};
+     window.addEventListener('message',ack);timer=setTimeout(()=>done(false),1500);
+     try{window.opener.postMessage({type:'fenda-import-sheet27',request,link:link.url,pack:payload},origin)}catch{done(false)}
+    });
+    if(delivered){alert('Ficha enviada! Volte à aba FENDA para conferir e salvar.');return}
+   }
    try{await navigator.clipboard.writeText(pack);alert('Ficha copiada! Volte ao FENDA e cole os dados no campo de cópia assistida.')}
    catch{const box=document.createElement('textarea');box.value=pack;box.setAttribute('readonly','');box.style.cssText='position:fixed;inset:10%;width:80%;height:80%;z-index:2147483647;background:white;color:black;';document.body.append(box);box.focus();box.select();alert('Copie o texto selecionado e volte ao FENDA.');box.addEventListener('blur',()=>box.remove(),{once:true})}
   }catch(e){alert('FENDA: '+e.message)}
  };
  return 'javascript:'+encodeURIComponent('void(('+work.toString()+')(('+factory.toString()+')()))');
 }
-return {parseLink,convert,parsePage,validateCopy,bookmarklet};
+return {parseLink,convert,parsePage,validateCopy,bookmarklet,matchesTransfer};
 });
