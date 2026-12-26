@@ -1,0 +1,15 @@
+#fenda-mesa-10{margin-block:16px 36px}
+#fenda-mesa-10 button{margin:3px 5px 3px 0}
+.fm-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.fm-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,1fr);gap:16px;margin-top:14px}
+.fm-grid>section{background:#15121b;border:1px solid #443557;border-radius:12px;padding:16px}
+.fm-member,.fm-chat article{padding:8px 0;border-bottom:1px solid #3b3147}
+.fm-member span{display:inline-block;padding-right:10px}
+.fm-chat [data-mesa-events]{height:360px;overflow:auto;overflow-wrap:anywhere}
+.fm-chat form{display:flex;gap:8px;margin-top:8px}
+.fm-chat input{width:100%;min-width:0}
+@media(max-width:680px){.fm-grid{grid-template-columns:1fr}.fm-chat [data-mesa-events]{height:240px}}
+.fm-board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin:14px 0}
+.fm-board section{padding:14px;border:1px solid #443557;border-radius:12px;background:#15121b;min-width:0}
+.fm-board p{white-space:pre-wrap;overflow-wrap:anywhere}
+.fm-threat{display:flex;flex-wrap:wrap;align-items:center;gap:7px;border-bottom:1px solid #3b3147;padding:5px 0}

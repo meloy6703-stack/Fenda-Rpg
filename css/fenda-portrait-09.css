@@ -1,0 +1,91 @@
+@font-face{font-family:Fraunces;src:url("Fraunces-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+.fp-deck{position:relative;width:100%;overflow:hidden;isolation:isolate;background:transparent}
+.fp-card{position:absolute;overflow:hidden;container-type:inline-size;isolation:isolate;box-sizing:border-box;border:2px solid var(--frame,#9b68d8);border-radius:2% 4%;color:#fff;font-family:Arial,sans-serif;background:transparent}
+.fp-card::before{content:"";position:absolute;inset:2%;border:1px solid var(--frame);z-index:2;pointer-events:none;clip-path:polygon(0 0,28% 0,28% 1%,1% 1%,1% 30%,0 30%,0 0,100% 0,100% 100%,72% 100%,72% 99%,99% 99%,99% 70%,100% 70%)}
+.fp-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.fp-card .fp-photo{object-fit:cover;z-index:1}.fp-card .fp-background{object-fit:cover;z-index:0}.fp-card .fp-frame{z-index:3}
+.fp-card [hidden]{display:none!important}
+.fp-stat{position:absolute;z-index:4;font-size:var(--text,7cqw);font-weight:900;white-space:nowrap;max-width:98%;overflow:hidden;text-overflow:ellipsis;line-height:1.12;background:#0d0911aa;padding:.12em .24em;border-radius:2px}
+.fp-name{font-size:calc(var(--text)*1.12);text-transform:uppercase}
+.fp-roll{position:absolute;transform:translate(-50%,-50%);z-index:5;perspective:65cqw;pointer-events:none;}
+.fp-die{
+ position:relative;display:grid;place-items:center;width:var(--die-size);aspect-ratio:1;
+ clip-path:polygon(50% 0,96% 25%,96% 75%,50% 100%,4% 75%,4% 25%);
+ color:#fff4f4;background:linear-gradient(145deg,#41464b 5%,#192026 58%,#090d10);
+ box-sizing:border-box;animation:fp-spin var(--spin) cubic-bezier(.19,.5,.28,1) both;
+}
+.fp-die::before,.fp-die::after{content:"";position:absolute;inset:0;pointer-events:none}
+.fp-die::before{
+ background:linear-gradient(145deg,#546069,#273038 54%,#10161a);
+ clip-path:polygon(50% 0,96% 25%,76% 78%,4% 25%);
+}
+.fp-die::after{
+ background:linear-gradient(155deg,#303c44 8%,#141c22 78%);
+ clip-path:polygon(50% 3%,76% 78%,24% 78%);
+}
+.fp-die b{
+ z-index:1;line-height:1;font-family:Georgia,serif;
+ font-size:calc(var(--die-size) * var(--result-size,.48));padding-top:8%;
+ text-shadow:0 0 .11em #f04b66,0 0 .27em #b82c46,0 2px 2px #100a0f;
+ animation:fp-reveal 160ms ease-out var(--spin) both;
+}
+.fp-die.fp-die-mesh{animation:none;clip-path:none;background:none}
+.fp-die-mesh::before,.fp-die-mesh::after{content:none}
+.fp-die-mesh canvas{position:absolute;inset:0;width:100%;height:100%}
+.fp-die-mesh b{padding-top:0;text-align:center;font-size:calc(var(--die-size) * min(.32,var(--result-size,.32)))}
+@keyframes fp-spin{
+ 0%{opacity:0;transform:rotate3d(1,.65,.65,-540deg) scale(.4)}
+ 14%{opacity:1}
+ 68%{transform:rotate3d(1,.65,.65,67deg) scale(1.08)}
+ 100%{transform:rotate3d(1,.65,.65,0deg) scale(1)}
+}
+.fp-die-leaving:not(.fp-die-mesh){animation:fp-spin-out var(--exit) ease-in both}
+.fp-die-leaving b{animation:fp-reveal 140ms ease-in reverse both}
+@keyframes fp-spin-out{
+ 0%{opacity:1;transform:rotate3d(1,.65,.65,0deg) scale(1)}
+ 32%{opacity:1;transform:rotate3d(1,.65,.65,67deg) scale(.82)}
+ 100%{opacity:0;transform:rotate3d(1,.65,.65,-540deg) scale(0)}
+}
+@keyframes fp-reveal{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.fp-die,.fp-die b{animation:none}}
+.fp-editor{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,1fr);gap:14px;align-items:start}
+.fp-editor .fp-preview{background:repeating-conic-gradient(#303038 0 25%,#25252c 0 50%) 0/16px 16px;padding:8px;position:sticky;top:0}
+.fp-fields{display:grid;gap:8px}.fp-fields label{display:flex;flex-direction:column;gap:4px}.fp-fields input[type=number],.fp-fields select{width:100%;min-width:0}
+.fp-fields .fp-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fp-files{display:grid;gap:5px}.fp-files input{width:100%;font-size:.85rem}
+.fp-fields label.fp-check{flex-direction:row;align-items:center}.fp-buttons{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.fp-status{overflow-wrap:anywhere;font-size:.9rem}
+.fp-preview .fp-card{cursor:default}.fp-campaign-preview .fp-card{cursor:grab;touch-action:none}
+@media(max-width:700px){.fp-editor{grid-template-columns:1fr}.fp-editor .fp-preview{position:static}}
+
+.fp-camp-section{padding:18px;border:1px solid #4c3c63;border-radius:12px;background:#17141d;margin:16px 0}.fp-camp-section .paper{display:block;width:100%;min-height:240px;margin-top:12px}.fp-camp-section .results{max-height:65vh;overflow:auto}.fp-files>div{min-width:0}
+
+/* A moldura enviada pelo usuário é encaixada em volta da foto. Os textos são vivos. */
+.fp-photo-mask{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.fp-ornament{display:none;position:absolute;inset:0;z-index:2;pointer-events:none}
+.fp-card[data-template="shrine"]{border:0;border-radius:0;aspect-ratio:16/9}
+.fp-card[data-template="shrine"]::before{content:none}
+.fp-card[data-template="shrine"] .fp-photo-mask{
+ inset:26% 52.5% 10.5% 4%;
+ background:radial-gradient(ellipse at center,#1d1c19,#08090a 80%);
+ clip-path:polygon(24% 4%,76% 4%,89% 17%,97% 41%,96% 68%,84% 87%,69% 99%,30% 99%,16% 88%,4% 69%,3% 40%,11% 17%);
+}
+.fp-card[data-template="shrine"] .fp-ornament,
+.fp-card[data-template="shrine"] img.fp-frame{
+ inset:2.5% auto auto .5%;width:52%;height:95%;
+}
+.fp-card[data-template="shrine"][data-custom-frame="false"] .fp-ornament{
+ display:block;background:url("../portrait-skins/moldura-santuario.png") center / contain no-repeat;
+}
+.fp-card[data-template="shrine"] .fp-stat{
+ border-radius:0;background:none;padding:0;line-height:.98;overflow:visible;
+ text-shadow:0 0 .15em var(--resource-glow,#460d20),0 .035em .06em #11090c,0 0 .22em var(--resource-glow,#460d20);
+}
+.fp-card[data-template="shrine"] .fp-name{
+ width:51%;white-space:normal;overflow-wrap:anywhere;
+ font-size:calc(var(--text) * .99);font-weight:900;font-variant:small-caps;rotate:-3deg;transform-origin:left top;
+ text-transform:none;-webkit-text-stroke:.04em #370916;
+ paint-order:stroke fill;
+}
+.fp-card[data-template="shrine"] .fp-hp{--resource-glow:#e52726;font-size:calc(var(--text) * 1.05);font-family:Arial,sans-serif;rotate:-3deg}
+.fp-card[data-template="shrine"] .fp-san{--resource-glow:#2a68d1;font-size:calc(var(--text) * 1.05);font-family:Arial,sans-serif;rotate:-3deg}
+.fp-card[data-template="shrine"] .fp-pe{--resource-glow:#a77b19;font-size:calc(var(--text) * .8);font-family:Arial,sans-serif}
+
