@@ -103,6 +103,18 @@ function validateCopy(pack){
  }
  return make(pack.provider,x.name,fields,warnings);
 }
+// Also accepts the provider's original response copied by the user. All parsing
+// happens locally and only the selected sheet is passed to the preview.
+function parseCopied(text){
+ if(typeof text!=='string'||!text.trim())throw Error('Cole os dados da ficha.');
+ if(text.length>3000000)throw Error('Os dados copiados são grandes demais. Importe um JSON.');
+ const raw=parsePage(text.trim());
+ if(raw?.format==='fenda-link-24')return {format:'fenda-link-24',...validateCopy(raw)};
+ const p=raw?.props||raw,d=raw?.data||raw;
+ if(p?.character?.name&&p?.stats)return {format:'fenda-link-24',...convert('fichas',raw)};
+ if(d?.name&&d?.attributes)return {format:'fenda-link-24',...convert('cesar',raw)};
+ throw Error('O conteúdo não contém os dados completos de uma ficha do César OP ou Fichas OP.');
+}
 function matchesTransfer(expected,origin,link){
  try{
   const a=typeof expected==='string'?parseLink(expected):expected,b=parseLink(link);
@@ -140,5 +152,5 @@ function bookmarklet(){
  };
  return 'javascript:'+encodeURIComponent('void(('+work.toString()+')(('+factory.toString()+')()))');
 }
-return {parseLink,convert,parsePage,validateCopy,bookmarklet,matchesTransfer};
+return {parseLink,convert,parsePage,validateCopy,bookmarklet,matchesTransfer,parseCopied};
 });

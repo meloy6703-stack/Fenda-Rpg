@@ -8,10 +8,10 @@ INSTALAÇÃO ÚNICA
 5. Atualize https://fenda-rpg-omega.vercel.app/ com Ctrl+F5.
 
 IMPORTAÇÃO
-Abra Agentes > Importar por link, cole o endereço da ficha e clique em Buscar ficha.
+Abra Agentes > Importar por link, cole o endereço da ficha e abra Usar extensão FENDA e clique em Importar com extensão.
 O conector abre o site de origem e usa a sua sessão. Se necessário, entre na sua
 conta e abra a ficha solicitada. Se faltar acesso ou a leitura falhar, volte ao
-FENDA e clique em Tentar novamente. A prévia permite conferir e salvar a ficha.
+FENDA e clique novamente em Importar com extensão. A prévia permite conferir e salvar a ficha.
 Não são importadas senhas, cookies, tokens nem HTML bruto. A extensão não
 acessa fichas sem autorização e não envia dados a servidores externos.
 

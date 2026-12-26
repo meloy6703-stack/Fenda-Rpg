@@ -18,3 +18,5 @@
 .li28-connector{border:1px solid #4d3d65;border-radius:10px;padding:14px;background:#191523}
 .li28-connector>p{margin:8px 0;color:#d6cce6}
 .li28-connector details{padding:10px;margin-top:6px}
+.link-import24 details.li28-connector{background:#191523;padding:12px 14px}
+.li28-connector[open]>summary{margin-bottom:8px}

@@ -34,7 +34,7 @@ test('César: fallback lê só a ficha já exibida no slot correto',()=>{
 });
 test('FENDA conecta somente após ação do usuário, valida pacote e preserva a prévia',()=>{
  const full=fs.readFileSync(path.resolve(root,'../../index.html'),'utf8'),html=full.slice(full.indexOf('function openImportLink24(){'),full.indexOf('function previewAgent(raw)'));
- assert.match(html,/fenda-connector-ping28/);assert.match(html,/if\(extensionReady\)\{useConnector\(link\);return false\}/);
+ assert.match(html,/fenda-connector-ping28/);assert.match(html,/data-li28-retry[^\n]+useConnector\(/);
  assert.match(html,/m\?\.request!==extensionRequest/);assert.match(html,/openPreview\(m\.pack\)/);
  assert.match(html,/FENDA_Conector_28\.zip/);
 });
