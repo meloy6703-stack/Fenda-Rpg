@@ -91,3 +91,15 @@
 .campaigns5 .campaign-grid{gap:14px}.campaigns5 .ccard{border:1px solid var(--fm-border);border-radius:12px;overflow:hidden}
 .campaigns5 .rooms-box h2{margin:24px 0 12px}
 @media(max-width:780px){#fenda-mesa-10 .fm-grid{grid-template-columns:1fr}.fm-hero-actions{justify-content:flex-start}.campaign5>.banner5,.fm-hero,.fm-hero:has(img){padding:18px;min-height:140px}.fm-overview,.fm-local-overview{grid-template-columns:repeat(2,minmax(0,1fr))}#fenda-mesa-10 .fm-chat [data-mesa-events]{height:300px}.fm-controls select{min-width:0}.fm-chat form{flex-wrap:wrap}.fm-chat form input{flex:1 1 150px}.campaign5>.campaignActions button{flex:1 1 140px}}
+
+/* Checkpoint 25: editor de fichas vinculadas. */
+[data-mesa-sharing]{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+[data-mesa-sharing] small{flex-basis:100%;opacity:.8}
+.fm-gm-editor{width:min(850px,96vw);max-width:96vw}
+.fm-gm-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.55rem}
+.fm-gm-section{padding:1rem;border:1px solid #ffffff22;border-radius:10px;margin:.75rem 0}
+.fm-gm-section summary,.fm-gm-item summary{cursor:pointer;font-weight:600;padding:.4rem 0}
+.fm-gm-skill{display:grid;grid-template-columns:minmax(90px,1fr) 72px 68px 100px;align-items:center;gap:.45rem;padding:.3rem 0;border-bottom:1px solid #ffffff12}
+.fm-gm-skill select,.fm-gm-skill input{width:100%;min-width:0}
+.fm-gm-item{border-top:1px solid #ffffff22;padding:.5rem 0}
+@media(max-width:500px){.fm-gm-skill{grid-template-columns:minmax(85px,1fr) 58px 55px 67px;gap:.2rem}.fm-gm-section{padding:.6rem}}

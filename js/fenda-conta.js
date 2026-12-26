@@ -170,7 +170,7 @@ async function refresh(){
   // Não redesenhar enquanto a pessoa está digitando.
   if(/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable){setTimeout(refresh,4000);return}
   site.db=row.data;site.rev=row.revision;await idb(cacheKey(),{base:site.rev,data:site.db,pending:false}).catch(()=>{});
-  render();toast('Fichas atualizadas por outro dispositivo.')
+  render();window.FendaMesa10?.schedule();window.FendaPortraitEditor09?.schedule();toast('Fichas atualizadas por outro dispositivo.')
  }catch{}finally{checking=false}
 }
 function subscribe(){
@@ -178,6 +178,7 @@ function subscribe(){
  channel=sb.channel('arquivo:'+user.id).on('postgres_changes',{event:'*',schema:'public',table:'fenda_archives',filter:'user_id=eq.'+user.id},()=>setTimeout(refresh,600)).subscribe();
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+setInterval(()=>{if(!document.hidden)refresh()},12000);
 
 /* ---------- fichas antigas deste navegador ---------- */
 async function localContent(){
