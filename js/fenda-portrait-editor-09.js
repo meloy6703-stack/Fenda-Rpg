@@ -86,7 +86,7 @@ async function syncCloud(force){
     return;
    }
    const json=JSON.stringify(value);
-   if(pending.get(key)===json)return;
+   if(!force&&pending.get(key)===json)return;
    const updated=await account().portraitUpdate(row,value);
    if(updated.length)pending.set(key,json);
    else{pending.delete(key);rows=null}
@@ -108,7 +108,7 @@ async function sync(force=false){
   if(queued){queued=false;schedule()}
  }
 }
-function schedule(){clearTimeout(timer);timer=setTimeout(()=>sync(),500)}
+function schedule(){if(timer)return;timer=setTimeout(()=>{timer=null;void sync()},80)}
 window.addEventListener('online',()=>{
  retryAt=0;
  // Depois de uma reconexão, republica fontes locais que podem ter sido apagadas ao reiniciar o iniciador.
@@ -117,9 +117,9 @@ window.addEventListener('online',()=>{
 });
 setInterval(()=>{if(document.visibilityState!=='hidden')void sync(true)},60000);
 setInterval(()=>{
- if(sourceErrors.size||(localMode&&localSources.size)||
+ if(sourceErrors.size||lastError||(localMode&&localSources.size)||
   rows?.some(r=>r.source_kind==='campaign'&&db().campaigns.some(c=>c.id===r.source_id&&c.fendaMesa10)))void sync();
-},2400);
+},1500);
 async function readSource(t){
  if(localMode)return localRequest('read',t);
  const cfg=window.FENDA_CONFIG;

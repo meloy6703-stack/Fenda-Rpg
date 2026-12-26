@@ -77,7 +77,7 @@ async function snapshot(a,history,resolve,theme={}){
  const c=settings(a.portrait09),imageKeys=Object.fromEntries(photoKeys.map(k=>[k,c[k]||'']));
  imageKeys.normalPhoto||=a.photo||'';
  const images={};await Promise.all(Object.entries(imageKeys).map(async([k,v])=>{if(v)images[k]=await resolve(v)||''}));
- const roll=history.filter(x=>x.actor===a.id).map(publicRoll).filter(x=>x?.id&&Date.now()-x.at<120000).slice(0,12).reverse();
+ const roll=history.filter(x=>x.actor===a.id).map(publicRoll).filter(x=>x?.id&&Date.now()-x.at<900000).slice(0,12).reverse();
  return {id:label(a.id),name:label(a.name),hp:n(a.hp),hpMax:n(a.hpMax),san:n(a.san),sanMax:n(a.sanMax),pe:n(a.pe),peMax:n(a.peMax),noSan:!!a.fenda10?.noSan,state:state(a,c),settings:publicSettings(c),images,rolls:roll,theme:{color:col(theme.color,'#b487f5'),skin:n(theme.id,-1)}}
 }
 function renderDeck(host,snap,{preview=false}={}){
@@ -266,7 +266,7 @@ function enqueue(card,roll){
   card._fpBusy=true;box.hidden=false;box.replaceChildren();
   let die;
   try{die=makeTotalDie(card.ownerDocument,x,c.spin)}catch(error){die=card.ownerDocument.createElement('span');die.className='fp-die fp-die-total';die.style.setProperty('--spin',c.spin+'ms');const b=card.ownerDocument.createElement('b');b.textContent=String(n(x.total));die.append(b)}
-  const size=card.getBoundingClientRect().width*c.dieSize/100;
+  const size=(card.getBoundingClientRect?.().width||0)*c.dieSize/100;
   if(size>0){die.style.width=size+'px';die.style.height=size+'px';die.querySelector('b').style.fontSize=(size*Math.min(.32,.95/Math.max(2,String(n(x.total)).length)))+'px'}
   box.append(die);
   card._fpTimer=setTimeout(()=>{
@@ -277,15 +277,24 @@ function enqueue(card,roll){
   },c.spin+c.hold*1000)
  };next()
 }
-function receiver(host,{preview=false,onEvent=()=>{}}={}){
+function rollInbox(){
  let seeded=false,seen=new Set();
- return {reset(){seeded=false;seen.clear();for(const c of host.querySelectorAll('.fp-card')){clearTimeout(c._fpTimer);c._fpResize?.disconnect()}host.replaceChildren()},apply(snap){
-  renderDeck(host,snap,{preview});
-  const events=(snap.characters||[]).flatMap(a=>(a.rolls||[]).map(r=>({a,r}))).sort((x,y)=>x.r.at-y.r.at);
-  for(const {a,r} of events){if(seen.has(r.id))continue;seen.add(r.id);if(seeded){const card=[...host.querySelectorAll('.fp-card')].find(c=>c.dataset.actor===a.id);onEvent({id:r.id,total:r.total,visible:!!card?._fpConfig?.showRoll});enqueue(card,r)}}
-  if(seen.size>1000)seen=new Set([...seen].slice(-500));seeded=true
+ return {reset(){seeded=false;seen.clear()},take(snap,now=Date.now()){
+ const events=(snap.characters||[]).flatMap(a=>(Array.isArray(a.rolls)?a.rolls:[]).filter(r=>r?.id&&Number.isFinite(Number(r.total))).map(r=>({a,r}))).sort((x,y)=>x.r.at-y.r.at);
+ const result=[];
+ for(const event of events){const {a,r}=event,key=a.id+':'+r.id;if(seen.has(key))continue;
+ seen.add(key);if((seeded&&now-Number(r.at)<900000)||(!seeded&&Math.abs(now-Number(r.at))<20000))result.push(event)}
+ if(seen.size>1000)seen=new Set([...seen].slice(-500));seeded=true;return result
  }}
 }
-const api={states,names,photoKeys,defaults,templates,portraitSize,fitSlot,settings,state,resourceText,makeTotalDie,buildD20,drawD20,layout,publicRoll,safeImage,snapshot,renderDeck,enqueue,receiver};
+function receiver(host,{preview=false,onEvent=()=>{}}={}){
+ const inbox=rollInbox();
+ return {reset(){inbox.reset();for(const c of host.querySelectorAll('.fp-card')){clearTimeout(c._fpTimer);c._fpResize?.disconnect()}host.replaceChildren()},apply(snap){
+  renderDeck(host,snap,{preview});
+  for(const {a,r} of inbox.take(snap)){const card=[...host.querySelectorAll('.fp-card')].find(c=>c.dataset.actor===a.id);
+  try{enqueue(card,r);onEvent({id:r.id,total:r.total,visible:!!card?._fpConfig?.showRoll})}catch(error){onEvent({id:r.id,total:r.total,visible:false,error:error.message})}}
+ }}
+}
+const api={states,names,photoKeys,defaults,templates,portraitSize,fitSlot,settings,state,resourceText,makeTotalDie,buildD20,drawD20,layout,publicRoll,safeImage,snapshot,renderDeck,enqueue,receiver,rollInbox};
 if(typeof module==='object'&&module.exports)module.exports=api;else root.FendaPortrait09=api;
 })(globalThis);

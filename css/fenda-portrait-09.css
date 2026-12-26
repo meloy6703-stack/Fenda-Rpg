@@ -89,3 +89,6 @@
 .fp-card[data-template="shrine"] .fp-san{--resource-glow:#2a68d1;font-size:calc(var(--text) * 1.05);font-family:Arial,sans-serif;rotate:-3deg}
 .fp-card[data-template="shrine"] .fp-pe{--resource-glow:#a77b19;font-size:calc(var(--text) * .8);font-family:Arial,sans-serif}
 
+
+/* Fallback para Chromium do OBS */
+.fp-die{height:var(--die-size);min-width:var(--die-size)}

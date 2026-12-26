@@ -6,7 +6,7 @@ window.criarFendaConta=site=>{
 const {h,link,btn,go,toast,modal,closeModal,render,save,flush,setPicture,avatar,select,ranks,statusLine,fresh,download,importFile,getStore,local}=site;
 const cfg=window.FENDA_CONFIG, lib=window.supabase;
 const hash0=location.hash, BUCKET='fenda-imagens', REMEMBER='fenda-lembrar';
-const IMAGE_KEYS=['photo','fullPhoto','profilePhoto','banner10','cover','normalPhoto','hurtPhoto','dyingPhoto','insanePhoto','framePhoto','backgroundPhoto'];
+const IMAGE_KEYS=['photo','photoOriginal22','fullPhoto','profilePhoto','banner10','cover','normalPhoto','hurtPhoto','dyingPhoto','insanePhoto','framePhoto','backgroundPhoto'];
 const KEY=/^[a-f0-9-]{36}$/;
 const urls=new Map();
 let sb=null,user=null,profile=null,booting=null,channel=null,offlineCopy=false,asked=false,flash=null,providers=null,recovering=false,lastSigned=0;
@@ -362,9 +362,26 @@ async function portraitCreate(kind,id,token_hash,content){
  if(!user)throw Error('Entre na sua conta primeiro.');
  return ok(await portraitTable().upsert({owner_id:user.id,source_kind:kind,source_id:id,token_hash,content,revision:new Date().toISOString()},{onConflict:'owner_id,source_kind,source_id'}))
 }
+function mergePortraitRolls(previous,content,now=Date.now()){
+ const old=new Map((previous?.characters||[]).map(a=>[a.id,a]));
+ return {...content,characters:(content.characters||[]).map(a=>{
+  const rolls=new Map();
+  for(const r of [...(old.get(a.id)?.rolls||[]),...(a.rolls||[])])
+   if(r?.id&&Number.isFinite(Number(r.at))&&now-Number(r.at)<900000)rolls.set(r.id,r);
+  return {...a,rolls:[...rolls.values()].sort((x,y)=>x.at-y.at).slice(-24)}
+ })}
+}
 async function portraitUpdate(row,content){
- if(!user)return;
- return ok(await portraitTable().update({content,revision:new Date().toISOString()}).eq('owner_id',user.id).eq('source_kind',row.source_kind).eq('source_id',row.source_id).eq('token_hash',row.token_hash).select('source_id'))
+ if(!user)return [];
+ const query=()=>portraitTable().select('content,revision').eq('owner_id',user.id).eq('source_kind',row.source_kind).eq('source_id',row.source_id).eq('token_hash',row.token_hash);
+ for(let attempt=0;attempt<3;attempt++){
+  const existing=ok(await query().maybeSingle());if(!existing)return [];
+  const merged=mergePortraitRolls(existing.content,content);
+  if(JSON.stringify(existing.content)===JSON.stringify(merged))return [row];
+  const result=ok(await portraitTable().update({content:merged,revision:new Date().toISOString()}).eq('owner_id',user.id).eq('source_kind',row.source_kind).eq('source_id',row.source_id).eq('token_hash',row.token_hash).eq('revision',existing.revision).select('source_id'));
+  if(result.length)return result;
+ }
+ throw Error('A fonte foi atualizada em outra aba. Tentaremos novamente.');
 }
 async function portraitRevoke(kind,id){
  if(!user)throw Error('Entre na sua conta primeiro.');

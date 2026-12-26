@@ -33,7 +33,7 @@ test('Uma fonte com falha não impede outra e pode ser recuperada',async()=>{
  assert.deepEqual(calls,['a','b']);
  failFirst=false;
  await editor.sync(true);
- assert.deepEqual(calls,['a','b','a']);
+ assert.deepEqual(calls,['a','b','a','b']);
 });
 
 const html=fs.readFileSync(require.resolve('../../index.html'),'utf8');

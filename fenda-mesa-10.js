@@ -10,35 +10,48 @@ const roomCall=(op,data={})=>call(op,{room:currentId,...data});
 const snapshot=(a,history=[])=>FendaPortrait09.snapshot(a,history,async key=>{
  try{return await account().portraitImage(key)}catch{return ''}
 },theme(a));
-function remember(){
- try{localStorage.setItem(activeKey(),JSON.stringify({room:currentId,agent:selected}))}catch{}
+function remember(room=currentId,choice=selected){
+ try{localStorage.setItem(activeKey(),JSON.stringify({room,agent:choice}));if(room)localStorage.setItem(activeKey()+':'+room,choice||'')}catch{}
+}
+function roomChoice(room){try{return localStorage.getItem(activeKey()+':'+room)}catch{return null}}
+const localCampaign=room=>(db().campaigns||[]).find(c=>c.fendaMesa10===room);
+function publicSheet(a){const i=skill(a,'Iniciativa');return {id:a.id,name:a.name,player:a.player||db().profile||'',class:a.class||'',origin:a.origin||'',nex:a.nex,
+ hp:a.hp,hpMax:a.hpMax,san:a.san,sanMax:a.sanMax,pe:a.pe,peMax:a.peMax,
+ initiativeAttr:i.at,initiativeBonus:i.total,initiativeDice:FendaRitual08.attribute(a,i.at.toLowerCase())}}
+function sharedAgents(data){
+ return (data.members||[]).flatMap(m=>{const s=m.snapshot?.sheet;if(!s)return [];
+ const rows=Array.isArray(s.roster)?s.roster:[s];return rows.filter(a=>a?.name).map((a,i)=>({member:m,agent:a,id:a.id?m.id+':'+a.id:m.id,photo:a.id===s.id||!s.id?m.snapshot?.portrait?.images?.normalPhoto:''}))});
 }
 function recalled(){
  try{return JSON.parse(localStorage.getItem(activeKey())||'null')}catch{return null}
 }
 function agent(){return db().agents.find(a=>a.id===selected)}
-function roster(data){return data.members.filter(m=>m.snapshot.sheet)}
+function roster(data){return (data.members||[]).filter(m=>m.snapshot?.sheet)}
 const meters=s=>'<span>PV '+h(s.hp)+'/'+h(s.hpMax)+'</span> <span>PS '+h(s.san)+'/'+h(s.sanMax)+'</span> <span>PE '+h(s.pe)+'/'+h(s.peMax)+'</span>';
 function linkFor(invite){return new URL('#convite-fenda/'+invite,location.href).href}
 function activeChoice(){
  const a=agent();return a?'<span>Transmitindo a ficha de '+h(a.name)+'</span>':'<span>Nenhuma ficha compartilhada</span>'
 }
-async function publish(){
- if(!account()?.active||site.conflict()||!currentId||!table)return;
- const a=agent(), room=currentId, id=selected;
- const data={};
- if(a){
-  const s=await snapshot(a).catch(()=>({hp:a.hp,hpMax:a.hpMax,san:a.san,sanMax:a.sanMax,pe:a.pe,peMax:a.peMax}));
-  data.sheet={name:a.name,hp:s.hp,hpMax:s.hpMax,san:s.san,sanMax:s.sanMax,pe:s.pe,peMax:s.peMax,
-   initiativeAttr:skill(a,'Iniciativa').at,initiativeBonus:skill(a,'Iniciativa').total,
-   initiativeDice:FendaRitual08.attribute(a,skill(a,'Iniciativa').at.toLowerCase())};
-  if(s.settings)data.portrait=s;
+let publishTail=Promise.resolve();
+function publish(){
+ const room=currentId,id=selected;
+ const job=async()=>{
+ if(!account()?.active||site.conflict()||!room||room!==currentId||id!==selected||!table)return;
+ const a=agent(),local=table.host?localCampaign(room):null;
+ const agents=local?.members?.map(id=>db().agents.find(a=>a.id===id)).filter(Boolean)||[];
+ if(a&&!agents.some(v=>v.id===a.id))agents.unshift(a);
+ const rows=agents.map(publicSheet),primary=a||agents[0];
+ let data=primary?{sheet:{...publicSheet(primary),roster:rows}}:{portrait:{participantName:String(db().profile||'Jogador').slice(0,80)}};
+ if(primary){
+  try{data.portrait=await snapshot(primary,[]);data.portrait.participantName=String(db().profile||'Jogador').slice(0,80)}catch{}
  }
  if(room!==currentId||id!==selected)return;
  const stamp=JSON.stringify(data);
  if(stamp===signature)return;
  await call('snapshot',{room,snapshot:data});
  if(room===currentId&&id===selected)signature=stamp
+ };
+ const run=publishTail.catch(()=>{}).then(job);publishTail=run;return run
 }
 function mount(page,id){
  const ticket=++revision;clearTimeout(poll);panel=document.querySelector('#fenda-mesa-10');route=page;
@@ -49,19 +62,22 @@ function mount(page,id){
  if(page==='convite-fenda'){
   call('invite',{invite:id}).then(info=>{
    if(ticket!==revision)return;
-   panel.innerHTML='<h1>'+h(info.title)+'</h1><p>Escolha uma ficha na mesa para compartilhar recursos e rolagens com os participantes.</p><button class="btn" data-mesa="join">Entrar na mesa</button>';
-   panel.onclick=e=>{if(e.target.closest('[data-mesa=join]'))run(async()=>{const r=await call('join',{invite:id});go('mesa-fenda/'+r.id)})}
+   panel.innerHTML='<section class="banner5"><h1>'+h(info.title)+'</h1></section><p>Escolha a ficha que deseja compartilhar, ou entre sem ficha.</p><label class="field">Minha ficha<select data-join-agent><option value="">Entrar sem ficha</option>'+db().agents.map(a=>'<option value="'+h(a.id)+'">'+h(a.name)+'</option>').join('')+'</select></label><button class="btn" data-mesa="join">Entrar na campanha</button>';
+   panel.onclick=e=>{if(e.target.closest('[data-mesa=join]'))run(async()=>{const choice=panel.querySelector('[data-join-agent]').value;const r=await call('join',{invite:id});remember(r.id,choice);go('mesa-fenda/'+r.id)})}
   }).catch(e=>{if(ticket===revision)panel.textContent=e.message});return
  }
- if(currentId!==id){currentId=id;table=null;board=null;sharedBrew=null;brewError='';signature='';const old=recalled();selected=old?.room===id?old.agent:''}
+ if(currentId!==id){currentId=id;table=null;board=null;sharedBrew=null;brewError='';signature='';const old=recalled();selected=roomChoice(id)??(old?.room===id?old.agent:'');sharedTab='Visão geral'}
  const update=async()=>{
   if(ticket!==revision)return;
   try{
    const data=await call('read',{room:id});
    if(ticket!==revision)return;
-   table=data;render(data);
+   table=data;
+   if(roomChoice(id)===null){const linked=data.members.find(m=>m.mine)?.snapshot?.sheet?.id;if(linked&&db().agents.some(a=>a.id===linked))selected=linked}remember(id,selected)
+   render(data);
+   await publish();
+   if(ticket!==revision)return;
    await Promise.all([loadBoard(id,ticket),loadHomebrew(id,ticket)]);
-   if(selected)publish().catch(status);
   }catch(e){if(ticket===revision)status(e)}
   finally{if(ticket===revision)poll=setTimeout(update,2500)}
  };
@@ -93,23 +109,36 @@ async function refresh(){
 function render(data){
  if(!panel?.isConnected)return;
  if(!panel.querySelector('[data-mesa-members]')){
-  panel.innerHTML='<section class="banner5"><h1 data-mesa-title></h1></section><div class="tabs fm-tabs">'+['Visão geral','Agentes','Jogadores','Ameaças','Combates','Rolagens','Anotações','Homebrew'].map(t=>'<button type="button" data-mesa="tab:'+t+'">'+t+'</button>').join('')+'</div><div class="fm-controls"><label>Minha ficha <select data-mesa-agent></select></label><span data-mesa-sharing></span></div><div data-mesa-host></div><section class="fm-board" data-mesa-board aria-label="Painel da mesa"></section><section class="fm-board" data-mesa-homebrew aria-label="Homebrew da mesa"></section><div class="fm-grid"><section><div data-fm-combat><h2>Iniciativa</h2><div data-mesa-combat></div></div><div data-fm-members><h2>Participantes</h2><div data-mesa-members></div></div></section><section class="fm-chat"><h2>Diário da mesa</h2><div data-mesa-events></div><form data-mesa-form="chat"><input name="message" maxlength="500" aria-label="Mensagem" placeholder="Mensagem" required><button class="btn small">Enviar</button></form><form data-mesa-form="roll"><input name="message" value="1d20" maxlength="70" aria-label="Fórmula de dados" required><button class="btn small">Rolar dados</button></form></section></div><p role="status" data-mesa-status></p>'
+  panel.innerHTML='<section class="banner5"><h1 data-mesa-title></h1></section><div class="tabs fm-tabs">'+['Visão geral','Agentes','Jogadores','Ameaças','Combates','Rolagens','Anotações','Portrait','Homebrew'].map(t=>'<button type="button" data-mesa="tab:'+t+'">'+t+'</button>').join('')+'</div><div class="fm-controls"><label>Minha ficha <select data-mesa-agent></select></label><span data-mesa-sharing></span></div><div class="campaignActions" data-mesa-host></div><section class="fp-camp-section" data-mesa-portrait hidden></section><section class="fm-board" data-mesa-board aria-label="Painel da mesa"></section><section class="fm-board" data-mesa-homebrew aria-label="Homebrew da mesa"></section><div class="fm-grid"><section><div data-fm-combat><h2>Iniciativa</h2><div data-mesa-combat></div></div><div data-fm-members><h2>Jogadores</h2><div data-mesa-members></div></div><div data-fm-agents><h2>Agentes</h2><div class="cards" data-mesa-agents></div></div></section><section class="fm-chat"><h2>Diário da mesa</h2><div data-mesa-events></div><form data-mesa-form="chat"><input name="message" maxlength="500" aria-label="Mensagem" placeholder="Mensagem" required><button class="btn small">Enviar</button></form><form data-mesa-form="roll"><input name="message" value="1d20" maxlength="70" aria-label="Fórmula de dados" required><button class="btn small">Rolar dados</button></form></section></div><p role="status" data-mesa-status></p>'
  }
  const node=k=>panel.querySelector('[data-mesa-'+k+']');
  node('title').textContent=data.title;node('status').textContent='';
+ const local=data.host?localCampaign(data.id||currentId):null;
+ const banner=panel.querySelector('.banner5');const photo=local&&site.getPhoto?.(local.photo);
+ let cover=banner.querySelector('img');if(photo){if(!cover){cover=document.createElement('img');cover.alt='';banner.prepend(cover)}if(cover.getAttribute('src')!==photo)cover.src=photo}else cover?.remove();
+ 
  renderBoard();renderHomebrew();
  const options='<option value="">Sem ficha</option>'+db().agents.map(a=>'<option value="'+h(a.id)+'">'+h(a.name)+'</option>').join('');
  const select=node('agent');if(select._options!==options){select.innerHTML=options;select._options=options}
  if(document.activeElement!==select)select.value=selected||'';
  node('sharing').innerHTML=activeChoice();
  const button=(action,label)=>'<button type="button" class="btn outline small" data-mesa="'+action+'">'+label+'</button>';
- node('host').innerHTML=data.host?button('invite','Copiar convite')+button('rotate','Renovar convite')+button('close','Encerrar mesa'):button('leave','Sair da mesa');
+ node('host').innerHTML=data.host?button('invite','Copiar convite')+(local?link('campaigns/'+local.id,'Gerenciar / adicionar agentes','btn outline small'):'')+button('rotate','Renovar convite')+button('close','Encerrar mesa'):button('leave','Sair da mesa');
+ node('portrait').innerHTML=local?'<h2>Portrait / Transmissão</h2>'+button('portrait-local','Configurar Portrait coletivo'):'<h2>Portrait / Transmissão</h2>'+(agent()?link('agents/'+agent().id,'Abrir minha ficha para configurar o Portrait','btn outline'):'<p>Compartilhe sua ficha primeiro.</p>');
+ 
  const c=data.combat;
  node('combat').innerHTML=(c.order.length?'<p>Rodada '+h(c.round)+' · Vez de '+h(c.order[c.turn]?.name||'')+'</p><ol>'+c.order.map(o=>'<li>'+h(o.name)+' · '+h(o.value)+'</li>').join('')+'</ol>':'<p>Combate ainda não iniciado.</p>')+
  (data.host?(c.order.length?button('next','Próximo turno')+button('stop','Encerrar combate'):button('start','Rolar iniciativa')):'');
- node('members').innerHTML=data.members.map(m=>'<article class="fm-member"><strong>'+h(m.snapshot?.sheet?.name|| (m.mine?'Você':'Jogador '+m.id.slice(0,8)))+'</strong><div>'+(m.snapshot?.sheet?meters(m.snapshot.sheet):'Entrou na campanha · aguardando ficha')+'</div>'+
+ node('members').innerHTML=data.members.map(m=>'<article class="fm-member"><strong>'+h(m.snapshot?.portrait?.participantName||m.snapshot?.sheet?.player|| (m.mine?'Você':'Jogador '+m.id.slice(0,8)))+'</strong><div>'+(m.snapshot?.sheet?'Ficha compartilhada: '+h(m.snapshot.sheet.name):'Entrou na campanha · aguardando ficha')+'</div>'+
  (m.mine&&agent()?link('agents/'+agent().id,'Abrir ficha','text'):'')+(data.host&&!m.mine?button('kick:'+m.id,'Remover'):'')+'</article>').join('')||'<p>Aguardando fichas.</p>';
- const log=node('events');const last=data.events.at(-1)?.id||0;
+ const entries=sharedAgents(data);
+ node('agents').innerHTML=entries.map(({member:m,agent:a,photo})=>{
+ const own=m.mine&&db().agents.find(v=>v.id===a.id);
+ if(own&&site.card)return site.card(own,'agents');
+ const image=FendaPortrait09.safeImage(photo);
+ return '<article class="agentcard"><span class="face"><span class="portrait">'+(image?'<img src="'+h(image)+'" alt="">':'')+'</span></span><div class="cardtxt"><div class="cardname"><b>'+h(a.name)+'</b></div><div>'+h(a.class||'Agente')+(a.nex!=null?' · NEX '+h(a.nex)+'%':'')+'</div><small>'+meters(a)+'</small>'+button('sheet:'+m.id+':'+(a.id||''),'Ver resumo')+'</div></article>'
+ }).join('')||'<p>Nenhum agente vinculado à campanha.</p>';
+  const log=node('events');const last=data.events.at(-1)?.id||0;
  if(log.dataset.last!==String(last)){
   const bottom=log.scrollHeight-log.scrollTop-log.clientHeight<60;
   log.innerHTML=data.events.map(e=>{const p=e.payload,t=new Date(e.at);return '<article><small>'+h(p.name)+' · '+h(t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}))+'</small><div>'+h(p.text)+(p.kind==='roll'?' <strong>'+h(p.total)+'</strong><span> '+h((Array.isArray(p.dice)?p.dice:[]).join(', '))+'</span>':'')+'</div></article>'}).join('');
@@ -120,7 +149,7 @@ function render(data){
 function applyTab(){
  if(!panel)return;
  const all=sharedTab==='Visão geral';
- for(const [selector,visible] of [['[data-fm-members]',all||['Agentes','Jogadores'].includes(sharedTab)],['[data-fm-combat]',all||sharedTab==='Combates'],['.fm-chat',all||sharedTab==='Rolagens'],['[data-mesa-board]',all||['Ameaças','Anotações'].includes(sharedTab)],['[data-mesa-homebrew]',all||sharedTab==='Homebrew']]){
+ for(const [selector,visible] of [['[data-fm-members]',all||sharedTab==='Jogadores'],['[data-fm-agents]',all||sharedTab==='Agentes'],['[data-mesa-members]',all||sharedTab==='Jogadores'],['[data-mesa-portrait]',sharedTab==='Portrait'],['[data-fm-combat]',all||sharedTab==='Combates'],['.fm-chat',all||sharedTab==='Rolagens'],['[data-mesa-board]',all||['Ameaças','Anotações'].includes(sharedTab)],['[data-mesa-homebrew]',all||sharedTab==='Homebrew'],['[data-fm-notes]',all||sharedTab==='Anotações'],['[data-fm-threats]',all||sharedTab==='Ameaças']]){
   const el=panel.querySelector(selector);if(el)el.hidden=!visible;
  }
  for(const b of panel.querySelectorAll('.fm-tabs button'))b.classList.toggle('on',b.dataset.mesa==='tab:'+sharedTab);
@@ -149,8 +178,8 @@ function renderBoard(){
  const threats=board.threats.filter(t=>table.host||t.visible).map(t=>'<article class="fm-threat"><strong>'+h(t.name)+'</strong><span> PV '+h(t.hp)+'/'+h(t.hpMax)+'</span>'+
   (table.host?'<span> · '+(t.visible?'Revelada':'Oculta')+'</span>'+boardButton('board-threat:'+t.id,'Editar')+boardButton('board-remove:'+t.id,'Remover'):'')+'</article>').join('');
  const threatHelp=table.host?'<p class="muted">Ameaças reveladas com PV entram na próxima iniciativa.</p>':'';
- node.innerHTML='<section>'+shared+privateNotes+'</section><section><h3>Ameaças</h3>'+threatHelp+
-  (threats||'<p>Nenhuma ameaça visível.</p>')+(table.host?boardButton('board-threat','Adicionar ameaça'):'')+'</section>';
+ node.innerHTML='<section data-fm-notes>'+shared+privateNotes+'</section><section data-fm-threats><h3>Ameaças</h3>'+threatHelp+
+  (threats||'<p>Nenhuma ameaça visível.</p>')+(table.host?boardButton('board-threat','Adicionar ameaça'):'')+'</section>';applyTab();
 }
 async function saveBoard(base,patch,room=currentId){
  if(room!==currentId||!table?.host)throw Error('Abra novamente o painel desta mesa.');
@@ -264,10 +293,13 @@ async function brewAction(action){
 }
 async function event(label,result,room=currentId){
  return call('event',{room,payload:{kind:'roll',text:String(label).slice(0,150),total:Number(result.total)||0,
-  dice:(result.dice||[]).slice(0,60),sides:(result.diceSides09||[]).slice(0,60),notation:String(result.notation||'').slice(0,120)}})
+  dice:(result.dice||[]).slice(0,60),sides:(result.diceSides09||[]).slice(0,60),notation:String(result.notation||'').slice(0,120),agentId:String(result.actor||selected||'').slice(0,64)}})
 }
 async function handle(action,button){
  if(action.startsWith('tab:')){sharedTab=action.slice(4);applyTab();return}
+ if(action==='portrait-local'){const c=table.host&&localCampaign(currentId);if(c)window.FendaPortraitEditor09?.campaign(c);return}
+ if(action.startsWith('sheet:')){const [,member,id]=action.split(':');const entry=sharedAgents(table).find(x=>x.member.id===member&&String(x.agent.id||'')===id);if(entry){const a=entry.agent;modal(a.name,'<p>'+h(a.class||'')+' · '+h(a.origin||'')+'</p><p>'+meters(a)+'</p><p>NEX '+h(a.nex??'—')+'%</p><p>Resumo compartilhado pelo dono da ficha.</p>',null,'')}return}
+ 
  if(action.startsWith('brew-'))return brewAction(action);
  if(action==='board-notes'){editBoardNotes();return}
  if(action==='board-threat'){editBoardThreat('');return}
@@ -285,15 +317,15 @@ async function handle(action,button){
  if(action==='rotate'){if(confirm('Renovar o convite da mesa?'))await roomCall('rotate')}
  if(action==='close'||action==='leave'){
   if(!confirm(action==='close'?'Encerrar a mesa e apagar o diário?':'Sair da mesa?'))return;
-  await roomCall(action);currentId='';table=null;board=null;sharedBrew=null;brewError='';selected='';remember();go('campaigns');return
+  await roomCall(action);if(action==='close'){const local=localCampaign(currentId);if(local){delete local.fendaMesa10;site.save()}}try{localStorage.removeItem(activeKey()+':'+currentId)}catch{}currentId='';table=null;board=null;sharedBrew=null;brewError='';selected='';remember();go('campaigns');return
  }
  if(action.startsWith('kick:')&&confirm('Remover este jogador e renovar o convite?'))await roomCall('kick',{member:action.slice(5)});
  if(['start','next','stop'].includes(action)){
   const old=table.combat,next=structuredClone(old);
   if(action==='start'){
-   next.order=roster(table).map(m=>{
-    const s=m.snapshot.sheet,n=Math.max(-30,Math.min(50,Math.trunc(Number(s.initiativeDice)||0)));
-    return {id:m.id,name:s.name,value:test({roll:n},'ROLL',Number(s.initiativeBonus)||0).total}
+   next.order=sharedAgents(table).map(({agent:s,id})=>{
+    const n=Math.max(-30,Math.min(50,Math.trunc(Number(s.initiativeDice)||0)));
+    return {id,name:s.name,value:test({roll:n},'ROLL',Number(s.initiativeBonus)||0).total}
    });
    for(const threat of board?.threats||[]){
     if(threat.visible&&threat.hp>0)next.order.push({id:threat.id,name:threat.name,value:threat.initiative});
@@ -309,7 +341,7 @@ async function handle(action,button){
 }
 function open(c){
  if(!account()?.active){toast('Entre na sua conta para abrir a mesa.');go('entrar');return}
- run(async()=>{const r=await call('open',{campaign:c.id,title:c.name});c.fendaMesa10=r.id;site.save();go('mesa-fenda/'+r.id)})
+ run(async()=>{const r=await call('open',{campaign:c.id,title:c.name});c.fendaMesa10=r.id;remember(r.id,roomChoice(r.id)||'');site.save();go('mesa-fenda/'+r.id)})
 }
 function joinBox(){
  if(!account()?.active){go('entrar');return}
@@ -329,13 +361,13 @@ async function list(){
 async function sheetChanged(){
  if(!account()?.active)return;
  const old=recalled();
- if(!old?.room||!old.agent||site.conflict())return;
+ if(!old?.room||site.conflict())return;
  if(currentId!==old.room||!table){currentId=old.room;selected=old.agent;table=await call('read',{room:old.room});signature=''}
  if(old.room===currentId&&old.agent===selected)await publish()
 }
 function report(a,label,result){
  if(!account()?.active||!a||result.secret||result.private||result.hidden)return;
- const old=recalled();if(!old?.room||old.agent!==a.id)return;
+ const old=recalled();if(!old?.room||!(old.agent===a.id||localCampaign(old.room)?.members?.includes(a.id)))return;
  event(label,result,old.room).catch(e=>toast('Rolagem feita. Envio à mesa falhou: '+e.message))
 }
 let scheduled;
@@ -346,12 +378,12 @@ async function remote(c){
  return roster(data).filter(m=>!m.mine&&m.snapshot.portrait).map(m=>{
   const id='mesa-'+m.id,portrait=m.snapshot.portrait;
   const rolls=data.events.flatMap(e=>{
-   const p=e.payload;if(p.kind!=='roll'||p.seat!==m.id)return [];
+   const p=e.payload;if(p.kind!=='roll'||p.seat!==m.id||(p.agentId&&portrait.id&&p.agentId!==portrait.id))return [];
    const r=FendaPortrait09.publicRoll({portraitPublic09:true,rollId09:'mesa-'+e.id,at:Date.parse(e.at),label:p.text,dice:p.dice,diceSides09:p.sides,notation:p.notation,total:p.total,portraitColor09:portrait.theme?.color,portraitSkin09:portrait.theme?.skin});
    return r?[r]:[]
   }).slice(-12);
   return {...portrait,id,rolls}
  })
 }
-return {mount,list,open,joinBox,schedule,report,remote,shareableEntry};
+return {mount,list,open,joinBox,schedule,report,remote,shareableEntry,sharedAgents};
 };

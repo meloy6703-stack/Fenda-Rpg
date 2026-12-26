@@ -13,3 +13,12 @@
 .fm-board section{padding:14px;border:1px solid #443557;border-radius:12px;background:#15121b;min-width:0}
 .fm-board p{white-space:pre-wrap;overflow-wrap:anywhere}
 .fm-threat{display:flex;flex-wrap:wrap;align-items:center;gap:7px;border-bottom:1px solid #3b3147;padding:5px 0}
+/* Mesmo conjunto visual das campanhas locais, com abas e cards. */
+#fenda-mesa-10 .fm-tabs{flex-wrap:wrap;margin:12px 0}
+#fenda-mesa-10 .campaignActions{margin:10px 0;flex-wrap:wrap}
+#fenda-mesa-10 [hidden]{display:none!important}
+#fenda-mesa-10 .fm-grid:has(.fm-chat[hidden]){grid-template-columns:1fr}
+#fenda-mesa-10 .fm-grid>section:has([data-fm-combat][hidden]):has([data-fm-members][hidden]):has([data-fm-agents][hidden]){display:none}
+#fenda-mesa-10 [data-mesa-agents]{margin-top:12px}
+#fenda-mesa-10 .fm-member{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#fenda-mesa-10 .agentcard .portrait{min-width:55px;min-height:55px}

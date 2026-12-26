@@ -1,0 +1,4 @@
+.crop22{display:grid;gap:10px;margin:12px auto;width:min(100%,420px);color:var(--ink,#eee)}
+.crop22-preview{background:#141118;border:1px solid #625071;border-radius:12px;overflow:hidden;display:grid;place-items:center}
+.crop22 canvas{width:100%;height:auto;display:block;touch-action:none;cursor:grab}.crop22 canvas:active{cursor:grabbing}
+.crop22-sliders{display:grid;gap:8px}.crop22-sliders label{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:8px}.crop22 input[type=range]{width:100%;accent-color:#9b68d8}
