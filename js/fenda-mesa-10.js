@@ -5,7 +5,7 @@ const isId=v=>/^[a-f0-9-]{36}$/i.test(v||'');
 const account=()=>window.FendaConta;
 const call=(op,data)=>account().mesa(op,data);
 const activeKey=()=> 'fenda-mesa-10:'+account().userId;
-let panel, route, currentId, table, board, sharedBrew, brewError, poll, selected, signature='',busy=false, revision=0;
+let sharedTab="Visão geral", panel, route, currentId, table, board, sharedBrew, brewError, poll, selected, signature='',busy=false, revision=0;
 const roomCall=(op,data={})=>call(op,{room:currentId,...data});
 const snapshot=(a,history=[])=>FendaPortrait09.snapshot(a,history,async key=>{
  try{return await account().portraitImage(key)}catch{return ''}
@@ -28,11 +28,11 @@ async function publish(){
  const a=agent(), room=currentId, id=selected;
  const data={};
  if(a){
-  const s=await snapshot(a);
+  const s=await snapshot(a).catch(()=>({hp:a.hp,hpMax:a.hpMax,san:a.san,sanMax:a.sanMax,pe:a.pe,peMax:a.peMax}));
   data.sheet={name:a.name,hp:s.hp,hpMax:s.hpMax,san:s.san,sanMax:s.sanMax,pe:s.pe,peMax:s.peMax,
    initiativeAttr:skill(a,'Iniciativa').at,initiativeBonus:skill(a,'Iniciativa').total,
    initiativeDice:FendaRitual08.attribute(a,skill(a,'Iniciativa').at.toLowerCase())};
-  data.portrait=s;
+  if(s.settings)data.portrait=s;
  }
  if(room!==currentId||id!==selected)return;
  const stamp=JSON.stringify(data);
@@ -67,7 +67,7 @@ function mount(page,id){
  };
  panel.onclick=e=>{const action=e.target.closest('[data-mesa]');if(action)run(()=>handle(action.dataset.mesa,action))};
  panel.onchange=e=>{if(e.target.matches('[data-mesa-agent]'))run(async()=>{
-  selected=e.target.value;signature='';remember();await publish();render(table);
+  selected=e.target.value;signature='';remember();await publish();await refresh();
  })};
  panel.onsubmit=e=>{e.preventDefault();run(async()=>{
   const field=e.target.elements.message,value=field.value.trim();if(!value)return;
@@ -93,7 +93,7 @@ async function refresh(){
 function render(data){
  if(!panel?.isConnected)return;
  if(!panel.querySelector('[data-mesa-members]')){
-  panel.innerHTML='<h1 data-mesa-title></h1><div class="fm-controls"><label>Minha ficha <select data-mesa-agent></select></label><span data-mesa-sharing></span></div><div data-mesa-host></div><section class="fm-board" data-mesa-board aria-label="Painel da mesa"></section><section class="fm-board" data-mesa-homebrew aria-label="Homebrew da mesa"></section><div class="fm-grid"><section><h2>Iniciativa</h2><div data-mesa-combat></div><h2>Participantes</h2><div data-mesa-members></div></section><section class="fm-chat"><h2>Diário da mesa</h2><div data-mesa-events></div><form data-mesa-form="chat"><input name="message" maxlength="500" aria-label="Mensagem" placeholder="Mensagem" required><button class="btn small">Enviar</button></form><form data-mesa-form="roll"><input name="message" value="1d20" maxlength="70" aria-label="Fórmula de dados" required><button class="btn small">Rolar dados</button></form></section></div><p role="status" data-mesa-status></p>'
+  panel.innerHTML='<section class="banner5"><h1 data-mesa-title></h1></section><div class="tabs fm-tabs">'+['Visão geral','Agentes','Jogadores','Ameaças','Combates','Rolagens','Anotações','Homebrew'].map(t=>'<button type="button" data-mesa="tab:'+t+'">'+t+'</button>').join('')+'</div><div class="fm-controls"><label>Minha ficha <select data-mesa-agent></select></label><span data-mesa-sharing></span></div><div data-mesa-host></div><section class="fm-board" data-mesa-board aria-label="Painel da mesa"></section><section class="fm-board" data-mesa-homebrew aria-label="Homebrew da mesa"></section><div class="fm-grid"><section><div data-fm-combat><h2>Iniciativa</h2><div data-mesa-combat></div></div><div data-fm-members><h2>Participantes</h2><div data-mesa-members></div></div></section><section class="fm-chat"><h2>Diário da mesa</h2><div data-mesa-events></div><form data-mesa-form="chat"><input name="message" maxlength="500" aria-label="Mensagem" placeholder="Mensagem" required><button class="btn small">Enviar</button></form><form data-mesa-form="roll"><input name="message" value="1d20" maxlength="70" aria-label="Fórmula de dados" required><button class="btn small">Rolar dados</button></form></section></div><p role="status" data-mesa-status></p>'
  }
  const node=k=>panel.querySelector('[data-mesa-'+k+']');
  node('title').textContent=data.title;node('status').textContent='';
@@ -107,7 +107,7 @@ function render(data){
  const c=data.combat;
  node('combat').innerHTML=(c.order.length?'<p>Rodada '+h(c.round)+' · Vez de '+h(c.order[c.turn]?.name||'')+'</p><ol>'+c.order.map(o=>'<li>'+h(o.name)+' · '+h(o.value)+'</li>').join('')+'</ol>':'<p>Combate ainda não iniciado.</p>')+
  (data.host?(c.order.length?button('next','Próximo turno')+button('stop','Encerrar combate'):button('start','Rolar iniciativa')):'');
- node('members').innerHTML=roster(data).map(m=>'<article class="fm-member"><strong>'+h(m.snapshot.sheet.name)+'</strong><div>'+meters(m.snapshot.sheet)+'</div>'+
+ node('members').innerHTML=data.members.map(m=>'<article class="fm-member"><strong>'+h(m.snapshot?.sheet?.name|| (m.mine?'Você':'Jogador '+m.id.slice(0,8)))+'</strong><div>'+(m.snapshot?.sheet?meters(m.snapshot.sheet):'Entrou na campanha · aguardando ficha')+'</div>'+
  (m.mine&&agent()?link('agents/'+agent().id,'Abrir ficha','text'):'')+(data.host&&!m.mine?button('kick:'+m.id,'Remover'):'')+'</article>').join('')||'<p>Aguardando fichas.</p>';
  const log=node('events');const last=data.events.at(-1)?.id||0;
  if(log.dataset.last!==String(last)){
@@ -115,6 +115,15 @@ function render(data){
   log.innerHTML=data.events.map(e=>{const p=e.payload,t=new Date(e.at);return '<article><small>'+h(p.name)+' · '+h(t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}))+'</small><div>'+h(p.text)+(p.kind==='roll'?' <strong>'+h(p.total)+'</strong><span> '+h((Array.isArray(p.dice)?p.dice:[]).join(', '))+'</span>':'')+'</div></article>'}).join('');
   if(bottom)log.scrollTop=log.scrollHeight;log.dataset.last=last
  }
+ applyTab();
+}
+function applyTab(){
+ if(!panel)return;
+ const all=sharedTab==='Visão geral';
+ for(const [selector,visible] of [['[data-fm-members]',all||['Agentes','Jogadores'].includes(sharedTab)],['[data-fm-combat]',all||sharedTab==='Combates'],['.fm-chat',all||sharedTab==='Rolagens'],['[data-mesa-board]',all||['Ameaças','Anotações'].includes(sharedTab)],['[data-mesa-homebrew]',all||sharedTab==='Homebrew']]){
+  const el=panel.querySelector(selector);if(el)el.hidden=!visible;
+ }
+ for(const b of panel.querySelectorAll('.fm-tabs button'))b.classList.toggle('on',b.dataset.mesa==='tab:'+sharedTab);
 }
 async function loadBoard(id,ticket){
  try{
@@ -258,6 +267,7 @@ async function event(label,result,room=currentId){
   dice:(result.dice||[]).slice(0,60),sides:(result.diceSides09||[]).slice(0,60),notation:String(result.notation||'').slice(0,120)}})
 }
 async function handle(action,button){
+ if(action.startsWith('tab:')){sharedTab=action.slice(4);applyTab();return}
  if(action.startsWith('brew-'))return brewAction(action);
  if(action==='board-notes'){editBoardNotes();return}
  if(action==='board-threat'){editBoardThreat('');return}
@@ -313,7 +323,7 @@ async function list(){
  const box=document.querySelector('#mesa-list-10');if(!box||!account()?.active)return;
  try{
   const rooms=await call('list',{});if(!box.isConnected)return;
-  box.innerHTML=rooms.length?'<h2>Mesas compartilhadas</h2>'+rooms.map(r=>link('mesa-fenda/'+r.id,h(r.title),'btn outline small')).join(''):'';
+  box.innerHTML=rooms.length?'<h2>Mesas compartilhadas</h2>'+'<div class="campaign-grid">'+rooms.filter(r=>!db().campaigns.some(c=>c.fendaMesa10===r.id)).map(r=>'<article class="ccard"><div class="coverpattern"></div><footer><div><b>'+h(r.title)+'</b><small>Campanha compartilhada</small></div>'+link('mesa-fenda/'+r.id,'Acessar','btn')+'</footer></article>').join('')+'</div>':'';
  }catch(e){if(box.isConnected)box.textContent=e.message}
 }
 async function sheetChanged(){

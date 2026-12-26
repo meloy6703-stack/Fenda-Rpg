@@ -120,8 +120,12 @@ function renderDeck(host,snap,{preview=false}={}){
   const roll=card.querySelector('.fp-roll');roll.style.left=c.dieX+'%';roll.style.top=c.dieY+'%';
   if(!c.showRoll){clearTimeout(card._fpTimer);card._fpQueue=[];card._fpBusy=false;roll.hidden=true}
   card._fpConfig=c;
+  // Pixel dimensions also work on older OBS Chromium builds without cqw.
+  const resize=()=>{const width=card.getBoundingClientRect().width;if(width>0){card.style.setProperty('--die-size',width*card._fpConfig.dieSize/100+'px');card.style.setProperty('--text',width*card._fpConfig.textSize/100+'px')}};
+  resize();
+  if(!card._fpResize&&typeof ResizeObserver==='function'){card._fpResize=new ResizeObserver(resize);card._fpResize.observe(card)}
  }
- for(const card of existing.values()){clearTimeout(card._fpTimer);card.remove()}
+ for(const card of existing.values()){clearTimeout(card._fpTimer);card._fpResize?.disconnect();card.remove()}
 }
 function resourceText(a){
  return {hp:n(a.hp)+'/'+n(a.hpMax),san:n(a.san)+'/'+n(a.sanMax),pe:String(n(a.pe))};
@@ -206,7 +210,7 @@ function addD20Mesh(doc,die,spin){
  canvas.width=384;
  canvas.height=384;
  canvas.setAttribute('aria-hidden','true');
- const context=canvas.getContext('2d');
+ let context;try{context=canvas.getContext('2d')}catch{return}
  if(!context)return;
  die.classList.add('fp-die-mesh');
  die.append(canvas);
@@ -215,6 +219,7 @@ function addD20Mesh(doc,die,spin){
   drawD20(context,1);
   return;
  }
+ drawD20(context,1);
  animateD20(die,spin);
 }
 function animateD20(die,duration,reversed=false){
@@ -259,7 +264,10 @@ function enqueue(card,roll){
   const x=card._fpQueue.shift(),c=card._fpConfig,box=card.querySelector('.fp-roll');
   if(!x||!c.showRoll){card._fpBusy=false;box.hidden=true;box.replaceChildren();return}
   card._fpBusy=true;box.hidden=false;box.replaceChildren();
-  const die=makeTotalDie(card.ownerDocument,x,c.spin);
+  let die;
+  try{die=makeTotalDie(card.ownerDocument,x,c.spin)}catch(error){die=card.ownerDocument.createElement('span');die.className='fp-die fp-die-total';die.style.setProperty('--spin',c.spin+'ms');const b=card.ownerDocument.createElement('b');b.textContent=String(n(x.total));die.append(b)}
+  const size=card.getBoundingClientRect().width*c.dieSize/100;
+  if(size>0){die.style.width=size+'px';die.style.height=size+'px';die.querySelector('b').style.fontSize=(size*Math.min(.32,.95/Math.max(2,String(n(x.total)).length)))+'px'}
   box.append(die);
   card._fpTimer=setTimeout(()=>{
    if(!card.isConnected||box.hidden)return;
@@ -269,12 +277,12 @@ function enqueue(card,roll){
   },c.spin+c.hold*1000)
  };next()
 }
-function receiver(host,{preview=false}={}){
+function receiver(host,{preview=false,onEvent=()=>{}}={}){
  let seeded=false,seen=new Set();
- return {reset(){seeded=false;seen.clear();for(const c of host.querySelectorAll('.fp-card'))clearTimeout(c._fpTimer);host.replaceChildren()},apply(snap){
+ return {reset(){seeded=false;seen.clear();for(const c of host.querySelectorAll('.fp-card')){clearTimeout(c._fpTimer);c._fpResize?.disconnect()}host.replaceChildren()},apply(snap){
   renderDeck(host,snap,{preview});
-  const now=Date.now(),events=(snap.characters||[]).flatMap(a=>(a.rolls||[]).map(r=>({a,r}))).sort((x,y)=>x.r.at-y.r.at);
-  for(const {a,r} of events){if(seen.has(r.id))continue;seen.add(r.id);if(seeded&&now-r.at<20000)enqueue([...host.querySelectorAll('.fp-card')].find(c=>c.dataset.actor===a.id),r)}
+  const events=(snap.characters||[]).flatMap(a=>(a.rolls||[]).map(r=>({a,r}))).sort((x,y)=>x.r.at-y.r.at);
+  for(const {a,r} of events){if(seen.has(r.id))continue;seen.add(r.id);if(seeded){const card=[...host.querySelectorAll('.fp-card')].find(c=>c.dataset.actor===a.id);onEvent({id:r.id,total:r.total,visible:!!card?._fpConfig?.showRoll});enqueue(card,r)}}
   if(seen.size>1000)seen=new Set([...seen].slice(-500));seeded=true
  }}
 }
